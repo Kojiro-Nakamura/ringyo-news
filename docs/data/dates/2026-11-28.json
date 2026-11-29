@@ -8,9 +8,9 @@
     "summary": "・27日、宮城県七ヶ宿町の山中で2人の遺体が見つかりました。\n・10月から横浜市の高校1年の女子生徒が行方不明となっていて、この女子生徒を誘拐したとして宮城県大河原町に住む男が逮捕されました。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -21,6 +21,8 @@
     "summary": "・宮城県七ヶ宿町の山中から2人の遺体が発見された事件。\n・神奈川県警は、10月下旬から行方不明になっている横浜市泉区の高校1年生の女子生徒（16）を誘拐した疑いで、宮城県大河原町の雄鹿真容疑者（33）を逮捕している。\n・雄鹿容疑者自身も6年ほど前まで柏市内に住んでいたといいます」（社会部記者）雄鹿容疑者の車の足取りを追っていた県警は27日午前、宮城県七ヶ宿町の山中から性別不明の2人の遺体を発見。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【独自】「遅刻も欠勤もなかった」ネットで接点か 女子高生誘拐容疑で男（33）逮捕 最近は林業 山中の2遺体のうち1人は“白骨化”…身元特定急ぐ（TBS NEWS DIG Powered by JNN）",
@@ -34,9 +36,7 @@
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-28 17:54"
       }
-    ],
-    "importance_score": 36,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -48,7 +48,7 @@
     "summary_type": "auto",
     "category": "業界・一般",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "高知で林業に携わりたい人へ...１／１４～香美市で林業就業支援講習 チェーンソーや小型車両などの資格取得",
@@ -63,9 +63,10 @@
     "url": "https://newsdig.tbs.co.jp/articles/-/3119452",
     "source": "TBS NEWS DIG",
     "published_at": "2026-11-28 19:00",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "summary": "・「全く信じられない、本当に頼りにしている」女子高生誘拐容疑の男(33) 過去に“林業のアルバイト”か…2遺体見つかった宮城で 勤務先社長明かす",
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -89,22 +90,35 @@
     "summary": "・昨日まで兵庫県の丹波を視察する機会を得た。\n・それは……割箸を作っているところがあったことだ(^o^)。\n・母体はＮＰＯ法人バイオマス丹波篠山で、正確には木質ペレットの製造を行っている。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
-    "title": "林業の技術向上へ「伐木技術競技会」 安全管理や正確さなど100項目にわたり審査",
-    "url": "https://www.fnn.jp/articles/-/1161177",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-11-28 12:33",
+    "title": "林業の技術向上へ「伐木技術競技会」 安全管理や正確さなど100項目にわたり審査（テレビ静岡NEWS）",
+    "url": "https://news.yahoo.co.jp/articles/712fcc910c1d7ed9fe82232fbdf000d33da717a8",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-28 12:34",
     "summary": "・林業の技術向上を目指そうと静岡県伊豆市で木を切り倒す技術を競う大会が開かれました。\n・この大会は県内で林業に従事する人などで構成する団体が毎年 開いて、2026年は各地区からの推薦と予選上位の研修生あわせて12人が参加しました。\n・審査は木を切る準備から枝をはらうまでの一連の作業で安全管理や正確さなど約100項目にわたり、出場した人たちが真剣な表情で木と向き合っていました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "林業の技術向上へ「伐木技術競技会」 安全管理や正確さなど100項目にわたり審査",
+        "url": "https://www.fnn.jp/articles/-/1161177",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-11-28 12:33"
+      },
+      {
+        "title": "林業の技術向上へ「伐木技術競技会」 安全管理や正確さなど100項目にわたり審査",
+        "url": "https://www.sut-tv.com/news/single/index.php?id=40153",
+        "source": "テレビ静岡",
+        "published_at": "2026-11-28 12:33"
+      }
+    ],
+    "importance_score": 36,
+    "is_featured": true
   },
   {
     "article_date": "2026-11-28",
