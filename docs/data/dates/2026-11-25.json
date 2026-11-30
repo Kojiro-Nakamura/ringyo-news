@@ -185,7 +185,7 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -200,6 +200,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-11-25",
+    "title": "木造建築工事の「凌」が自己破産へ 高岡市、負債1億8282万円（北國新聞社）",
+    "url": "https://news.yahoo.co.jp/articles/1f71924874d7c5569eefec33efb995b52c218439",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-25 05:39",
+    "summary": "・帝国データバンク富山支店によると、木造建築工事の凌（高岡市伏木東一宮、竹多直樹代表）は事業を停止し、自己破産申請の準備に入った。\n・2015年創業で、中堅住宅建材卸売業者のFC加盟店として、木造セミオーダー住宅の新築工事を主に手掛けた。\n・建築材料価格の上昇から工事原価が高止まりしたほか、広告宣伝費の負担が重く、2020年1月期から赤字決算が続き債務超過に陥っていた。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-25",
@@ -341,8 +354,15 @@
     "summary": "・南都留森林組合（山梨県都留市）と生活協同組合パルシステム山梨 長野、パルシステム生活協同組合連合会など4者は12月5日）、「森林の適正な維持管理及び利用に関する協定書」調印式を都留市内の都留文科大学「つるフィールド・ミュージアム」で開催。\n・同協定は、南都留森林組合、パルシステム山梨 長野、パルシステム連合会、森林所有者の杉本裕昭氏の4人で締結。\n・協定に基づく計画では、除伐や作業道作りなどを実施しながら水源涵養などの機能を高め、地域住民や生協利用者が生物多様性を体験から学べる場を提供する。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "森林保全で森林組合と協定 水源保全や生物多様性を体感する場へ パルシステム",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaE13d01fQm1LZEpKMU1vOVVva3Z4X0Z5MV9ZcnFXcnA1Zy1zTGhPU0lpakMzNUo5MHhRQ1E5WjlFMEsxR2gtNTBWWGx2WG5ha09nQ1RGOXlfbk9EaS0yZDMzN3Q?oc=5",
+        "source": "JAcom 農業協同組合新聞",
+        "published_at": "2026-11-25 00:00"
+      }
+    ]
   }
 ]

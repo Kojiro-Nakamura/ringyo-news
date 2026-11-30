@@ -63,10 +63,17 @@
     "url": "https://newsdig.tbs.co.jp/articles/-/3119452",
     "source": "TBS NEWS DIG",
     "published_at": "2026-11-28 19:00",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
     "summary": "・「全く信じられない、本当に頼りにしている」女子高生誘拐容疑の男(33) 過去に“林業のアルバイト”か…2遺体見つかった宮城で 勤務先社長明かす。",
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「全く信じられない、本当に頼りにしている」女子高生誘拐容疑の男(33) 過去に“林業のアルバイト”か…2遺体見つかった宮城で 勤務先社長明かす（TBS NEWS DIG Powered by JNN）",
+        "url": "https://news.yahoo.co.jp/articles/07bb4fbbe72ec36b816e36b3a8519da0749e0a76",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-28 18:57"
+      }
+    ]
   },
   {
     "article_date": "2026-11-28",
