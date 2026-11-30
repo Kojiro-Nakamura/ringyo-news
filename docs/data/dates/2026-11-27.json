@@ -34,9 +34,16 @@
     "summary": "・11/20〜11/27の5営業日で株価は1,173円から1,160円へ推移し、11/20には前日比-6.86％の1,092.5円まで下落。\n・11/26〜11/27に日系大手や野村が目標株価を1,450円へ引下げ、米住宅市場の回復遅れにも言及。\n・住友林業(株)【1911】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住友林業(株)【1911】：掲示板",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/forum",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-11-27 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-11-27",
@@ -63,6 +70,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-11-27",
+    "title": "最優秀の木造建築に「KItoNOKO」 広島県の第1回建築大賞",
+    "url": "https://www.chugoku-np.co.jp/articles/-/930570",
+    "source": "中国新聞デジタル",
+    "published_at": "2026-11-27 11:29",
+    "summary": "・広島県は26日、第1回の「ひろしまの木を活（い）かす建築大賞」の最優秀賞に日興ホームグループ広島支社（広島市西区）の建物「KItoNOKO（きとのこ）」を選んだと発表した。\n・最優秀賞に決まった「ＫＩｔｏＮＯＫＯ」（撮影・足袋井竜也さん）。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-27",
@@ -139,7 +159,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

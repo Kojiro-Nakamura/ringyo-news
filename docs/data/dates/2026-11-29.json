@@ -8,6 +8,8 @@
     "summary": "・なんば駅前で林業の魅力発信イベント／大阪・和歌山和歌山放送ニュース11/29 17:4211/29(日) 17:42 配信和歌山放送ニュース続きを読む（外部サイト）出典元: 和歌山放送ニュース。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 15,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "なんば駅前で林業の魅力発信イベント／大阪・和歌山",
@@ -15,9 +17,7 @@
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-11-29 17:42"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-29",
@@ -28,9 +28,9 @@
     "summary": "・使い頃の木を選んで伐採することで森林資源を適切に管理する「樵木(こりき)林業」の魅力を広く知ってもらおうと、県や県南4市町などでつくる「とくしま樵木林業推進協議会」は12月13日、お笑い芸人ヒロシさんを招いたトークショーを海陽町四方原の阿波海南文化村で開く。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -41,9 +41,9 @@
     "summary": "・森林の持つ役割や林業の仕事学ぶ 横浜・笹野台小で箱根の会社が出張授業。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -54,9 +54,9 @@
     "summary": "・国内初 大規模木造建築でありながら 環境省の省エネ基準ＺＥＢに適合 鳥取県米子市で構造見学会開催。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -67,9 +67,9 @@
     "summary": "・審査の結果、中大規模木造建築物の普及に資する先導的なプロジェクトとして、全国から応募された中から新たに8件の事業が正式に採択されました。\n・本事業は、中大規模木造建築の設計・施工技術の向上やモデル的実例の創出を目的としており、脱炭素社会の実現に向けた木質化・木造化の潮流を一層加速させるものです。\n・国交省が中大規模木造建築物の普及に向け「令和8年度優良木造建築物等整備推進事業」で8事業を採択。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -119,6 +119,8 @@
     "summary": "・製材所の杉の端材が焚き付け用の薪に 新潟・村上市の福祉事業所が手がける「焚きスギ」【森を守ること・第22話】。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 93,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "製材所の杉の端材が焚き付け用の薪に　新潟・村上市の福祉事業所が手がける「焚きスギ」【森を守ること・第22話】",
@@ -143,10 +145,20 @@
         "url": "https://newsdig.tbs.co.jp/articles/-/2928816?page=4",
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-29 05:00"
+      },
+      {
+        "title": "製材所の杉の端材が焚き付け用の薪に 新潟・村上市の福祉事業所が手がける「焚きスギ」【森を守ること・第22話】",
+        "url": "https://newsdig.tbs.co.jp/articles/-/2928816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-29 05:00"
+      },
+      {
+        "title": "製材所の杉の端材が焚き付け用の薪に 新潟・村上市の福祉事業所が手がける「焚きスギ」【森を守ること・第22話】",
+        "url": "https://news.yahoo.co.jp/articles/bab87d5df1ce4dd2ba678579bde6d6e656622218",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-29 05:00"
       }
-    ],
-    "importance_score": 63,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-29",
