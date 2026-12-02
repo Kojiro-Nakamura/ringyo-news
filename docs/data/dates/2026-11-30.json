@@ -8,6 +8,8 @@
     "summary": "・宮城県の山の中で2人の遺体が発見されて3日が経ちました。\n・そのうちの1人とみられる横浜市の高校1年の女子生徒を誘拐したとして逮捕されたのが、雄鹿真容疑者（33）です。\n・遺体のうち1人は、先月25日、家族に「学校関連のことで出かける」と言い残して行方不明になった、横浜市に住む高校1年の女子生徒とみられています。",
     "summary_type": "auto",
     "category": "森林管理・地域",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【中継】宮城2遺体 発見現場は宮城・山形県境の山中 周囲に住宅は無く住民も「用事が無い限り来ることはない」 逮捕の男は過去に林業のアルバイト",
@@ -15,9 +17,7 @@
         "source": "日テレNEWS NNN",
         "published_at": "2026-11-30 17:16"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -28,9 +28,9 @@
     "summary": "・「XMAS MARKET IN 赤レンガ 2026」が12月4日・5日、岩手銀行赤レンガ館（盛岡市中ノ橋通1）で開催される。\n・宮沢賢治生誕130年記念展「賢治青春のまち、盛岡」が現在、もりおか啄木・賢治青春館（中ノ橋通1）で開催されている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -41,9 +41,9 @@
     "summary": "・住友林業、国産材LSL工場建設へWood Nextに資本金180億円。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -54,6 +54,8 @@
     "summary": "・町の林業に関する取り組みは、みなかみ町広報紙「広報みなかみ」でも紹介しています。\n・みなかみ町が推進する小さな林業。\n・森林の課題解決に向けて、担い手を育成する実践的研修を実施。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【事後レポート】みなかみ町自伐型林業体験研修2026",
@@ -61,9 +63,7 @@
         "source": "高崎前橋経済新聞",
         "published_at": "2026-11-30 17:45"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -87,9 +87,9 @@
     "summary": "・M&A住友林業は11月30日、国産材を用いた構造用LSL（木質系構造用材料）の製造を手掛ける完全子会社「Wood Next」（東京都千代田区）の設立を決めたと発表した。\n・新会社では国産材を活用した高強度構造用LSLの技術開発と製造に取り組む。\n・住友林業グループは2030年までの長期ビジョンで、原木を余すことなく段階的に利用し、低級材や端材の付加価値を高める「木材コンビナート」構想を掲げている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -159,6 +159,8 @@
     "summary": "・愛媛県の南予地方に位置する内子町は、江戸時代後期から明治時代にかけて、和ろうそくの原料となる木蝋（もくろう）の生産で栄えた。\n・愛媛県内子町で林業カルチャー誌『ヘイヘイ報』創刊古くから森の恵みを生かした産業が営まれ、人々の暮らしと森林が深く結びついてきた内子町は、町の面積の約77％を森林が占め、林業は地域を支える大切な産業のひとつだ。\n・企画したのは、愛媛県内子町を拠点とする〈武田林業〉。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "町の約77％が森林。愛媛県内子町で林業カルチャー誌『ヘイヘイ報』創刊",
@@ -166,9 +168,7 @@
         "source": "コロカル",
         "published_at": "2026-11-30 11:51"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -218,9 +218,16 @@
     "summary": "・小国杉の利活用に力を入れるソフトウエア会社「アステリア」（東京）が使用する、2027年用カレンダーの製作が進んでいる。\n・スタンドに小国杉、カレンダーや包装に紙を使う「脱プラスチック」が特徴で、12月上旬までに2400個を完成させる。\n・ライダーよ、集え高森町へ　東京で人気、あのカフェが移転開業。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "小国杉スタンドのカレンダー、製作進む 小国町森林組合 東京のソフト会社が利用",
+        "url": "https://kumanichi.com/articles/2062596",
+        "source": "熊本日日新聞社",
+        "published_at": "2026-11-30 11:50"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
