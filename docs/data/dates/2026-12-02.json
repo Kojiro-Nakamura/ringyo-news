@@ -144,9 +144,9 @@
     "summary": "・県内の林業従事者が参加した「第12回みえチェーンソー技術競技大会」で、三重くまの森林組合（熊野市久生屋町）の従業員が優勝と3位の好成績に輝いた。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-02",
@@ -381,5 +381,18 @@
     "importance_score": 3,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-02",
+    "title": "石川県の製造会社が作る大型木製ゲーム「もりもりアドベンチャー」のレンタル・販売を開始。GOOD LIFEフェア2026では3日間で約500人が参加",
+    "url": "https://www.jiji.com/jc/article?k=000000026.000178570&g=prt",
+    "source": "時事通信",
+    "published_at": "2026-12-02 00:30",
+    "summary": "・ズワイガニやカレイなど季節の食材を味わう、冬の雪景色を表現した「Japanese Afternoon Tea～華凛～」を販売 ザ・プリンスギャラリー 東京紀尾井町。\n・［株式会社もりもり工房］9割以上が「また参加したい」と回答。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   }
 ]

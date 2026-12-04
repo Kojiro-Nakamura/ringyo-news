@@ -47,6 +47,8 @@
     "summary": "・住友林業は11月30日、国産材を原料とする構造用LSL（ラミネーテッド・ストランド・ランバー）を製造する工場を建設するため、100％子会社のWood Nextを12月21日に設立すると発表した。\n・国産材による構造用LSLの工場建設は、国内初と位置づけている。\n・資本金は180億円で、住友林業の資本金の10分の1以上にあたるため、Wood Nextは同社の特定子会社となる。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 30,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "住友林業、国産材LSLの国内初工場へ向け、資本金180億円の新会社Wood Nextを設立 ｜Seizo Trend",
@@ -54,9 +56,7 @@
         "source": "ビジネス+IT",
         "published_at": "2026-12-01 14:54"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -67,9 +67,9 @@
     "summary": "・カーゾックが運営する木と森の体験施設「kiond(キオンド)」は12月1日～20日、武田製材とのコラボレーションイベント「出張 木の図書館」を開催する。\n・「木の図書館」とは、カーゾックが広葉樹を仕入れている武田製材にある施設で、さまざまな樹種の板が、本のように棚に並んでいる。\n・今回、期間限定で「kiond」内に、「木の図書館」を再現。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -80,9 +80,9 @@
     "summary": "・菊池市では、本市の豊かな森林資源を守り、未来へ引き継ぐ担い手を育成するため、新たに林業に従事する方に対して「菊池市林業担い手対策奨励金」を交付します。\n・菊池市林業担い手対策奨励金交付要綱(PDF 約147KB)。\n・菊池市の「新規林業従事者への支援をしています」に関するページです。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -321,9 +321,9 @@
     "summary": "・【独自】京極の農場関係者を告訴　暴行疑いで　ミャンマー男性2人目。\n・ノースサファリ後継会社、京極町に受け入れ打診　町長「協議には至らず」。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",

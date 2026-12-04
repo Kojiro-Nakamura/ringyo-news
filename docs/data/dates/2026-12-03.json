@@ -8,9 +8,9 @@
     "summary": "・良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -21,9 +21,9 @@
     "summary": "・活動を行う団体を創設したのが2023年に亡くなったミュージシャンの坂本龍一さんです。\n・そのチケット1枚につき200円が森林保全に取り組む団体「モア・トゥリーズ」の支援に充てられることになり、バンド側もその総額と同じ額を寄付することを表明しています。\n・◆故・坂本龍一さん（ 2010年 ）「荒れた森にお金をかければ森自体が健康になってCO2の吸収量が増える」今回寄付を受けるモア・トゥリーズを創立したのが世界的なミュージシャンで2023年に亡くなった坂本龍一さんです。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -34,9 +34,9 @@
     "summary": "・住友林業は3日、2026年12月期に政策保有株式の売却益148億円を計上すると発表した。\n・同社は26年12月期に投資有価証券売却益など特別利益を275億円計上する計画だ。\n・住友林業は25年末時点で政策保有株を時価ベースで1056億円保有する。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -47,9 +47,16 @@
     "summary": "・東京都は、森林・林業の役割や重要性の普及啓発を促進するとともに、森林を守り育てる林業技術者の認知度向上を図るため、体験型イベント「山しごと体感フェスティバル」を12月19日(土)、20日(日)の2日間、国営昭和記念公園にて開催します。\n・さん、兼近大樹さん、20日にQuizKnockの山本祥彰さん、ふくらPさんが就任することが決定しました。\n・アンバサダーのお笑いコンビEXIT、QuizKnockの山本祥彰さん・ふくらPさんによるスペシャルステージのほか、河森監督と事業者の方々によるここでしか見られない特別なトークセッションを開催！",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【開催情報 第二弾】東京の森林・林業・森のめぐみを五感で感じる体験型イベント「山しごと体感フェスティバル」EXIT、QuizKnock（山本祥彰さん・ふくらPさん）がアンバサダーに就任！",
+        "url": "https://prtimes.jp/main/html/rd/p/000000004.000175124.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-03 17:50"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -60,9 +67,9 @@
     "summary": "・そこで狙ったのは、生駒山系でも紅葉が素晴らしいけど穴場（と思っている）ほしだ園地。\n・真っ赤、というよりは若干黄色みが強いが、この山はコナラが中心の紅葉ならぬ黄葉なのだろう。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -73,9 +80,9 @@
     "summary": "・木工旋盤の指導で延べ200名以上の実績を持つ岐阜のものづくり拠点「ツバキラボ」が、新たな2つの取り組みを本格化させている。\n・場所の制約を超えて木工旋盤の技術を学べるオンライン動画レッスンの提供と里山の無垢材をまとった真空断熱ボトルを紹介する。\n・木工旋盤に特化した事業と同時に、ツバキラボは自社ブランド「KAMOSHIKA CRAFT（カモシカクラフト）」を今年の10月1日より立ち上げた。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -86,6 +93,8 @@
     "summary": "・横浜市泉区の高校１年の女子生徒（１６）を誘拐した疑いで逮捕された雄鹿真容疑者（３３）は宮城県利府町で育ち、１８歳で県内の林業関連会社に入った。\n・人間関係が悪化して退社し、職場を転々。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 48,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男",
@@ -98,10 +107,14 @@
         "url": "https://www.tokyo-np.co.jp/article/532451?rct=national",
         "source": "東京新聞",
         "published_at": "2026-12-03 16:09"
+      },
+      {
+        "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男（共同通信）",
+        "url": "https://news.yahoo.co.jp/articles/3dad137f86dffe8b997509c35d3f374b208a3ba8",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 16:12"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -112,9 +125,9 @@
     "summary": "・再生可能エネルギー発電の開発や運営を手がけるレノバ <9519> の株価が年初来安値を更新。\n・２日に主要株主である住友林業 <1911> が保有する全株式を売出人である証券会社に売却し、資本提携を解消すると発表した。\n・提供：ウエルスアドバイザー社ウエルスアドバイザー日経平均株価について世界の指数FX・為替情報。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -125,9 +138,9 @@
     "summary": "・2026年12月3日 住友林業[1911]の開示資料「投資有価証券売却益（特別利益）の計上に関するお知らせ」 が閲覧できます。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -138,9 +151,9 @@
     "summary": "・今年生誕１３０年を迎えた宮沢賢治は雫石町の小岩井農場を舞台にした童話「狼森（おいのもり）と笊森（ざるもり）、盗森（ぬすともり）」で、人と森の人間的な関わりを描いた。\n・宮沢賢治記念館の牛崎敏哉館長（７１）は「今で言うソロキャンプのように、賢治は山奥で野営を繰り返していた。\n・１８９１（明治２４）年、「日本の鉄道の父」と呼ばれた井上勝らが岩手山の火山灰土に覆われた不毛の原野に植林を開始。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -151,6 +164,8 @@
     "summary": "・秋田県能代市が本年度初めて募集した林業分野の地域おこし協力隊に山形県天童市出身の赤塚健一郎さん（４８）が着任した。\n・白神森林組合（能代市能代町）に勤務し、組合職員とともに森林の維持管理作業や経営管理事業の推進に携わる。\n・赤塚さんは自動車販売会社などを経て、２０１９年から通算５年間、東北森林管理局山形森林管理署の非常勤職員として林道整備や境界調査などの業務を経験した。",
     "summary_type": "auto",
     "category": "森林管理・地域",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林業分野特化、白神森林組合で勤務へ 能代市の協力隊に山形出身・赤塚さん着任",
@@ -158,9 +173,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-03 13:15"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -171,9 +184,9 @@
     "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・脱炭素、森林活用、そしてCLTへ～』の記事ページです。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -184,9 +197,9 @@
     "summary": "・福岡県の筑前町と同町に本社を置くメジャーフォレストリー（株）（佐藤伸幸社長）*1*2は、2025年度の林野庁「森林の集約化モデル地域実証事業」に採択され、全国的に事例の少ない所有権移転型の手法を取り入れながら未整備森林の解消に取り組んでいる。\n・これを踏まえて、モデル事業では、①所有権移転型と②経営委託型を併用し、林道沿いと町内で最も森林面積が大きい区域を中心に120haの集約化を目指した。\n・その結果、①所有権移転型が93.6ha（34名、284筆）、②経営委託型が51.8ha（13名、156筆）で、合計145.3haの実績となった。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -197,9 +210,9 @@
     "summary": "・森林経営管理支援法人は、森林経営管理制度を推進する市町村の事務を技術・実務面で支える民間組織で、森林所有者からの相談対応や境界の明確化、森林所有者の探索、森林調査などの業務を行うことが想定されている。\n・林野庁の調べによると、６月末までに徳島県のつるぎ町と美馬市、秋田県の能代市、群馬県の片品村が森林経営管理支援法人を指定し*2、７月には栃木県の茂木町、11月には福岡県の筑前町と岐阜県の中津川市も指定を行った（トップ画像参照）。\n・森林経営管理支援法人は、森林経営管理制度を実施する市町村の事務を技術・実務面で支えるために新設された。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -210,8 +223,21 @@
     "summary": "・来年（2027年）１月19日（火）午後１時から東京都港区の航空会館ビジネスフォーラム７階大ホールで、林業後継者養成セミナー公開シンポジウム「つながる林業、ひろがる未来」が開催される。\n・日本林業経営者協会、大日本山林会、全国林業研究グループ連絡協議会の３団体が連携し、初めての林業後継者養成セミナー・現地研修会が11月27日から29日まで栃木県内で開催され。\n・大日本山林会と国土緑化推進機構及び林業経済研究所は、２月27日（木）午後１時から東京都港区の汐留ビジネスフォーラムでシンポジウム「森林の多面的利用で生み出す新たな森林経営」を開催する。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 15,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "国交省「優良木造建築物事業」普及枠、第2回募集で8件採択",
+    "url": "https://www.s-housing.jp/archives/436821",
+    "source": "新建ハウジング",
+    "published_at": "2026-12-03 08:10",
+    "summary": "・国交省「優良木造建築物事業」普及枠、第2回募集で8件採択。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -288,9 +314,9 @@
     "summary": "・木製家具の資材として需要が高い広葉樹材＝高山市新宮町、県森林組合連合会飛騨林産物共販所。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
