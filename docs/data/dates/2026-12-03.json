@@ -34,9 +34,16 @@
     "summary": "・住友林業は3日、2026年12月期に政策保有株式の売却益148億円を計上すると発表した。\n・同社は26年12月期に投資有価証券売却益など特別利益を275億円計上する計画だ。\n・住友林業は25年末時点で政策保有株を時価ベースで1056億円保有する。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住友林業、政策保有株の売却益148億円計上 成長投資に充当",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZmhRWlI5VVU0ZkcwU01qcnpJODcxNWlQdzVvMURfYlZMdU1LU0x3SU5ieEpXSC1ucWZhamgzd3g5NFM1QUt0TExTUjI3Z0FIbEYtV3JmbzR6ZEd2VUk4ZV9JQXJjUVVPNDgxQQ?oc=5",
+        "source": "日本経済新聞",
+        "published_at": "2026-12-03 18:12"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -48,7 +55,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【開催情報 第二弾】東京の森林・林業・森のめぐみを五感で感じる体験型イベント「山しごと体感フェスティバル」EXIT、QuizKnock（山本祥彰さん・ふくらPさん）がアンバサダーに就任！",
@@ -93,7 +100,7 @@
     "summary": "・横浜市泉区の高校１年の女子生徒（１６）を誘拐した疑いで逮捕された雄鹿真容疑者（３３）は宮城県利府町で育ち、１８歳で県内の林業関連会社に入った。\n・人間関係が悪化して退社し、職場を転々。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 48,
+    "importance_score": 63,
     "is_featured": true,
     "related_articles": [
       {
@@ -111,6 +118,12 @@
       {
         "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男（共同通信）",
         "url": "https://news.yahoo.co.jp/articles/3dad137f86dffe8b997509c35d3f374b208a3ba8",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 16:12"
+      },
+      {
+        "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男（共同通信）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBERS1jMnZNT3MzX0Nra0tNbFc5TFkxTUhORDhRamQ1Q1N0NmVYM2pVVVVIX1J1bks3RUpjVTBrYUp4Y2VCRU8zSnhIYUtTbGlxWUUwUGlNZlg3eWl6OXB2TWNrYUxSLXV5dEFublZSbFhIR3hLVExtTW9OQWFyNnM?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-03 16:12"
       }
@@ -334,9 +347,9 @@
     "summary": "・国産材普及へ連携/林業復活・地域創生会議/JAPICら。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",

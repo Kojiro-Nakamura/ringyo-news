@@ -106,9 +106,16 @@
     "summary": "・北海道移住などを考えていて、仕事を探している、林業について気になっている、どう始めたらいいかわからない⽅など、ご興味のある⽅は是⾮会場にお越しください！\n・林業への就職に関する専⾨家や林業専門学校の職員、道内の林業の情報に精通している職員がお待ちしております！\n・北海道の大自然で働くことができる北海道林業について対面で相談できる今年最後の機会です！",
     "summary_type": "auto",
     "category": "業界・一般",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【お知らせ】北海道移住‧交流フェア2026名古屋会場「北海道で林業はじめませんか？」ブース出展について",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iamNXbnp2QVlqNm12ZV9oTkRuOHJUUy0tTXdadi1NOFd5eW1tUktZUGlla2Z1bGlPam8tM09NVkw1YnFYaFAwVUJ0b21oXzI1VXdyR0pOQ3hsUGU0a05fY1AtYmRHbnJ1UUZwYnRR?oc=5",
+        "source": "北海道のホームページ",
+        "published_at": "2026-11-25 11:04"
+      }
+    ]
   },
   {
     "article_date": "2026-11-25",
@@ -355,7 +362,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "森林保全で森林組合と協定 水源保全や生物多様性を体感する場へ パルシステム",

@@ -55,7 +55,7 @@
     "summary_type": "auto",
     "category": "業界・一般",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【事後レポート】みなかみ町自伐型林業体験研修2026",
@@ -100,14 +100,20 @@
     "summary": "・既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 18,
-    "is_featured": false,
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
         "url": "https://www.jiji.com/jc/article?k=000000187.000065544&g=prt",
         "source": "時事ドットコム",
         "published_at": "2026-11-30 12:46"
+      },
+      {
+        "title": "既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000187.000065544.html",
+        "source": "PR TIMES",
+        "published_at": "2026-11-30 11:00"
       }
     ]
   },
@@ -173,7 +179,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "町の約77％が森林。愛媛県内子町で林業カルチャー誌『ヘイヘイ報』創刊",
@@ -231,12 +237,18 @@
     "summary": "・小国杉の利活用に力を入れるソフトウエア会社「アステリア」（東京）が使用する、2027年用カレンダーの製作が進んでいる。\n・スタンドに小国杉、カレンダーや包装に紙を使う「脱プラスチック」が特徴で、12月上旬までに2400個を完成させる。\n・ライダーよ、集え高森町へ　東京で人気、あのカフェが移転開業。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 21,
-    "is_featured": false,
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "小国杉スタンドのカレンダー、製作進む 小国町森林組合 東京のソフト会社が利用",
         "url": "https://kumanichi.com/articles/2062596",
+        "source": "熊本日日新聞社",
+        "published_at": "2026-11-30 11:50"
+      },
+      {
+        "title": "小国杉スタンドのカレンダー、製作進む 小国町森林組合 東京のソフト会社が利用",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BZkc4X2p0WmhuMEhvOU83YzdaVVZLTTR5RFpvcEVwQXgzQUFoTlJ2YmN3TkdFT0J2NE9xeHBmTVNEOFVDMFhCRWpXUEowR2M?oc=5",
         "source": "熊本日日新聞社",
         "published_at": "2026-11-30 11:50"
       }

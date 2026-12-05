@@ -8,9 +8,9 @@
     "summary": "・天竜森林組合、浜松市補助金巡り不適切処理 林業の装備品購入費、納入前分も含めて申請。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -21,6 +21,8 @@
     "summary": "・ヒノキを中心とした香川県産の木材の利活用を進めようと、香川県まんのう町に建設している製材工場の見学会がきょう（4日）、開かれました。\n・まんのう町で建設中の製材工場を訪れたのは、県内の工務店や木材加工会社の担当者らおよそ60人です。\n・県によりますと、これまで県内には大規模な製材工場がなく、県産木材の8割を県外で加工していました。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 54,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会（KSB瀬戸内海放送）",
@@ -40,9 +42,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-04 16:38"
       }
-    ],
-    "importance_score": 54,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -92,12 +92,18 @@
     "summary": "・パルシステム連合会多様な経験から広げる視野パルシステムグループが設立した一般財団法人パルシステム若者応援基金（本部：東京都新宿区、理事長：渋澤温之）は11月29日（日）、南都留森林組合（山梨県都留市、杉本光男組合長）で奨学生3人が林業を学ぶ社会体験プログラムを実施しました。\n・南都留森林組合では、教育や福祉、政治などの分野で学ぶ奨学生3人が、パルシステムや多様な組織と協働し、森を軸とした地域づくりを目指す活動と森林管理の重要性を学び、実際に間伐作業を体験しました。\n・2023年12月1日、「一般財団法人パルシステム若者応援基金」を設立し、制度の管理を移管し、運営しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 21,
-    "is_featured": false,
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
         "url": "https://predge.jp/pr/367646/",
+        "source": "PR EDGE",
+        "published_at": "2026-12-04 10:10"
+      },
+      {
+        "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lWnl6TlFIZTNmUGsxek13Uy1sbE9CclJaUWZNRHpEdEtzeVhUbXpPemlHT1hCVERjc0l1VUZiNkltdw?oc=5",
         "source": "PR EDGE",
         "published_at": "2026-12-04 10:10"
       }
@@ -112,13 +118,19 @@
     "summary": "・エヌ・シー・エヌ<7057>は、同社独自の木造建築システム「SE構法」を採用した建築物が相次いで外部評価を獲得したと発表した。\n・また10月には、大規模木造店舗「無印良品 那珂川」「無印良品 精華台」が令和8年度木材利用推進コンクールで優秀賞を受賞した。\n・同社の2027年3月期上期の大規模木造建築(非住宅)分野の売上高は前年同期比20.1%増の14.38億円となり、第2四半期(7-9月)の構造計算出荷数は四半期ベースで過去最高の81棟に達した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 30,
+    "importance_score": 45,
     "is_featured": true,
     "related_articles": [
       {
         "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ",
         "url": "https://kabutan.jp/news/marketnews/?&b=n202612040815",
         "source": "株探",
+        "published_at": "2026-12-04 13:05"
+      },
+      {
+        "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ(フィスコ)",
+        "url": "https://finance.yahoo.co.jp/news/detail/51afdb01d89f02887a4c99fd3900116248250eb8",
+        "source": "Yahoo!ファイナンス",
         "published_at": "2026-12-04 13:05"
       }
     ]
@@ -132,9 +144,9 @@
     "summary": "・林業の仕事 キャラがＰＲ 南部町森林組合が制作。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -148,6 +160,19 @@
     "importance_score": 3,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "レディオヘッド 来日公演収益の一部を坂本龍一さん創設の森林保全団体に寄付へ 活動共にする林業の会社は（TOSテレビ大分）",
+    "url": "https://news.yahoo.co.jp/articles/39a8a25b91c75c636e053d8e094bb6cf71591304",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-04 10:55",
+    "summary": "・◆故・坂本龍一さん（ 2010年 ）「荒れた森にお金をかければ森自体が健康になってCO2の吸収量が増える」今回寄付を受けるモア・トゥリーズを創立したのが世界的なミュージシャンで2023年に亡くなった坂本龍一さんです。\n・◆故・坂本龍一さん「森林もそうだが大事なのは森に従事している実際に働く人たちの情熱。\n・活動を行う団体を創設したのが2023年に亡くなったミュージシャンの坂本龍一さんです。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-04",
@@ -191,9 +216,16 @@
     "summary": "・2025年大阪・関西万博の「住友館」で使われた外壁パネルの一部が、横浜のパビリオンに引き継がれます。\n・住友林業は2026年11月27日、２０２７年国際園芸博覧会（GREEN×EXPO 2027）に出展する住友林業館「ひゃくの森」の最新情報を発表しました。\n・このとき、愛媛県にある住友の山に植えられた木が、2025年大阪・関西万博の「住友館」の外壁に使われました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "住友林業館「ひゃくの森」、大阪・関西万博の外壁を再利用。2027年3月開幕の横浜・国際園芸博覧会へ",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Kb294N1lCZ1JicFEycXFOVExoTWkwa19Oc2o3MjUyclZ6U3BNekhLVUxBZVdFSURSZWltRHZNaHZkYXpxMWc?oc=5",
+        "source": "MICE TIMES ONLINE",
+        "published_at": "2026-12-04 09:49"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -204,9 +236,9 @@
     "summary": "・全国ワークスタイル変革大賞実行委員会（事務局：一般社団法人日本デジタルトランスフォーメーション推進協会）は、2026年12月16日（水）に東京で開催する「全国ワークスタイル変革大賞2026 全国大会」のなかで、2025年の受賞企業2社によるトーク「あれから1年、現場はどう変わったか」を開催します。\n・2025年の全国大会で「働き方改革とWell-beingと時々林業DX～木を伐らない林業～」を発表。\n・一般社団法人日本デジタルトランスフォーメーション推進協会のプレスリリース（2026年12月4日 09時30分）「木を伐らない林業」と「老舗ホテル再生」、受賞から1年で現場はどう変わったか。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -394,7 +426,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 27,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "仕入れは四半世紀前…巨大ケヤキ原木、ついに売れた! 樹齢500年、直径1.5m 三田の製材所|三田",

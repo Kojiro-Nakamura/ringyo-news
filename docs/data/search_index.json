@@ -8,6 +8,8 @@
     "summary": "・香川県産木材使った製材工場 建設現場を見学 まんのう町に来春完成予定。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 18,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "香川県産木材を使った製材工場　まんのう町に来春完成予定　建設現場で構造見学会",
@@ -15,9 +17,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-05 00:30"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-05",
@@ -28,9 +28,9 @@
     "summary": "・オーシカ（東京都）は25日、緊迫する中東情勢の動向次第では今後、石化製品の供給制限や価格改定の打診を行う可能性があることを明らかにした。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -41,9 +41,9 @@
     "summary": "・静岡　天竜浜名湖鉄道が整備中の宿泊施設　寝室にスギ材の耐震シェルター設置　天竜二俣駅、来春開業へCFも開始。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -54,9 +54,9 @@
     "summary": "・同プロジェクトは、「エリートツリー」の苗木を、三井不動産レジデンシャル分譲マンションの入居者などに自宅で約1年間育苗してもらい、その後日本製紙の社有林へ植林する取り組み。\n・「エリートツリー」は、従来品種と比べて成長性やCO2吸収量が約1.5倍と高く、花粉量が一般的なスギ・ヒノキの半分以下で通直性にも優れているという。\n・このほど、2025年5月に実施した第1弾イベントの参加者が育てた「エリートツリー」苗木150本以上を回収し、日本製紙の社有林への植林が完了した。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -67,9 +67,9 @@
     "summary": "・岐阜県白川町役場の新庁舎で３日、東濃ヒノキのクリスマスツリー（高さ約４メートル）が飾り付けられるなどクリスマスイベントの準備作業が始まった。\n・クリスマスイベントは、「この町に住んでいて良かった」と実感できる一日を目指し、今年１月に開庁した新庁舎で５日午後３時から行われる。\n・新庁舎はカフェやテラスなども設けられ、住民らの憩いの場ともなっている。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -80,9 +80,9 @@
     "summary": "・Google検索で北海道新聞デジタルを見つけやすく。\n・ウッドデザイン賞を受賞した椅子と、デザイン・製作を手掛けた林産加工吉井木材の小室信さん。\n・【芦別】市内の製材会社「林産加工吉井木材」（上芦別町）が北海道産トドマツで製作した椅子が、木を使った優れたデザイン製品などに贈られる2026年度の「ウッドデザイン賞」を受賞した。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -93,9 +93,9 @@
     "summary": "・岩手県大船渡市では山林火災の被災木の活用が大きな課題となっています。\n・3日から被災木で作った名札の着用を始めたのは、渕上清市長を含む大船渡市の課長補佐級以上の職員117人です。\n・無投票での再選で3日が2期目のスタートとなった渕上市長は、被災木の名札を胸に、山林火災からの復旧に取り組む職員たちを激励しました。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -106,9 +106,9 @@
     "summary": "・木材供給を手掛けるマルオカ（長野市）が、地域産材の活用提案を進めている。\n・2025年1月には長野県東御市のあさま工場内に木造トラスを用いた23mスパンの建屋を地域産のカラマツで建設した。\n・市場流通材を用いた軸組構法を前提に中大規模木造建築を普及しようと、トラスや高耐力壁などの開発を手掛けてきた一環だ。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -119,9 +119,9 @@
     "summary": "・キンコーズは石川県の木工所で生まれるかんな屑を、クリスマスリースとかんなボールに変えるワークショップを12月12日に名古屋で開く。\n・キンコーズは、石川県で回収した古紙を県内で再生するオリジナル再生紙「おきあがみ」を開発してきた。\n・キンコーズ・ジャパンがコングレと共同で、12月12日に名古屋のウィルあいちでワークショップを開く。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -132,9 +132,9 @@
     "summary": "・梅の一大産地・和歌山県みなべ町で、果樹の内部を食い荒らし枯死させる特定外来生物「クビアカツヤカミキリ」（通称・クビアカ）の被害対策が進められている。\n・来夏に成虫が産卵し始めるまでの対策が重要で、防除ネットの設置や耕作放棄地で梅の伐採に取り組む農家らは「この冬が正念場」と気を引き締めている。\n・ネットによる対策のほか、町内の一部地域では有志の農家が１０月から耕作放棄地で梅の伐採に取り組む。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -145,9 +145,9 @@
     "summary": "・「美作ものづくり展示販売展」（天満屋津山店主催）が、岡山県津山市新魚町のアルネ津山1階中央コンコースで開かれ、美作地域の職人たちが手掛けた多彩な工芸品が来場者の目を楽しませている。\n・【写真】来年の干支・未をはじめ、動物を模した木工品並ぶブース。\n・県指定・郷土伝統的工芸品「作州絣（かすり）」、県重要無形文化財保持者の木地師・小椋芳之さんによる鶴山漆器、作州民芸協会の小林博道会長がすす竹で作った小物や昆虫の模型をはじめ、来年の干支（えと）・未（ヒツジ）を模した竹製玩具や木工品、縁起物の土人形、使いやすさを追求した陶芸や鍋、草木染めの和小物などがそろう。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -158,9 +158,9 @@
     "summary": "・大分合同新聞プレミアムオンライン「Gate」では、大分県内ニュースを中心に速報、イベント情報や世界の主要報道などを掲載しています。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -171,9 +171,9 @@
     "summary": "・２０２７（令和９）年３月に横浜市で開幕する国際園芸博覧会（花博）「ＧＲＥＥＮ×ＥＸＰＯ」で、メイン展示施設のテーマ館「ねっこ」に福島県産木材のカラマツとスギが採用された。\n・昨年開催された大阪・関西万博のシンボル「大屋根リング」の材料供給を担った藤寿産業（郡山市）が再び、県産材の加工や施工を担った。\n・来年９月末の閉幕後は、会場跡地に横浜市が整備する公園で恒久的に使われる。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -184,9 +184,9 @@
     "summary": "・米子空港（境港市佐斐神町）で１日、建築用の鳥取県産の木材を組んだ高さ３メートルの特製クリスマスツリーが登場した。\n・発光ダイオード（ＬＥＤ）７千球が音楽に合わせて輝き、搭乗前の利用客らを楽しませている。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -197,9 +197,9 @@
     "summary": "・天竜森林組合、浜松市補助金巡り不適切処理 林業の装備品購入費、納入前分も含めて申請。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -210,6 +210,8 @@
     "summary": "・ヒノキを中心とした香川県産の木材の利活用を進めようと、香川県まんのう町に建設している製材工場の見学会がきょう（4日）、開かれました。\n・まんのう町で建設中の製材工場を訪れたのは、県内の工務店や木材加工会社の担当者らおよそ60人です。\n・県によりますと、これまで県内には大規模な製材工場がなく、県産木材の8割を県外で加工していました。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 54,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会（KSB瀬戸内海放送）",
@@ -229,9 +231,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-04 16:38"
       }
-    ],
-    "importance_score": 54,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -281,12 +281,18 @@
     "summary": "・パルシステム連合会多様な経験から広げる視野パルシステムグループが設立した一般財団法人パルシステム若者応援基金（本部：東京都新宿区、理事長：渋澤温之）は11月29日（日）、南都留森林組合（山梨県都留市、杉本光男組合長）で奨学生3人が林業を学ぶ社会体験プログラムを実施しました。\n・南都留森林組合では、教育や福祉、政治などの分野で学ぶ奨学生3人が、パルシステムや多様な組織と協働し、森を軸とした地域づくりを目指す活動と森林管理の重要性を学び、実際に間伐作業を体験しました。\n・2023年12月1日、「一般財団法人パルシステム若者応援基金」を設立し、制度の管理を移管し、運営しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 21,
-    "is_featured": false,
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
         "url": "https://predge.jp/pr/367646/",
+        "source": "PR EDGE",
+        "published_at": "2026-12-04 10:10"
+      },
+      {
+        "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lWnl6TlFIZTNmUGsxek13Uy1sbE9CclJaUWZNRHpEdEtzeVhUbXpPemlHT1hCVERjc0l1VUZiNkltdw?oc=5",
         "source": "PR EDGE",
         "published_at": "2026-12-04 10:10"
       }
@@ -301,13 +307,19 @@
     "summary": "・エヌ・シー・エヌ<7057>は、同社独自の木造建築システム「SE構法」を採用した建築物が相次いで外部評価を獲得したと発表した。\n・また10月には、大規模木造店舗「無印良品 那珂川」「無印良品 精華台」が令和8年度木材利用推進コンクールで優秀賞を受賞した。\n・同社の2027年3月期上期の大規模木造建築(非住宅)分野の売上高は前年同期比20.1%増の14.38億円となり、第2四半期(7-9月)の構造計算出荷数は四半期ベースで過去最高の81棟に達した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 30,
+    "importance_score": 45,
     "is_featured": true,
     "related_articles": [
       {
         "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ",
         "url": "https://kabutan.jp/news/marketnews/?&b=n202612040815",
         "source": "株探",
+        "published_at": "2026-12-04 13:05"
+      },
+      {
+        "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ(フィスコ)",
+        "url": "https://finance.yahoo.co.jp/news/detail/51afdb01d89f02887a4c99fd3900116248250eb8",
+        "source": "Yahoo!ファイナンス",
         "published_at": "2026-12-04 13:05"
       }
     ]
@@ -321,9 +333,9 @@
     "summary": "・林業の仕事 キャラがＰＲ 南部町森林組合が制作。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -337,6 +349,19 @@
     "importance_score": 3,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "レディオヘッド 来日公演収益の一部を坂本龍一さん創設の森林保全団体に寄付へ 活動共にする林業の会社は（TOSテレビ大分）",
+    "url": "https://news.yahoo.co.jp/articles/39a8a25b91c75c636e053d8e094bb6cf71591304",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-04 10:55",
+    "summary": "・◆故・坂本龍一さん（ 2010年 ）「荒れた森にお金をかければ森自体が健康になってCO2の吸収量が増える」今回寄付を受けるモア・トゥリーズを創立したのが世界的なミュージシャンで2023年に亡くなった坂本龍一さんです。\n・◆故・坂本龍一さん「森林もそうだが大事なのは森に従事している実際に働く人たちの情熱。\n・活動を行う団体を創設したのが2023年に亡くなったミュージシャンの坂本龍一さんです。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-04",
@@ -380,9 +405,16 @@
     "summary": "・2025年大阪・関西万博の「住友館」で使われた外壁パネルの一部が、横浜のパビリオンに引き継がれます。\n・住友林業は2026年11月27日、２０２７年国際園芸博覧会（GREEN×EXPO 2027）に出展する住友林業館「ひゃくの森」の最新情報を発表しました。\n・このとき、愛媛県にある住友の山に植えられた木が、2025年大阪・関西万博の「住友館」の外壁に使われました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "住友林業館「ひゃくの森」、大阪・関西万博の外壁を再利用。2027年3月開幕の横浜・国際園芸博覧会へ",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Kb294N1lCZ1JicFEycXFOVExoTWkwa19Oc2o3MjUyclZ6U3BNekhLVUxBZVdFSURSZWltRHZNaHZkYXpxMWc?oc=5",
+        "source": "MICE TIMES ONLINE",
+        "published_at": "2026-12-04 09:49"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -393,9 +425,9 @@
     "summary": "・全国ワークスタイル変革大賞実行委員会（事務局：一般社団法人日本デジタルトランスフォーメーション推進協会）は、2026年12月16日（水）に東京で開催する「全国ワークスタイル変革大賞2026 全国大会」のなかで、2025年の受賞企業2社によるトーク「あれから1年、現場はどう変わったか」を開催します。\n・2025年の全国大会で「働き方改革とWell-beingと時々林業DX～木を伐らない林業～」を発表。\n・一般社団法人日本デジタルトランスフォーメーション推進協会のプレスリリース（2026年12月4日 09時30分）「木を伐らない林業」と「老舗ホテル再生」、受賞から1年で現場はどう変わったか。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -583,7 +615,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 27,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "仕入れは四半世紀前…巨大ケヤキ原木、ついに売れた! 樹齢500年、直径1.5m 三田の製材所|三田",
@@ -895,9 +927,16 @@
     "summary": "・住友林業は3日、2026年12月期に政策保有株式の売却益148億円を計上すると発表した。\n・同社は26年12月期に投資有価証券売却益など特別利益を275億円計上する計画だ。\n・住友林業は25年末時点で政策保有株を時価ベースで1056億円保有する。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住友林業、政策保有株の売却益148億円計上 成長投資に充当",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iZmhRWlI5VVU0ZkcwU01qcnpJODcxNWlQdzVvMURfYlZMdU1LU0x3SU5ieEpXSC1ucWZhamgzd3g5NFM1QUt0TExTUjI3Z0FIbEYtV3JmbzR6ZEd2VUk4ZV9JQXJjUVVPNDgxQQ?oc=5",
+        "source": "日本経済新聞",
+        "published_at": "2026-12-03 18:12"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -909,7 +948,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【開催情報 第二弾】東京の森林・林業・森のめぐみを五感で感じる体験型イベント「山しごと体感フェスティバル」EXIT、QuizKnock（山本祥彰さん・ふくらPさん）がアンバサダーに就任！",
@@ -954,7 +993,7 @@
     "summary": "・横浜市泉区の高校１年の女子生徒（１６）を誘拐した疑いで逮捕された雄鹿真容疑者（３３）は宮城県利府町で育ち、１８歳で県内の林業関連会社に入った。\n・人間関係が悪化して退社し、職場を転々。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 48,
+    "importance_score": 63,
     "is_featured": true,
     "related_articles": [
       {
@@ -972,6 +1011,12 @@
       {
         "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男（共同通信）",
         "url": "https://news.yahoo.co.jp/articles/3dad137f86dffe8b997509c35d3f374b208a3ba8",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 16:12"
+      },
+      {
+        "title": "18歳から林業、職場転々 夢は「人のため」、逮捕の男（共同通信）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBERS1jMnZNT3MzX0Nra0tNbFc5TFkxTUhORDhRamQ1Q1N0NmVYM2pVVVVIX1J1bks3RUpjVTBrYUp4Y2VCRU8zSnhIYUtTbGlxWUUwUGlNZlg3eWl6OXB2TWNrYUxSLXV5dEFublZSbFhIR3hLVExtTW9OQWFyNnM?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-03 16:12"
       }
@@ -1195,9 +1240,9 @@
     "summary": "・国産材普及へ連携/林業復活・地域創生会議/JAPICら。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -1539,9 +1584,9 @@
     "summary": "・ホンダモビリティランド株式会社（鈴鹿サーキット／モビリティリゾートもてぎ）森林保全活動を起点とした地域活性化と次世代育成の取り組みが評価森業アワード　ホンダモビリティランド株式会社（本社：三重県鈴鹿市）が運営するモビリティリゾートもてぎ（栃木県茂木町）は、林野庁が実施する森業アワードにおいて、準グランプリにあたる林野庁長官賞を受賞しました。\n・モビリティリゾートもてぎは、「人と自然とモビリティの共生」を理念に、開業以来取り組んできた森林保全活動を基盤として、観光、教育、モータースポーツ、地域連携を通じた森林価値の向上に取り組んでいます。\n・<モビリティリゾートもてぎの取り組み>・約420haの森林を20年以上継続的に保全・管理・生物多様性保全による5,800種超の植生物を確認・森林体験プログラムや環境教育の実施・地域・研究機関・企業との連携による価値創出・MotoGP(TM)日本グランプリ等の国際イベントを活用した森林価値の発信・森林資源を活用したトロフィープロジェクトなど循環型の取り組みグリーンパートナー【グリーンパートナー】今回の受賞に加え、モビリティリゾートもてぎは林野庁の「グリーンパートナー」として登録されており、森林保全活動を起点とした地域活性化や次世代育成、持続可能な社会づくりへの取り組みが評価されています。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-02",
@@ -1734,9 +1779,9 @@
     "summary": "・「林業職」といっても業務は多岐にわたり、林業の振興、県産材の需要拡大、林業技術の普及指導・研究、森林土木事業に関する企画・施工管理、森林・自然環境の保全、野生生物の保護管理、森づくり活動支援など、やりがいのある様々な業務を担当します。\n・2027年度採用の林業職を追加募集中です！２０２７年度採用の林業職の追加募集を開始しました。\n・令和８年度広島県職員採用試験（林業ほか）受験案内。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -1747,9 +1792,9 @@
     "summary": "・元林野庁の職員で「森林業漫画家」として活動する平田美紗子さん＝札幌市。\n・森林にまつわる魅力を伝える漫画家が札幌市にいる。\n・林野庁で働く傍ら多数の作品を手がけ、２月に早期退職。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -1760,9 +1805,9 @@
     "summary": "・毎月の給与から個人住民税・森林環境税が差し引かれていないかた（自営業のかたなど）は、市町村から送付された納付書で、2月1日（月曜日）までに納めてください。\n・お手元に納付書がない場合など、個人住民税・森林環境税についてのご相談はお住まいの市町村の納税担当課までお問合せください。\n・埼玉県の個人住民税第4期の納期限は2月1日です。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -2092,19 +2137,6 @@
     "summary": "・プラス株式会社（東京都港区　代表取締役社長　今泉忠久）は、国産材を活用したオフィス家具「MOKURAL（モクラル）」の新たなラインとして、既存のプラス製品を国産材仕様にした「MOKURAL edition（モクラル エディション）」を展開、2027年1月1日に発売します。\n・「MOKURAL edition」は、プラスの既存オフィス家具をベースに、国産材を組み合わせた製品ラインです。\n・「MOKURAL edition」を通じて、特別な家具だけではなく、日常的に使われるオフィス家具にも国産材を導入できる環境をつくり、オフィスから森林、そして未来へとつながる木材活用を提案します。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-01",
-    "title": "【モクコレ2026 Plus 第4弾リリース】「木」が新素材に、建物の基礎に、アートにも！国産木材の意外な活用事例を紹介「WOOD コレクション (モクコレ) 2026 Plus」",
-    "url": "https://www.jiji.com/jc/article?k=000000033.000090528&g=prt",
-    "source": "時事通信",
-    "published_at": "2026-12-01 00:30",
-    "summary": "・東京都は、国産木材の需要喚起と利用拡大を目的とした展示商談会「WOODコレクション（モクコレ）2026 Plus」を、2026年12月24日（木）・25日（金）の2日間、東京ビッグサイトにて開催します。\n・国産木材の活用は、建築・家具だけでなく、新たな素材開発や建築の基礎や土木分野における防災対策にも広がっています。\n・モクコレ 2026 Plusは、木材製品を展示・紹介する場にとどまらず、国産木材が産業・社会・暮らしの課題に対して、どのような価値や解決策を生み出すのかを提示していきます。",
-    "summary_type": "auto",
-    "category": "林政・施策",
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
