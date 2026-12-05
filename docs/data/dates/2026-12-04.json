@@ -1,6 +1,51 @@
 [
   {
     "article_date": "2026-12-04",
+    "title": "天竜森林組合、浜松市補助金巡り不適切処理 林業の装備品購入費、納入前分も含めて申請",
+    "url": "https://www.chunichi.co.jp/article/1349031",
+    "source": "中日新聞Web",
+    "published_at": "2026-12-04 20:14",
+    "summary": "・天竜森林組合、浜松市補助金巡り不適切処理 林業の装備品購入費、納入前分も含めて申請。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "香川県産木材使った製材工場 建設現場を見学 まんのう町に来春完成予定（2026年12月4日掲載）｜RNC NEWS NNN",
+    "url": "https://news.ntv.co.jp/n/rnc/category/economy/rn8de1f808ff99481c9cda5df0a480d9ee",
+    "source": "日テレNEWS NNN",
+    "published_at": "2026-12-04 19:40",
+    "summary": "・ヒノキを中心とした香川県産の木材の利活用を進めようと、香川県まんのう町に建設している製材工場の見学会がきょう（4日）、開かれました。\n・まんのう町で建設中の製材工場を訪れたのは、県内の工務店や木材加工会社の担当者らおよそ60人です。\n・県によりますと、これまで県内には大規模な製材工場がなく、県産木材の8割を県外で加工していました。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [
+      {
+        "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会（KSB瀬戸内海放送）",
+        "url": "https://news.yahoo.co.jp/articles/ad628846e862897490919395499c01155b6cb2aa?source=rss",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:38"
+      },
+      {
+        "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会（KSB瀬戸内海放送）",
+        "url": "https://news.yahoo.co.jp/articles/ad628846e862897490919395499c01155b6cb2aa",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:38"
+      },
+      {
+        "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会 (KSB瀬戸内海放送)",
+        "url": "https://news.yahoo.co.jp/articles/ad628846e862897490919395499c01155b6cb2aa/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:38"
+      }
+    ],
+    "importance_score": 54,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-04",
     "title": "農業、林業、水産業における食品安全管理 ― 安全で持続可能な農業の発展。",
     "url": "https://www.vietnam.vn/ja/quan-ly-an-toan-thuc-pham-nong-lam-thuy-san-phat-trien-nong-nghiep-an-toan-ben-vung",
     "source": "Vietnam.vn",
@@ -8,22 +53,9 @@
     "summary": "・農業、林業、水産業における食品安全は、公衆衛生に直接的に重要であり、地域農産物の評判、品質、市場性にも影響を及ぼします。\n・これは、製品品質の向上、消費者の権利保護、そして安全かつ持続可能な農業開発の促進に貢献します。\n・輸入食品の検査に関しては、専門機関が34件の書類（606,740トン相当）を受理、検査し、食品安全要件への適合性を確認する証明書を発行しました。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-12-04",
-    "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会（KSB瀬戸内海放送）",
-    "url": "https://news.yahoo.co.jp/articles/ad628846e862897490919395499c01155b6cb2aa?source=rss",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-04 16:38",
-    "summary": "・香川県まんのう町に県産の木材などを使って大規模な製材工場が建設されています。\n・香川県産の木材と鋼材を組み合わせた構法を用いて2027年3月末に完成予定です。\n・香川県森林組合連合会の製材工場の完成で県産ヒノキを中心に、年間3万立方メートルの原木の利用が見込まれています。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "related_articles": [],
-    "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -34,9 +66,9 @@
     "summary": "・代表を務める奥川季花さんが重視するのが、それぞれの環境に合わせた森林管理だ。\n・この点に着目し、ソマノベースでは森林管理を支える仕組みづくりに取り組んでいます」。\n・森林管理に必要な財源の多くを国や自治体からの補助金が占めているのが現状だ。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -47,9 +79,9 @@
     "summary": "・東京大学大学院農学生命科学研究科国際農業開発学コース(IPADS)博士後期課程のエリザベス・シアントゥリさん(SPRING GXフェロー)と同研究科の香坂玲教授からなる研究チームは、インドネシアの社会林業に関する法規制が、実質的な地方分権を実現するための法的・制度的基盤となっているかを検証した。\n・こうした社会林業の目標を実現する上で、誰が参加できるのか、何を決定できるのか、誰に対して説明責任を負うのかを定める法規制は、重要な役割を果たす。\n・法規制の設計が、関与する主体の範囲や権限・説明責任の配分をどのように規定しているのかを明らかにすることで、本研究は地域住民による森林管理をめぐる議論と、より公平な小規模林業のバリューチェーンの構築に貢献するものである。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -60,6 +92,8 @@
     "summary": "・パルシステム連合会多様な経験から広げる視野パルシステムグループが設立した一般財団法人パルシステム若者応援基金（本部：東京都新宿区、理事長：渋澤温之）は11月29日（日）、南都留森林組合（山梨県都留市、杉本光男組合長）で奨学生3人が林業を学ぶ社会体験プログラムを実施しました。\n・南都留森林組合では、教育や福祉、政治などの分野で学ぶ奨学生3人が、パルシステムや多様な組織と協働し、森を軸とした地域づくりを目指す活動と森林管理の重要性を学び、実際に間伐作業を体験しました。\n・2023年12月1日、「一般財団法人パルシステム若者応援基金」を設立し、制度の管理を移管し、運営しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
@@ -67,9 +101,7 @@
         "source": "PR EDGE",
         "published_at": "2026-12-04 10:10"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -80,8 +112,28 @@
     "summary": "・エヌ・シー・エヌ<7057>は、同社独自の木造建築システム「SE構法」を採用した建築物が相次いで外部評価を獲得したと発表した。\n・また10月には、大規模木造店舗「無印良品 那珂川」「無印良品 精華台」が令和8年度木材利用推進コンクールで優秀賞を受賞した。\n・同社の2027年3月期上期の大規模木造建築(非住宅)分野の売上高は前年同期比20.1%増の14.38億円となり、第2四半期(7-9月)の構造計算出荷数は四半期ベースで過去最高の81棟に達した。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 30,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ",
+        "url": "https://kabutan.jp/news/marketnews/?&b=n202612040815",
+        "source": "株探",
+        "published_at": "2026-12-04 13:05"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "林業の仕事 キャラがＰＲ 南部町森林組合が制作",
+    "url": "https://www.sannichi.co.jp/article/2026/12/04/80737742",
+    "source": "sannichi.co.jp",
+    "published_at": "2026-12-04 11:35",
+    "summary": "・林業の仕事 キャラがＰＲ 南部町森林組合が制作。",
+    "summary_type": "auto",
+    "category": "森林管理・地域",
     "related_articles": [],
-    "importance_score": 15,
+    "importance_score": 0,
     "is_featured": false
   },
   {
@@ -93,9 +145,9 @@
     "summary": "・兵庫運河に1社だけ残った製材所 創業95年、輸入材から神戸の森へ [兵庫県]。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -106,6 +158,8 @@
     "summary": "・建築用材の自給率56％に上昇も、製材用材は需要減。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "2025年木材需給　建築用材の自給率56％に上昇",
@@ -113,9 +167,7 @@
         "source": "日刊木材新聞",
         "published_at": "2026-12-04 06:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -126,6 +178,32 @@
     "summary": "・今回の成果は、船舶燃料に対する規制の効果が、港湾周辺だけでなく、内陸の森林地域にも現れることを示したものです。\n・このため、国際海事機関（IMO）は、大気環境の改善と人の健康の保護を目的として、2020年1月1日から、排出規制海域の外で使われる船舶燃料の硫黄分の上限を、3.5％から0.5％（質量比）へ引き下げました（IMO 2020）。\n・本研究は、船舶燃料の硫黄規制（IMO 2020）の効果が、沿岸や港湾にとどまらず、内陸の森林地域の降水にも検出されることを、長期の観測データによって示しました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
+    "importance_score": 12,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "住友林業館「ひゃくの森」、大阪・関西万博の外壁を再利用。2027年3月開幕の横浜・国際園芸博覧会へ",
+    "url": "https://micetimes.jp/sfcexpo27/",
+    "source": "MICE TIMES ONLINE",
+    "published_at": "2026-12-04 09:49",
+    "summary": "・2025年大阪・関西万博の「住友館」で使われた外壁パネルの一部が、横浜のパビリオンに引き継がれます。\n・住友林業は2026年11月27日、２０２７年国際園芸博覧会（GREEN×EXPO 2027）に出展する住友林業館「ひゃくの森」の最新情報を発表しました。\n・このとき、愛媛県にある住友の山に植えられた木が、2025年大阪・関西万博の「住友館」の外壁に使われました。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "「木を伐らない林業」と「老舗ホテル再生」、受賞から1年で現場はどう変わったか。2025年受賞者トークを「全国ワークスタイル変革大賞2026 全国大会」で開催 12月16日（水）東京",
+    "url": "https://prtimes.jp/main/html/rd/p/000000200.000115435.html",
+    "source": "PR TIMES",
+    "published_at": "2026-12-04 09:30",
+    "summary": "・全国ワークスタイル変革大賞実行委員会（事務局：一般社団法人日本デジタルトランスフォーメーション推進協会）は、2026年12月16日（水）に東京で開催する「全国ワークスタイル変革大賞2026 全国大会」のなかで、2025年の受賞企業2社によるトーク「あれから1年、現場はどう変わったか」を開催します。\n・2025年の全国大会で「働き方改革とWell-beingと時々林業DX～木を伐らない林業～」を発表。\n・一般社団法人日本デジタルトランスフォーメーション推進協会のプレスリリース（2026年12月4日 09時30分）「木を伐らない林業」と「老舗ホテル再生」、受賞から1年で現場はどう変わったか。",
+    "summary_type": "auto",
+    "category": "流通・市場",
     "related_articles": [],
     "importance_score": 12,
     "is_featured": false
@@ -152,9 +230,9 @@
     "summary": "・【長崎県の”いま”を伝える】～ みジカなナガサキ ～長崎県の森林の約4割は、スギやヒノキなど、人が植えて長い年月をかけて育ててきた人工林です。\n・その森を守り育てながら私たちの暮らしに役立つ木材を生み出す仕事が「林業」です。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -165,9 +243,9 @@
     "summary": "・（前編からつづく）鹿児島県の曽於地区森林組合は、1977年11月に輝北町・松山町・志布志町・有明町・大崎町の５森林組合が合併して発足した。\n・遠藤日雄・元鹿児島大学教授は、同森林組合の伊知地和江・代表理事組合長及び米森竜一・理事兼課長との「対論」を深めていく。\n・曽於地区森林組合の伊知地組合長は、10月21日に東京都内で開催された今年度（2026年度）の「全国森林組合代表者大会」*1に出席し、約700人の関係者を前に意見表明を行って同森林組合の近況などを伝えた。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -178,9 +256,9 @@
     "summary": "・今年度（2026年度）の「全国林業普及研修大会」が11月30日に東京都千代田区の全国町村会館で開催され、都道府県の林業普及指導員や全国の林業研究グループの会員など約120名が参加した。\n・４月１日付けで齋藤正氏に代わって全国林業研究グループ連絡協議会の会長に就任した黒田仁志氏が冒頭に挨拶し、「主伐・再造林の重要性が一段と増している中で、育林作業はいまだに多くの労力を要しており、労働力の確保と技術開発が急務となっている」との認識を示し、「このような課題の解決に必要な最新の知識・技術や関連施策の動向をそれぞれの地域に合うかたちで提供する林業普及の活動は益々重大性を増していく」と強調した。\n・全国林業研究グループ連絡協議会（全林研、東京都千代田区、黒田仁志会長）と日本森林技術協会（日林協、同、小島孝文理事長）は、「森林・林業技術の開発及び地域普及に関する協定」を７月22日に締結し、ICT。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -191,9 +269,9 @@
     "summary": "・渡辺製材所（塩谷）知事賞。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -295,6 +373,8 @@
     "summary": "・「第17回日田の木と暮らしのフェア」のチラシ。\n・「第17回日田の木と暮らしのフェア」が6日午前10時～午後4時、大分県日田市のパトリア日田で開かれる。\n・▶ 大分・日田市で「木と暮らしのフェア」　伐木実演や児童がクイズ出題。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "林業と木材に親しみを 木工挑戦やVRで木の伐採体験 12月6日、大分・日田市でフェア",
@@ -302,9 +382,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-04 06:00"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -315,9 +393,16 @@
     "summary": "・樹齢５００年とみられるケヤキの原木が売れた－。\n・三田市の西本製材所から、そんな電話が寄せられた。\n・四半世紀が過ぎたこの秋、ついに、うなぎ料理店などを展開する宝塚市の会社が手を挙げた。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
-    "importance_score": 12,
-    "is_featured": false
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "仕入れは四半世紀前…巨大ケヤキ原木、ついに売れた! 樹齢500年、直径1.5m 三田の製材所|三田",
+        "url": "http://www.kobe-np.co.jp/news/sanda/202612/0021100716.shtml",
+        "source": "神戸新聞",
+        "published_at": "2026-12-04 05:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",

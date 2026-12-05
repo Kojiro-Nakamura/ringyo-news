@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 18,
-    "is_featured": false,
+    "is_featured": true,
     "related_articles": []
   },
   {
@@ -31,5 +31,18 @@
         "published_at": "2026-09-14 05:20"
       }
     ]
+  },
+  {
+    "article_date": "2026-09-14",
+    "title": "特集 森林資源の循環利用の確立に向けて～木材利用と再造林をつなぐ～",
+    "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r7hakusyo_h/summary/s_tokusyu.html",
+    "source": "林野庁ホームページ",
+    "published_at": "2026-09-14 03:14",
+    "summary": "・持続可能な社会の実現に向けて、気候変動対策、生物多様性の保全など国際的な取組が進められる中、森林やそこから生産される木材は重要な役割を発揮。\n・➢ また、森林から生産される木材を建築物等に利用することは、森林が固定した炭素を長期的に貯蔵することとなるほか、木材は製造・加工時のエネルギー消費が他資材よりも比較的少ないなど、二酸化炭素の排出削減にも貢献。\n・気候変動対策や生物多様性等への対応の必要性から、民間においても森林の多面的機能や木材利用の効果に対する関心が向上。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 15,
+    "is_featured": false
   }
 ]

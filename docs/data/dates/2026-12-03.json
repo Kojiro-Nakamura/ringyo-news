@@ -165,7 +165,7 @@
     "summary_type": "auto",
     "category": "森林管理・地域",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "林業分野特化、白神森林組合で勤務へ 能代市の協力隊に山形出身・赤塚さん着任",
@@ -184,9 +184,16 @@
     "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・脱炭素、森林活用、そしてCLTへ～』の記事ページです。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1979973",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-03 09:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -236,9 +243,9 @@
     "summary": "・国交省「優良木造建築物事業」普及枠、第2回募集で8件採択。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -317,6 +324,19 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "国産材普及へ連携/林業復活・地域創生会議/JAPICら",
+    "url": "https://www.kensetsunews.com/archives/1317503",
+    "source": "建設通信新聞Digital",
+    "published_at": "2026-12-03 04:55",
+    "summary": "・国産材普及へ連携/林業復活・地域創生会議/JAPICら。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
