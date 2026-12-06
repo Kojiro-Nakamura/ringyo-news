@@ -42,7 +42,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "住友林業、政策保有株の売却益148億円計上 成長投資に充当",
@@ -107,9 +107,9 @@
     "summary": "・健全な森林の造成及び資源の循環利用を進めることで、森林の有する多面的機能を持続的に発揮させるため、県内で実施される森林整備（人工造林、間伐等）に対し補助金を交付しています。\n・なお、計画的かつ効率的な森林整備を推進するため、森林経営計画の有無や補助対象林齢等で事業ごとに棲み分けを図るとともに、補助要件が厳しい事業ほど補助金額が高くなるよう設定しています。\n・森林育成事業では、「森林経営計画」に基づく計画的かつ効率的な森林整備を推進するため、全事業を通じて最も高い補助率により補助金を交付しています。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -197,13 +197,19 @@
     "summary": "・秋田県能代市が本年度初めて募集した林業分野の地域おこし協力隊に山形県天童市出身の赤塚健一郎さん（４８）が着任した。\n・白神森林組合（能代市能代町）に勤務し、組合職員とともに森林の維持管理作業や経営管理事業の推進に携わる。\n・赤塚さんは自動車販売会社などを経て、２０１９年から通算５年間、東北森林管理局山形森林管理署の非常勤職員として林道整備や境界調査などの業務を経験した。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "importance_score": 24,
-    "is_featured": false,
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林業分野特化、白神森林組合で勤務へ 能代市の協力隊に山形出身・赤塚さん着任",
         "url": "https://www.47news.jp/15324464.html",
         "source": "47NEWS",
+        "published_at": "2026-12-03 13:15"
+      },
+      {
+        "title": "林業分野特化、白神森林組合で勤務へ 能代市の協力隊に山形出身・赤塚さん着任",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uVDIzUDZQTGdvOGwzTHR2LXRCNkE1UGkxdUpyQmJJaWJZNElJRlhibmp5RzBhU2tEaWJpNlpqR0xuNXhiM1lDZFd2NzBmOFRjQTlsT2RqclNwazJ0aUNrSG9n?oc=5",
+        "source": "秋田魁新報電子版",
         "published_at": "2026-12-03 13:15"
       }
     ]
@@ -217,12 +223,18 @@
     "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・脱炭素、森林活用、そしてCLTへ～』の記事ページです。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 27,
+    "importance_score": 42,
     "is_featured": true,
     "related_articles": [
       {
         "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
         "url": "https://www.okinawatimes.co.jp/articles/-/1979973",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-03 09:00"
+      },
+      {
+        "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kMC1fbmxfSGh3Y3F2bWh0Q2h2M3pSN29JaG14cmQ0MEtubzJHb3g5XzJNalJKbHE3a2Z0WEZxVWQ0WmFQRlJWbm5kaWJuMmFuRTdERm1QMDhoZFliZHc?oc=5",
         "source": "沖縄タイムス社",
         "published_at": "2026-12-03 09:00"
       }
@@ -276,9 +288,16 @@
     "summary": "・国交省「優良木造建築物事業」普及枠、第2回募集で8件採択。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "国交省「優良木造建築物事業」普及枠、第2回募集で8件採択",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pSVdaM3NJR0UxMVkxUjEzbHJ1eUF4V3ZBZG03RjZhYjVuNW43bFdTRklwV1lZNGFsTk1QQjV4aXplazFPVi1xejlpQ1RoUVJHdFE?oc=5",
+        "source": "新建ハウジング",
+        "published_at": "2026-12-03 08:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",

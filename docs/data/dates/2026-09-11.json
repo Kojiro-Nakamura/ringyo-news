@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -21,9 +21,16 @@
     "summary": "・「再造林（さいぞうりん）」って知っていますか？「伐って、使って、植えて、育てる」森林資源の循環利用を推進し、みやざきの豊かな森林を次の世代に引き継いでいきましょう！是非、ご覧ください！",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "未来へつながる再造林ラップ篇",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2ZDYll4TjNLaHdIUmpRWXhCSTYtTXFGeU4xcVVvNDAxNDRxLXRxREJtQUN3ZW55OUxyWTlXdkNFMDRwUW9CR3h2UzlxQlFYbTZmdkhZSnRYOXZESy1DYUZxemZ4Q3R1TUJEWUxVd2RUT2RJMjQtWFNHT3U0V3E5VG53?oc=5",
+        "source": "宮崎県",
+        "published_at": "2026-09-11 08:22"
+      }
+    ]
   },
   {
     "article_date": "2026-09-11",

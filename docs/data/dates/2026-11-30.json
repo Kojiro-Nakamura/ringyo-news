@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "森林管理・地域",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【中継】宮城2遺体 発見現場は宮城・山形県境の山中 周囲に住宅は無く住民も「用事が無い限り来ることはない」 逮捕の男は過去に林業のアルバイト",
@@ -41,9 +41,16 @@
     "summary": "・住友林業、国産材LSL工場建設へWood Nextに資本金180億円。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "住友林業、国産材LSL工場建設へWood Nextに資本金180億円",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVW15QTNOTUtLYzRla3JISHFzX0liX3daREFGX0l2enFFaG5MZ29zTW5DUnhhaC1SRG03VzM4YWhfRVYteFpwNHN0dnZhRU5IMzF5ZUI3dk41dV9xYmptMnFjVFVGVG5UcV96WFRiVXRBVEV3UHFZNFpsTU5hOEN4ZXdkVFlXR3dvakE?oc=5",
+        "source": "Tokyo Brief",
+        "published_at": "2026-11-30 19:58"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -87,9 +94,16 @@
     "summary": "・M&A住友林業は11月30日、国産材を用いた構造用LSL（木質系構造用材料）の製造を手掛ける完全子会社「Wood Next」（東京都千代田区）の設立を決めたと発表した。\n・新会社では国産材を活用した高強度構造用LSLの技術開発と製造に取り組む。\n・住友林業グループは2030年までの長期ビジョンで、原木を余すことなく段階的に利用し、低級材や端材の付加価値を高める「木材コンビナート」構想を掲げている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 18,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 33,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住友林業が新会社、国産材の供給網強化",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OcWFNa3NxeDhWUG13d3VfQ29OenJrcnI0X09iYm8yVm9JSl9nQmtsR3RPaUQyWkZxMVR3X0JCYnIzTld2X3JqQzVR?oc=5",
+        "source": "LOGISTICS TODAY",
+        "published_at": "2026-11-30 18:03"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -100,7 +114,7 @@
     "summary": "・既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 33,
+    "importance_score": 48,
     "is_featured": true,
     "related_articles": [
       {
@@ -113,6 +127,12 @@
         "title": "既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
         "url": "https://prtimes.jp/main/html/rd/p/000000187.000065544.html",
         "source": "PR TIMES",
+        "published_at": "2026-11-30 11:00"
+      },
+      {
+        "title": "既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売 定番家具4シリーズを国産材仕様に。",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FV18yQ2NESjd6dFNYRTBSWVZ1RlotT3prcUZvREk3bjJUSmdEM2JqNTlDM2wtdkh1bFlXVjhCYXhKbmNmZ1l5WTg1ODMtZGo4eU9SSWFGXzdpTi05M2NTTS1ySU1yOWdtR1ZXbENkb2luUQ?oc=5",
+        "source": "Infoseek",
         "published_at": "2026-11-30 11:00"
       }
     ]

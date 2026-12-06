@@ -92,9 +92,16 @@
     "summary": "・住友林業は再生可能エネルギー開発大手レノバとの資本関係を解消する。\n・住友林業は2025年12月末時点での政策保有株式1056億円（時価ベース）を27年12月末までに半減させる方針だ。\n・レノバとは16年から資本業務提携をしており、バイオマス発電事業で燃料調達や共同開発などに取り組んできた。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住友林業、再エネ大手レノバとの資本関係解消 全保有株を売却",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55Q25pT3VTSDNOS0NTejRvcjJwNU1HZGg2U19BNHVpaV9JdXptNGowNm9SN2VXdXpEa2F3YzdkU2t0bi1BWFBXbFRFZ2JYTHQ5Y0t5N2hPUHJHc1h6dV84NkZ4dm9PTU95VEZHTQ?oc=5",
+        "source": "日本経済新聞",
+        "published_at": "2026-12-02 17:23"
+      }
+    ]
   },
   {
     "article_date": "2026-12-02",
@@ -184,7 +191,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

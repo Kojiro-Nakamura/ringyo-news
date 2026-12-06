@@ -86,7 +86,7 @@
     "summary": "・住友林業は11月30日、国産材を原料とする構造用LSL（ラミネーテッド・ストランド・ランバー）を製造する工場を建設するため、100％子会社のWood Nextを12月21日に設立すると発表した。\n・国産材による構造用LSLの工場建設は、国内初と位置づけている。\n・資本金は180億円で、住友林業の資本金の10分の1以上にあたるため、Wood Nextは同社の特定子会社となる。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 45,
+    "importance_score": 60,
     "is_featured": true,
     "related_articles": [
       {
@@ -98,6 +98,12 @@
       {
         "title": "住友林業、国産材LSLの国内初工場へ向け、資本金180億円の新会社Wood Nextを設立 (ビジネス＋IT)",
         "url": "https://news.yahoo.co.jp/articles/1cc89211a9d75fa4ba5412bf435cd1edbd86cd85/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-01 15:05"
+      },
+      {
+        "title": "住友林業、国産材LSLの国内初工場へ向け、資本金180億円の新会社Wood Nextを設立（ビジネス＋IT）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Hbl9nV016RDBXbWhfam5KSkRWQ1c3VjJHVDJPTmp5QXJIajR3eXlqdVE5NFZVVktuaWR3UkZGVElwOXNqdW1HdXJhT25kVEdtME51dm1KR0hWVGdqNGhOc2ZEV2tDa2Nfb0JfdGFvUnFuVDVJV2VXcFNZOEpkOFE?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-01 15:05"
       }
@@ -152,7 +158,7 @@
     "summary_type": "auto",
     "category": "業界・一般",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "12月18日（金）にいがた縁側トーク 「自然とともに働く。新潟で始めた林業・農業のある暮らし」（無料・オンライン）",
@@ -340,9 +346,16 @@
     "summary": "・2027年国際園芸博覧会（以下GREEN×EXPO 2027）で主要な3つの主催者展示施設になる「テーマ館（愛称ねっこ）」「園芸文化館（いろはにわ）」「屋内出展施設（はなめぐり）」及び、日本政府が出展する「日本政府苑」の建設中の外観がメディアに初公開された。\n・構造材の木材使用量が約900m3になる国内最大級のCLT建築であり、GREEN×EXPO 2027が掲げる脱炭素に貢献する。\n・平屋の建物で、構造材にCLT（直交集成板）を使う国内最大級のCLT建築になる見込みだ。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "園芸博「テーマ館」「園芸文化館」など初公開、国内最大級のCLT建築登場",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcGctZjdHTElCcjUyek5DTVg2U0d2V1lna1R2emxDTE5nRmFMOEN6X2VGYkdNZkc1UUJSTzNZajZqczBmbDU0c0oyOEFETTR1cXpWOXJOUkNWUWZXcDlrOXFpY2cyRzg?oc=5",
+        "source": "日経クロステック",
+        "published_at": "2026-12-01 05:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-01",

@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -21,8 +21,15 @@
     "summary": "・樹齢300年を超える天然杉や豊かな広葉樹林が広がる佐渡県有林。\n・新潟県では、佐渡市内の県有林で適切な森林管理により創出したJ-クレジット「佐渡かがやきの森クレジット」を販売しています。\n・佐渡県有林による脱炭素社会への貢献と、佐渡の豊かな自然や世界遺産「佐渡島の金山」の「かがやき」をイメージ。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "佐渡県有林におけるJ-クレジット「佐渡かがやきの森クレジット」の販売について",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ORklRcTIwazdycFBZWE1ia1pSUkxOWkEtY2lUUDFTT2dqVFNVQzBBSG1aVGp2d0N0MWMyQXlNQ1ZHS1ZwYWJsRWF6OU5IbjF5Q0dId0ttRGkteEVlMFE3Um5YZmdiOTF3blRnUUFoU1M?oc=5",
+        "source": "新潟県",
+        "published_at": "2026-08-05 16:00"
+      }
+    ]
   }
 ]

@@ -8,8 +8,15 @@
     "summary": "・森林・林業白書は、森林・林業基本法に基づき、政府が毎年作成して国会に提出するもので、森林・林業の動向と政府の施策について記述しています。\n・「令和5年度森林・林業白書」は以下のURLで御覧になれます。\n・令和5年度における特徴的な動きとして、次の項目等を紹介。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 15,
+    "importance_score": 30,
     "is_featured": true,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "令和5年度森林・林業白書を本日公表",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mcWFaU0wtbFU4UU1RemNnOVhmZENnU0JlTldIeWhuVkpaTVcwZWtrcmNiWVJkU0phemRPNnRkSUVhb0FwS0hZb3ZQYWdPYzlKMEo2eUJ0Mk9hZ0lVYnp4NnlrTTRYdw?oc=5",
+        "source": "林野庁ホームページ",
+        "published_at": "2024-06-04 16:00"
+      }
+    ]
   }
 ]
