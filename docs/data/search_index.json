@@ -1,5 +1,44 @@
 [
   {
+    "article_date": "2026-12-06",
+    "title": "森を守る林業って大切 上市・相ノ木小で出前授業、役割学び木の椅子作りも",
+    "url": "https://webun.jp/articles/-/1142016",
+    "source": "北日本新聞webunプラス",
+    "published_at": "2026-12-06 05:00",
+    "summary": "・立山山麓森林組合（平井敏廣組合長）は４日、上市町相ノ木小学校で出前授業を開いた。\n・５年生の１０人が森林の役割や林業の大切さを学ぶとともに、木材で椅子も作った。",
+    "summary_type": "auto",
+    "category": "森林管理・地域",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-05",
+    "title": "【CLTハイブリッド構法】3階建戸建て住宅「CLT MASTERS SEKI」を新発売",
+    "url": "https://www.sanyonews.jp/article/1970263",
+    "source": "山陽新聞",
+    "published_at": "2026-12-05 18:50",
+    "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）は、オリジナル開発したCLTハイブリッド構法を採用した戸建て住宅商品「CLT MASTERS（シーエルティーマスターズ）」から、3階建に特化したモデルとして「CLT MASTERS SEKI（セキ）」を本日8月10日（月）より新たに販売いたします。\n・これまで「CLT MASTERS WAGO（ワゴウ）」として2・3階建の戸建て住宅を取り扱っておりましたが、この度「CLT MASTERS SEKI」を3階建に特化したモデルとして販売することで注文住宅のラインアップを再編し、エンドユーザーにより分かりやすいモデル展開といたしました。\n・当社は、関東地方や九州地方にも事業エリアの展開を進めるなかで、都市部を中心に高まる多様な住まいのニーズに応えるべく3階建戸建て住宅の商品訴求力を強化したい考えです。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-05",
+    "title": "レノバが株式8.06％の売出し決議、住友林業との資本関係解消（ロイター）",
+    "url": "https://news.yahoo.co.jp/articles/5216d8af0a3389257268c49a0344cfb159f96c39",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-05 10:47",
+    "summary": "・[東京 ２日 ロイター] - レノバは２日、株‌式の売出しを⁠決議した。\n・‌売出価格は１０日か‌ら１５日まで​のいずれかの‌日の終値⁠に０．９０─１．００％をかけた額を仮条件とし、⁠需要を​勘案‌して決定する。\n・住友林業と⁠の資本関⁠係は解消するが、⁠バイオマス発‌電事⁠業の協業など​を継続する。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
     "article_date": "2026-12-05",
     "title": "香川県産木材使った製材工場 建設現場を見学 まんのう町に来春完成予定",
     "url": "https://tver.jp/episodes/ep5u9dt7rn",
@@ -81,7 +120,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -107,7 +146,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -359,9 +398,9 @@
     "summary": "・◆故・坂本龍一さん（ 2010年 ）「荒れた森にお金をかければ森自体が健康になってCO2の吸収量が増える」今回寄付を受けるモア・トゥリーズを創立したのが世界的なミュージシャンで2023年に亡くなった坂本龍一さんです。\n・◆故・坂本龍一さん「森林もそうだが大事なのは森に従事している実際に働く人たちの情熱。\n・活動を行う団体を創設したのが2023年に亡くなったミュージシャンの坂本龍一さんです。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -901,9 +940,16 @@
     "summary": "・良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）",
+        "url": "https://news.yahoo.co.jp/articles/47f38d5d391349cb6c5b8b3f0c72e972e60f1f22",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 20:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -983,6 +1029,19 @@
     "importance_score": 12,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "森林整備に関する補助事業について",
+    "url": "https://www.pref.miyagi.jp/soshiki/sinrin/forest-support.html",
+    "source": "宮城県",
+    "published_at": "2026-12-03 17:00",
+    "summary": "・健全な森林の造成及び資源の循環利用を進めることで、森林の有する多面的機能を持続的に発揮させるため、県内で実施される森林整備（人工造林、間伐等）に対し補助金を交付しています。\n・なお、計画的かつ効率的な森林整備を推進するため、森林経営計画の有無や補助対象林齢等で事業ごとに棲み分けを図るとともに、補助要件が厳しい事業ほど補助金額が高くなるよう設定しています。\n・森林育成事業では、「森林経営計画」に基づく計画的かつ効率的な森林整備を推進するため、全事業を通じて最も高い補助率により補助金を交付しています。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
@@ -2086,58 +2145,6 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-01",
-    "title": "園芸博「テーマ館」「園芸文化館」など初公開、国内最大級のCLT建築登場",
-    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/02995/",
-    "source": "日経クロステック",
-    "published_at": "2026-12-01 05:00",
-    "summary": "・2027年国際園芸博覧会（以下GREEN×EXPO 2027）で主要な3つの主催者展示施設になる「テーマ館（愛称ねっこ）」「園芸文化館（いろはにわ）」「屋内出展施設（はなめぐり）」及び、日本政府が出展する「日本政府苑」の建設中の外観がメディアに初公開された。\n・構造材の木材使用量が約900m3になる国内最大級のCLT建築であり、GREEN×EXPO 2027が掲げる脱炭素に貢献する。\n・平屋の建物で、構造材にCLT（直交集成板）を使う国内最大級のCLT建築になる見込みだ。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-01",
-    "title": "「木育」リーダー養成 米子 林業関係者や保育士ら、木の良さや利用意義学ぶ",
-    "url": "https://www.sanin-chuo.co.jp/articles/-/1125759",
-    "source": "山陰中央新報デジタル",
-    "published_at": "2026-12-01 04:00",
-    "summary": "・木を使って森を育てる意識を育み、木の良さや利用の意義を学ぶ「木育」のリーダーを養成する講座が２９日、米子市内であり、林業関係者や保育士など２４人がプログラムを体験しながら、理解を深めた。\n・木育に取り組むかいけ心正こども園（米子市新開４丁目）の保育教諭、松田小春さん（３１）は「既製品ではなく、自分で手を加えて変化していくのが面白かった。\n・受講者には地域でリーダーを担う「木育インストラクター」の資格認定証が手渡された。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-01",
-    "title": "＜人＞京極発 安原晃弘さん（26） 森林組合で研修した農水省職員",
-    "url": "https://www.hokkaido-np.co.jp/article/1417915/",
-    "source": "北海道新聞デジタル",
-    "published_at": "2026-12-01 04:00",
-    "summary": "・【独自】京極の農場関係者を告訴　暴行疑いで　ミャンマー男性2人目。\n・ノースサファリ後継会社、京極町に受け入れ打診　町長「協議には至らず」。",
-    "summary_type": "auto",
-    "category": "森林管理・地域",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-01",
-    "title": "プラス株式会社　既存オフィス家具シリーズに国産木材を取り入れた「MOKURAL edition」を発売　定番家具4シリーズを国産材仕様に。",
-    "url": "https://www.jiji.com/jc/article?k=000000187.000065544&g=prt",
-    "source": "時事通信",
-    "published_at": "2026-12-01 00:30",
-    "summary": "・プラス株式会社（東京都港区　代表取締役社長　今泉忠久）は、国産材を活用したオフィス家具「MOKURAL（モクラル）」の新たなラインとして、既存のプラス製品を国産材仕様にした「MOKURAL edition（モクラル エディション）」を展開、2027年1月1日に発売します。\n・「MOKURAL edition」は、プラスの既存オフィス家具をベースに、国産材を組み合わせた製品ラインです。\n・「MOKURAL edition」を通じて、特別な家具だけではなく、日常的に使われるオフィス家具にも国産材を導入できる環境をつくり、オフィスから森林、そして未来へとつながる木材活用を提案します。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 9,
     "is_featured": false,
     "related_articles": []
   }

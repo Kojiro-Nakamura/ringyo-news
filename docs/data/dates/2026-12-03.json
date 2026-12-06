@@ -8,9 +8,16 @@
     "summary": "・良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）",
+        "url": "https://news.yahoo.co.jp/articles/47f38d5d391349cb6c5b8b3f0c72e972e60f1f22",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 20:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -90,6 +97,19 @@
     "importance_score": 12,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "森林整備に関する補助事業について",
+    "url": "https://www.pref.miyagi.jp/soshiki/sinrin/forest-support.html",
+    "source": "宮城県",
+    "published_at": "2026-12-03 17:00",
+    "summary": "・健全な森林の造成及び資源の循環利用を進めることで、森林の有する多面的機能を持続的に発揮させるため、県内で実施される森林整備（人工造林、間伐等）に対し補助金を交付しています。\n・なお、計画的かつ効率的な森林整備を推進するため、森林経営計画の有無や補助対象林齢等で事業ごとに棲み分けを図るとともに、補助要件が厳しい事業ほど補助金額が高くなるよう設定しています。\n・森林育成事業では、「森林経営計画」に基づく計画的かつ効率的な森林整備を推進するため、全事業を通じて最も高い補助率により補助金を交付しています。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
