@@ -21,6 +21,8 @@
     "summary": "・国産材を「枕木」に 実用化に向け若桜鉄道で実証実験 鳥取県内のメーカーが開発「積層材」を活用（TSKさんいん中央テレビ）。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "鳥取　若桜鉄道の「枕木」に国産材活用へ　ヒノキ積層材で実証実験　東南アジア産安定調達の困難さ背景",
@@ -28,9 +30,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-19 00:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-19",
