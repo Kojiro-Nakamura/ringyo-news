@@ -204,7 +204,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -229,9 +229,16 @@
     "summary": "・仙台市内で2026年10月21日、宮城県木材協同組合が主催する「木造建築ビジネスフォーラム in 東北」が開催された。\n・パネルディスカッションでは、木造建築の発注者、金融系コンサルタント、設計者、施工者という立場の4人が登壇。\n・「地域で求められる木造建築とは」と題するパネルディスカッションでは、次の4氏がパネリストとして登壇した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "「情報共有」と「チームづくり」が地域の木造建築推進のカギ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOTDVIcEQxblEzaXZIa3liX1NUQmFUQTZLd2cyTFN3LXBjOWFFUXFteWxtZldzQlFpRF96RnZvUWc4YmpVYnJ4TS1yeXFnYk5KdXZheWdiMW1qVG5MUGVNVjd3UHZlNm1TalJlYw?oc=5",
+        "source": "日経クロステック",
+        "published_at": "2026-12-02 08:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-02",

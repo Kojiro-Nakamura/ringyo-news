@@ -72,16 +72,22 @@
     "summary": "・12/4配信記事では通期予想に織り込み済みとされ、開示直後の材料でも株価反転にはつながっていない。\n・住友林業(株)【1911】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。\n・Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 36,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "住友林業(株)【1911】：掲示板",
         "url": "https://finance.yahoo.co.jp/quote/1911.T/forum",
         "source": "Yahoo!ファイナンス",
         "published_at": "2026-12-04 17:00"
+      },
+      {
+        "title": "住友林業(株)【1911】：今の株価の理由は？値動きの背景をAIが解説",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/ai-topics",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-04 15:59"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -92,9 +98,9 @@
     "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）は、オリジナル開発したCLTハイブリッド構法を採用した戸建て住宅商品「CLT MASTERS（シーエルティーマスターズ）」から、3階建に特化したモデルとして「CLT MASTERS SEKI（セキ）」を本日8月10日（月）より新たに販売いたします。\n・これまで「CLT MASTERS WAGO（ワゴウ）」として2・3階建の戸建て住宅を取り扱っておりましたが、この度「CLT MASTERS SEKI」を3階建に特化したモデルとして販売することで注文住宅のラインアップを再編し、エンドユーザーにより分かりやすいモデル展開といたしました。\n・当社は、関東地方や九州地方にも事業エリアの展開を進めるなかで、都市部を中心に高まる多様な住まいのニーズに応えるべく3階建戸建て住宅の商品訴求力を強化したい考えです。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",

@@ -1,6 +1,45 @@
 [
   {
     "article_date": "2026-12-07",
+    "title": "【破産】（株）ミズモト（熊本）／木造建築工事 - www.data-max.co.jp",
+    "url": "https://www.data-max.co.jp/article/88408",
+    "source": "www.data-max.co.jp",
+    "published_at": "2026-12-07 16:44",
+    "summary": "・11月26日、同社は熊本地裁より破産手続開始の決定を受けた。\n・破産管財人は向井飛翔弁護士（熊本共同法律事務所、熊本県熊本市中央区京町2-9-35、電話：096-355-5376）。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "「素材」で終わらせない林業へ　五島発、森林カーボンクレジットの挑戦",
+    "url": "https://forest-journal.jp/forestry-workers/49263/",
+    "source": "FOREST JOURNAL",
+    "published_at": "2026-12-07 16:00",
+    "summary": "・島という立地から林業が根づかなかった五島で、いま、島の山林が吸収するCO2量や生物多様性等の自然資本価値を経済価値に変換し、民間主導のボランタリークレジットとして売り買いする枠組みが世界中で動き出している。\n・令和7年11月20日、五島市は民間4者と協定を締結し、島の山林から生まれるクレジット収益を、産業を興すための資金として地域循環させる枠組み「五島つながるカーボンクレジット」（通称・つなクレ）を立ち上げたのだ。\n・五島の未来を、林業者の立場から創っていくことを選んだ人物だ。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "【プレスリリース】バイウィルが創出支援する埼玉県横瀬町、秩父広域森林組合の森林管理事業、J-クレジット制度におけるプロジェクト登録が完了",
+    "url": "https://www.bywill.co.jp/news/2026-12-07",
+    "source": "株式会社バイウィル",
+    "published_at": "2026-12-07 12:12",
+    "summary": "・「GXをやりたくなる世界」を目指し、環境価値を活用した経済循環を推進する株式会社バイウィル（本社：東京都中央区、代表取締役社長：下村 雄一郎、以下「バイウィル」）は、埼玉県横瀬町（所在地：埼玉県秩父郡横瀬町、町長：富田 能成、以下「横瀬町」）、秩父広域森林組合（所在地：埼玉県秩父市、代表理事組合長：吉田 廣文、以下「秩父広域森林組合」）と連携して進めてきた森林クレジット創出プロジェクトにおいて、第70回J-クレジット制度認証委員会にて、正式に登録完了したことをお知らせします。\n・埼玉県横瀬町、秩父広域森林組合が管理している森林。\n・今回のプロジェクト登録により、横瀬町、秩父広域森林組合が管理する森林は、J-クレジット創出に向けた対象森林として正式に登録されました。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
     "title": "世界CO2の37％は「建設」から…ロンドンやダラスでも木造ビル続々、住友林業・光吉社長が描く“街を森にかえる”方法",
     "url": "https://bunshun.jp/articles/-/93909",
     "source": "文春オンライン",
@@ -8,8 +47,21 @@
     "summary": "・住友林業のルーツは、1691年の別子銅山開坑まで遡る。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "【街を森にかえる住友林業の木造建築】 | 光吉 敏郎 | 文藝春秋PLUS",
+    "url": "https://bunshun.jp/bungeishunju/articles/h13226",
+    "source": "文春オンライン",
+    "published_at": "2026-12-07 11:00",
+    "summary": "・ゲストには、住友林業 代表取締役 社長の光吉敏郎さんをお迎えしています。\n・2019年7月、「文藝春秋digital」プロジェクトマネージャー。\n・2024年7月から「電子版統括編集長」となり、2024年12月に映像メディア「文藝春秋PLUS」編集長に就任。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -21,9 +73,9 @@
     "summary": "・地域おこし協力隊に赤塚さん就任 初の森林・林業担い手担当 能代市。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -34,9 +86,9 @@
     "summary": "・国土緑化推進機構と災害支援ネットワークちば（CVOAD）及び森づくりフォーラムは、今年（2026年）８月に発生した千葉豪雨等の被災地復旧活動に協力する「緑の災害ボランティア」を募集している。\n・12月18日（金）午後７時からオンライン説明会を行い、12月20日（日）午前９時30分から千葉県の市原市と木更津市で現地視察・体験会を実施する。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -47,9 +99,9 @@
     "summary": "・神奈川県川崎市の市立平間小学校で、地域材を活用した「MOKU RENGA（モクレンガ）」を使って図書室をより快適な場にするプロジェクトが進んでいる。\n・今後、12月中に図書室の家具制作を進め、来年（2027年）１月末に同校が開催する「平間SDGsフェス」でのお披露目を目指している。\n・（トップ画像＝平間小の図書室で“出前授業”を行った）。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -60,6 +112,8 @@
     "summary": "・来年夏の任期満了に伴う大分県日田市長選に、元副市長で林野庁企画官の新人、服部浩治氏（54）が、無所属で立候補する意向を固めたことが関係者への取材で分かった。\n・服部氏は周辺との調整を進めた上で林野庁を辞職し、正式に出馬表明する見通し。\n・▶ 「東京でも日田の応援続ける」　大分・日田市の服部副市長の退任式。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "［大分県］元副市長服部氏出馬へ 来夏の日田市長選、林野庁官僚",
@@ -67,9 +121,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-07 06:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -80,9 +132,9 @@
     "summary": "・LIXIL住宅研究所　手軽で低コストな新FC開始。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -93,9 +145,9 @@
     "summary": "・三島建材（広島県福山市）は、今夏プレカットの柱加工機を更新した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -106,9 +158,9 @@
     "summary": "・チヨダウーテ（三重県三重郡）、大和ハウスグループの大和リース（大阪市）、トクヤマ・チヨダジプサム（三重郡）は1日、廃石膏ボードの水平リサイクル「ボードtoボード｣を開始した。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -119,9 +171,9 @@
     "summary": "・関西市場　構造用集成材需給がひっ迫。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -132,6 +184,19 @@
     "summary": "・シネジック（宮城県富谷市）は12月から、木質構造用ビスのJIS認証製品の販売を始めた。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "西井川林業クラブ(三好市)、森林整備や林業学習に尽力 結成70周年、県内外の若者と交流深める",
+    "url": "https://www.topics.or.jp/articles/-/1537207",
+    "source": "徳島新聞デジタル",
+    "published_at": "2026-12-07 05:00",
+    "summary": "・三好市井川町の林業従事者や山林所有者でつくる「西井川林業クラブ」が結成70周年を迎えた。\n・「山に緑を田に水を」の合言葉を掲げ、森林整備や環境学習に尽力。\n・クラブは1956年4月に有志12人で結成し、植林や間伐による森林整備、建材やシイタケ栽培用の丸太生産などに取り組んできた。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
     "related_articles": [],
     "importance_score": 6,
     "is_featured": false
@@ -145,9 +210,9 @@
     "summary": "・和歌山県新宮市の酒蔵「尾崎酒造」は、森林総合研究所（茨城県つくば市）と共同で、木を原料にする「木の酒」造りに乗り出した。\n・同酒造７代目の佐原謙次社長（５７）は「『また飲みたい』と感じてもらえる味を追求し、３年以内に売り出したい」と商品化を目指している。\n・尾崎酒造は１８８０年（明治１３年）の創業で、本州最南端の酒蔵だ。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -158,9 +223,9 @@
     "summary": "・来年秋の「第50回全国育樹祭」のキックオフイベントとして「国民参加の森林（もり）づくりシンポジウム」（秋田県、森林文化協会、国土緑化推進機構、朝日新聞社主催）が5日、秋田市のあきた芸術劇場ミルハスで開かれた。\n・東京海洋大名誉博士・客員教授のさかなクンが基調講演した。\n・【写真】パネルディスカッションの様子=2026年12月5日、秋田市、松村北斗撮影　さかなクンは約550人の来場者を前に「森林から川、海へ～自然が教えてくれること～」と題して講演。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -171,9 +236,9 @@
     "summary": "・県産木材の家具などに触れて木のぬくもりや心地よさを感じてもらい、県産木材の魅力をPRしようというイベントが秋田市で開かれました。\n・展示された電気自動車の外装には、秋田スギの木粉が入った複合樹脂が使われています。\n・秋田市文化創造館で開かれた「AKITA Wood Festival」は、県産木材を使った家具などに触れて県産木材の素晴らしさを体感してもらおうと、県が初めて開きました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -184,8 +249,8 @@
     "summary": "・パルシステムグループが設立した（一財）パルシステム若者応援基金は11月29日、南都留森林組合（山梨県都留市）で奨学生3人が林業を学ぶ社会体験プログラムを実施。\n・社会体験プログラムは、現在奨学金給付を受けている学生82人を対象に、年1回以上の参加を呼びかけている。\n・南都留森林組合では、教育や福祉、政治などの分野で学ぶ奨学生3人が、パルシステムや多様な組織と協働し、森を軸とした地域づくりを目指す活動と森林管理の重要性を学び、実際に間伐作業を体験した。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

@@ -216,16 +216,20 @@
   },
   {
     "article_date": "2026-12-03",
-    "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ",
-    "url": "https://www.sankei.com/pressrelease/prtimes_story/YMCNKIDRF5JB5KYTNT7UZSHHSM/",
-    "source": "産経ニュース",
-    "published_at": "2026-12-03 09:00",
-    "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・脱炭素、森林活用、そしてCLTへ～』の記事ページです。",
+    "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
+    "url": "https://www.ehime-np.co.jp/article/prtimes_story6640",
+    "source": "愛媛新聞",
+    "published_at": "2026-12-03 12:38",
+    "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・木材を使うことは脱炭素への貢献だけでなく、森林資源の循環や地域経済の活性化にもつながります。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 42,
-    "is_featured": true,
     "related_articles": [
+      {
+        "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ",
+        "url": "https://www.sankei.com/pressrelease/prtimes_story/YMCNKIDRF5JB5KYTNT7UZSHHSM/",
+        "source": "産経ニュース",
+        "published_at": "2026-12-03 09:00"
+      },
       {
         "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
         "url": "https://www.okinawatimes.co.jp/articles/-/1979973",
@@ -238,7 +242,9 @@
         "source": "沖縄タイムス社",
         "published_at": "2026-12-03 09:00"
       }
-    ]
+    ],
+    "importance_score": 57,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-03",

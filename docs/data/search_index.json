@@ -1,6 +1,45 @@
 [
   {
     "article_date": "2026-12-07",
+    "title": "【破産】（株）ミズモト（熊本）／木造建築工事 - www.data-max.co.jp",
+    "url": "https://www.data-max.co.jp/article/88408",
+    "source": "www.data-max.co.jp",
+    "published_at": "2026-12-07 16:44",
+    "summary": "・11月26日、同社は熊本地裁より破産手続開始の決定を受けた。\n・破産管財人は向井飛翔弁護士（熊本共同法律事務所、熊本県熊本市中央区京町2-9-35、電話：096-355-5376）。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "「素材」で終わらせない林業へ　五島発、森林カーボンクレジットの挑戦",
+    "url": "https://forest-journal.jp/forestry-workers/49263/",
+    "source": "FOREST JOURNAL",
+    "published_at": "2026-12-07 16:00",
+    "summary": "・島という立地から林業が根づかなかった五島で、いま、島の山林が吸収するCO2量や生物多様性等の自然資本価値を経済価値に変換し、民間主導のボランタリークレジットとして売り買いする枠組みが世界中で動き出している。\n・令和7年11月20日、五島市は民間4者と協定を締結し、島の山林から生まれるクレジット収益を、産業を興すための資金として地域循環させる枠組み「五島つながるカーボンクレジット」（通称・つなクレ）を立ち上げたのだ。\n・五島の未来を、林業者の立場から創っていくことを選んだ人物だ。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "【プレスリリース】バイウィルが創出支援する埼玉県横瀬町、秩父広域森林組合の森林管理事業、J-クレジット制度におけるプロジェクト登録が完了",
+    "url": "https://www.bywill.co.jp/news/2026-12-07",
+    "source": "株式会社バイウィル",
+    "published_at": "2026-12-07 12:12",
+    "summary": "・「GXをやりたくなる世界」を目指し、環境価値を活用した経済循環を推進する株式会社バイウィル（本社：東京都中央区、代表取締役社長：下村 雄一郎、以下「バイウィル」）は、埼玉県横瀬町（所在地：埼玉県秩父郡横瀬町、町長：富田 能成、以下「横瀬町」）、秩父広域森林組合（所在地：埼玉県秩父市、代表理事組合長：吉田 廣文、以下「秩父広域森林組合」）と連携して進めてきた森林クレジット創出プロジェクトにおいて、第70回J-クレジット制度認証委員会にて、正式に登録完了したことをお知らせします。\n・埼玉県横瀬町、秩父広域森林組合が管理している森林。\n・今回のプロジェクト登録により、横瀬町、秩父広域森林組合が管理する森林は、J-クレジット創出に向けた対象森林として正式に登録されました。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
     "title": "世界CO2の37％は「建設」から…ロンドンやダラスでも木造ビル続々、住友林業・光吉社長が描く“街を森にかえる”方法",
     "url": "https://bunshun.jp/articles/-/93909",
     "source": "文春オンライン",
@@ -8,8 +47,21 @@
     "summary": "・住友林業のルーツは、1691年の別子銅山開坑まで遡る。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "【街を森にかえる住友林業の木造建築】 | 光吉 敏郎 | 文藝春秋PLUS",
+    "url": "https://bunshun.jp/bungeishunju/articles/h13226",
+    "source": "文春オンライン",
+    "published_at": "2026-12-07 11:00",
+    "summary": "・ゲストには、住友林業 代表取締役 社長の光吉敏郎さんをお迎えしています。\n・2019年7月、「文藝春秋digital」プロジェクトマネージャー。\n・2024年7月から「電子版統括編集長」となり、2024年12月に映像メディア「文藝春秋PLUS」編集長に就任。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -21,9 +73,9 @@
     "summary": "・地域おこし協力隊に赤塚さん就任 初の森林・林業担い手担当 能代市。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -34,9 +86,9 @@
     "summary": "・国土緑化推進機構と災害支援ネットワークちば（CVOAD）及び森づくりフォーラムは、今年（2026年）８月に発生した千葉豪雨等の被災地復旧活動に協力する「緑の災害ボランティア」を募集している。\n・12月18日（金）午後７時からオンライン説明会を行い、12月20日（日）午前９時30分から千葉県の市原市と木更津市で現地視察・体験会を実施する。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -47,9 +99,9 @@
     "summary": "・神奈川県川崎市の市立平間小学校で、地域材を活用した「MOKU RENGA（モクレンガ）」を使って図書室をより快適な場にするプロジェクトが進んでいる。\n・今後、12月中に図書室の家具制作を進め、来年（2027年）１月末に同校が開催する「平間SDGsフェス」でのお披露目を目指している。\n・（トップ画像＝平間小の図書室で“出前授業”を行った）。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -60,6 +112,8 @@
     "summary": "・来年夏の任期満了に伴う大分県日田市長選に、元副市長で林野庁企画官の新人、服部浩治氏（54）が、無所属で立候補する意向を固めたことが関係者への取材で分かった。\n・服部氏は周辺との調整を進めた上で林野庁を辞職し、正式に出馬表明する見通し。\n・▶ 「東京でも日田の応援続ける」　大分・日田市の服部副市長の退任式。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "［大分県］元副市長服部氏出馬へ 来夏の日田市長選、林野庁官僚",
@@ -67,9 +121,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-07 06:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -80,9 +132,9 @@
     "summary": "・LIXIL住宅研究所　手軽で低コストな新FC開始。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -93,9 +145,9 @@
     "summary": "・三島建材（広島県福山市）は、今夏プレカットの柱加工機を更新した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -106,9 +158,9 @@
     "summary": "・チヨダウーテ（三重県三重郡）、大和ハウスグループの大和リース（大阪市）、トクヤマ・チヨダジプサム（三重郡）は1日、廃石膏ボードの水平リサイクル「ボードtoボード｣を開始した。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -119,9 +171,9 @@
     "summary": "・関西市場　構造用集成材需給がひっ迫。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -132,6 +184,19 @@
     "summary": "・シネジック（宮城県富谷市）は12月から、木質構造用ビスのJIS認証製品の販売を始めた。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-07",
+    "title": "西井川林業クラブ(三好市)、森林整備や林業学習に尽力 結成70周年、県内外の若者と交流深める",
+    "url": "https://www.topics.or.jp/articles/-/1537207",
+    "source": "徳島新聞デジタル",
+    "published_at": "2026-12-07 05:00",
+    "summary": "・三好市井川町の林業従事者や山林所有者でつくる「西井川林業クラブ」が結成70周年を迎えた。\n・「山に緑を田に水を」の合言葉を掲げ、森林整備や環境学習に尽力。\n・クラブは1956年4月に有志12人で結成し、植林や間伐による森林整備、建材やシイタケ栽培用の丸太生産などに取り組んできた。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
     "related_articles": [],
     "importance_score": 6,
     "is_featured": false
@@ -145,9 +210,9 @@
     "summary": "・和歌山県新宮市の酒蔵「尾崎酒造」は、森林総合研究所（茨城県つくば市）と共同で、木を原料にする「木の酒」造りに乗り出した。\n・同酒造７代目の佐原謙次社長（５７）は「『また飲みたい』と感じてもらえる味を追求し、３年以内に売り出したい」と商品化を目指している。\n・尾崎酒造は１８８０年（明治１３年）の創業で、本州最南端の酒蔵だ。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -158,9 +223,9 @@
     "summary": "・来年秋の「第50回全国育樹祭」のキックオフイベントとして「国民参加の森林（もり）づくりシンポジウム」（秋田県、森林文化協会、国土緑化推進機構、朝日新聞社主催）が5日、秋田市のあきた芸術劇場ミルハスで開かれた。\n・東京海洋大名誉博士・客員教授のさかなクンが基調講演した。\n・【写真】パネルディスカッションの様子=2026年12月5日、秋田市、松村北斗撮影　さかなクンは約550人の来場者を前に「森林から川、海へ～自然が教えてくれること～」と題して講演。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -171,9 +236,9 @@
     "summary": "・県産木材の家具などに触れて木のぬくもりや心地よさを感じてもらい、県産木材の魅力をPRしようというイベントが秋田市で開かれました。\n・展示された電気自動車の外装には、秋田スギの木粉が入った複合樹脂が使われています。\n・秋田市文化創造館で開かれた「AKITA Wood Festival」は、県産木材を使った家具などに触れて県産木材の素晴らしさを体感してもらおうと、県が初めて開きました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -184,9 +249,9 @@
     "summary": "・パルシステムグループが設立した（一財）パルシステム若者応援基金は11月29日、南都留森林組合（山梨県都留市）で奨学生3人が林業を学ぶ社会体験プログラムを実施。\n・社会体験プログラムは、現在奨学金給付を受けている学生82人を対象に、年1回以上の参加を呼びかけている。\n・南都留森林組合では、教育や福祉、政治などの分野で学ぶ奨学生3人が、パルシステムや多様な組織と協働し、森を軸とした地域づくりを目指す活動と森林管理の重要性を学び、実際に間伐作業を体験した。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -275,9 +340,9 @@
     "summary": "・小田急不動産株式会社と神奈川県森林組合連合会は、同連合会が実施する「かながわの森を育む脱炭素プロジェクト ～箱根・湯河原編～」から創出される森林由来Ｊ-クレジットの購入契約を締結しました。\n・同プロジェクトで創出されたＪ-クレジットを民間企業が購入する事例としては、協同組合系統組織を除き初となります。\n・本記事は小田急不動産株式会社および神奈川県森林組合連合会の発表をもとに作成しました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -737,16 +802,22 @@
     "summary": "・12/4配信記事では通期予想に織り込み済みとされ、開示直後の材料でも株価反転にはつながっていない。\n・住友林業(株)【1911】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。\n・Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 36,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "住友林業(株)【1911】：掲示板",
         "url": "https://finance.yahoo.co.jp/quote/1911.T/forum",
         "source": "Yahoo!ファイナンス",
         "published_at": "2026-12-04 17:00"
+      },
+      {
+        "title": "住友林業(株)【1911】：今の株価の理由は？値動きの背景をAIが解説",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/ai-topics",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-04 15:59"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -757,9 +828,9 @@
     "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）は、オリジナル開発したCLTハイブリッド構法を採用した戸建て住宅商品「CLT MASTERS（シーエルティーマスターズ）」から、3階建に特化したモデルとして「CLT MASTERS SEKI（セキ）」を本日8月10日（月）より新たに販売いたします。\n・これまで「CLT MASTERS WAGO（ワゴウ）」として2・3階建の戸建て住宅を取り扱っておりましたが、この度「CLT MASTERS SEKI」を3階建に特化したモデルとして販売することで注文住宅のラインアップを再編し、エンドユーザーにより分かりやすいモデル展開といたしました。\n・当社は、関東地方や九州地方にも事業エリアの展開を進めるなかで、都市部を中心に高まる多様な住まいのニーズに応えるべく3階建戸建て住宅の商品訴求力を強化したい考えです。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -1649,16 +1720,20 @@
   },
   {
     "article_date": "2026-12-03",
-    "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ",
-    "url": "https://www.sankei.com/pressrelease/prtimes_story/YMCNKIDRF5JB5KYTNT7UZSHHSM/",
-    "source": "産経ニュース",
-    "published_at": "2026-12-03 09:00",
-    "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・脱炭素、森林活用、そしてCLTへ～』の記事ページです。",
+    "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
+    "url": "https://www.ehime-np.co.jp/article/prtimes_story6640",
+    "source": "愛媛新聞",
+    "published_at": "2026-12-03 12:38",
+    "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・木材を使うことは脱炭素への貢献だけでなく、森林資源の循環や地域経済の活性化にもつながります。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 42,
-    "is_featured": true,
     "related_articles": [
+      {
+        "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ",
+        "url": "https://www.sankei.com/pressrelease/prtimes_story/YMCNKIDRF5JB5KYTNT7UZSHHSM/",
+        "source": "産経ニュース",
+        "published_at": "2026-12-03 09:00"
+      },
       {
         "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
         "url": "https://www.okinawatimes.co.jp/articles/-/1979973",
@@ -1671,7 +1746,9 @@
         "source": "沖縄タイムス社",
         "published_at": "2026-12-03 09:00"
       }
-    ]
+    ],
+    "importance_score": 57,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-03",
@@ -2132,7 +2209,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -2145,71 +2222,6 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-02",
-    "title": "「情報共有」と「チームづくり」が地域の木造建築推進のカギ",
-    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00461/112400115/",
-    "source": "日経クロステック",
-    "published_at": "2026-12-02 08:00",
-    "summary": "・仙台市内で2026年10月21日、宮城県木材協同組合が主催する「木造建築ビジネスフォーラム in 東北」が開催された。\n・パネルディスカッションでは、木造建築の発注者、金融系コンサルタント、設計者、施工者という立場の4人が登壇。\n・「地域で求められる木造建築とは」と題するパネルディスカッションでは、次の4氏がパネリストとして登壇した。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-02",
-    "title": "モビリティリゾートもてぎが「森業アワード」林野庁長官賞を受賞",
-    "url": "https://www.minyu-net.com/release/prtimes/detail/54842",
-    "source": "福島民友新聞社",
-    "published_at": "2026-12-02 05:57",
-    "summary": "・ホンダモビリティランド株式会社（鈴鹿サーキット／モビリティリゾートもてぎ）森林保全活動を起点とした地域活性化と次世代育成の取り組みが評価森業アワード　ホンダモビリティランド株式会社（本社：三重県鈴鹿市）が運営するモビリティリゾートもてぎ（栃木県茂木町）は、林野庁が実施する森業アワードにおいて、準グランプリにあたる林野庁長官賞を受賞しました。\n・モビリティリゾートもてぎは、「人と自然とモビリティの共生」を理念に、開業以来取り組んできた森林保全活動を基盤として、観光、教育、モータースポーツ、地域連携を通じた森林価値の向上に取り組んでいます。\n・<モビリティリゾートもてぎの取り組み>・約420haの森林を20年以上継続的に保全・管理・生物多様性保全による5,800種超の植生物を確認・森林体験プログラムや環境教育の実施・地域・研究機関・企業との連携による価値創出・MotoGP(TM)日本グランプリ等の国際イベントを活用した森林価値の発信・森林資源を活用したトロフィープロジェクトなど循環型の取り組みグリーンパートナー【グリーンパートナー】今回の受賞に加え、モビリティリゾートもてぎは林野庁の「グリーンパートナー」として登録されており、森林保全活動を起点とした地域活性化や次世代育成、持続可能な社会づくりへの取り組みが評価されています。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-02",
-    "title": "就業者数減や高齢化に危機感 岡崎市の岡崎製材、大工育成し施工まで請け負い",
-    "url": "https://www.chunichi.co.jp/article/1347681",
-    "source": "中日新聞Web",
-    "published_at": "2026-12-02 05:05",
-    "summary": "・創業100年を超える老舗材木店「岡崎製材」（岡崎市戸崎元町）は近年、自社大工の採用や人材育成に力を入れてきた。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-02",
-    "title": "林業離職、３５％「３年以内」　県、人材定着へ対策強化　県議会委｜四国新聞WEB朝刊",
-    "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026120200000009900",
-    "source": "四国新聞",
-    "published_at": "2026-12-02 04:02",
-    "summary": "・香川県内の林業従事者の離職状況に関して、県は1日、過去5年間の離職者のうち35％が就業から3年以内だったとの調査結果を明らかにした。",
-    "summary_type": "auto",
-    "category": "業界・一般",
-    "importance_score": 0,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-02",
-    "title": "JIS A 5559のJISマーク認証を取得した「木質構造用ねじ」全7商品を12月15日に発売、認証書の発行は国内外で初 木造建築を支える新たな選択肢として、設計の自由度向上と施工の簡素化に貢献",
-    "url": "https://www.chiba-tv.com/plus/detail/2026122276176",
-    "source": "千葉テレビ放送株式会社",
-    "published_at": "2026-12-02 00:47",
-    "summary": "・JIS A 5559のJISマーク認証を取得した「木質構造用ねじ」全7商品を12月15日に発売、認証書の発行は国内外で初 木造建築を支える新たな選択肢として、設計の自由度向上と施工の簡素化に貢献。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 6,
     "is_featured": false,
     "related_articles": []
   }

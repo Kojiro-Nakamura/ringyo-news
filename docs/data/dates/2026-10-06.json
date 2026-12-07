@@ -87,15 +87,22 @@
   {
     "article_date": "2026-10-06",
     "title": "「森林（もり）づくりシンポジウム2026」を開催！",
-    "url": "https://www.rinya.maff.go.jp/j/press/sin_riyou/261006.html",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OM0xRT0ZzcFlfOVBSRm1Ja1VsUGVFYXdYZ2ZlZG44R3RvTFAzSXg0MjNzMHpKd2Z5WU1jYUdxREpZdkVCelZjWkJWOWk1NTd5UXN2SVNIWVVzN2d6MF8tLVVsdXZrZkg4dnc?oc=5",
     "source": "林野庁ホームページ",
-    "published_at": "2026-10-06 14:04",
-    "summary": "・○「第5回森林（もり）づくり全国推進会議」及び「森業アワード2026」、「サザエさん一家の”もりのわ”話 吹き出しコンテスト」の表彰式を同日に開催。\n・2050年ネット・ゼロ社会の実現、ネイチャーポジティブの実現、山村地域の活性化に向けて、企業や国民による森林づくりを進めるとともに、森と人、山村と都市をつなぐ取組を拡大していくことが重要です。\n・そのため、こうした取組の機運を醸成することを目的に、林野庁が本年創設した「森業アワード」の表彰式と「森林づくり全国推進会議」を共同開催し、森業等について先進的な取組を行う企業等による事例発表やパネルディスカッションを実施します。",
+    "published_at": "2026-10-06 16:00",
+    "summary": "・「森林（もり）づくりシンポジウム2026」を開催！",
     "summary_type": "auto",
     "category": "業界・一般",
-    "importance_score": 18,
-    "is_featured": true,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「森林（もり）づくりシンポジウム2026」を開催！",
+        "url": "https://www.rinya.maff.go.jp/j/press/sin_riyou/261006.html",
+        "source": "林野庁ホームページ",
+        "published_at": "2026-10-06 14:04"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": true
   },
   {
     "article_date": "2026-10-06",
