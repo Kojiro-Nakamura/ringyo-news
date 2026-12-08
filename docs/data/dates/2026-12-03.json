@@ -8,12 +8,18 @@
     "summary": "・良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 15,
+    "importance_score": 30,
     "is_featured": false,
     "related_articles": [
       {
         "title": "良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）",
         "url": "https://news.yahoo.co.jp/articles/47f38d5d391349cb6c5b8b3f0c72e972e60f1f22",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-03 20:10"
+      },
+      {
+        "title": "良品計画やF＆LCが月次不調、レノバは住友林業と資本提携解消/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月3日号（ダイヤモンド・ザイ）",
+        "url": "https://news.yahoo.co.jp/articles/47f38d5d391349cb6c5b8b3f0c72e972e60f1f22?source=rss",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-03 20:10"
       }
@@ -110,6 +116,19 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "［なっ解く］「国産材」家具などに特典 林野庁の「木材利用ポイント」",
+    "url": "https://www.yomiuri.co.jp/yomidr/article/20130912-OYTEW58523/20130912-OYTEW35110/",
+    "source": "読売新聞",
+    "published_at": "2026-12-03 17:00",
+    "summary": "・［なっ解く］「国産材」家具などに特典 林野庁の「木材利用ポイント」。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
@@ -223,6 +242,8 @@
     "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・木材を使うことは脱炭素への貢献だけでなく、森林資源の循環や地域経済の活性化にもつながります。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 57,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ",
@@ -242,9 +263,7 @@
         "source": "沖縄タイムス社",
         "published_at": "2026-12-03 09:00"
       }
-    ],
-    "importance_score": 57,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-03",

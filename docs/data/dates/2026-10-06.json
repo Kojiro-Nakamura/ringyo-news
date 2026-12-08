@@ -93,6 +93,8 @@
     "summary": "・「森林（もり）づくりシンポジウム2026」を開催！",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「森林（もり）づくりシンポジウム2026」を開催！",
@@ -100,9 +102,7 @@
         "source": "林野庁ホームページ",
         "published_at": "2026-10-06 14:04"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-10-06",

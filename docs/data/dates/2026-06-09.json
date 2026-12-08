@@ -29,7 +29,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -54,8 +54,15 @@
     "summary": "・【エグゼクティブ・サマリー】 2050年のカーボンニュートラル実現に向け、日本が持つ「最大のカード」の正体が明らかになった。\n・東京大学大学院の研究チームが発表した最新の森林調査データによれば、日本の森林によるCO2吸収量は年間約1億6900万トン。\n・これは、日本の総排出量の約15％を森林だけで相殺できる可能性を示しており、これまでの脱炭素ロードマップの前提を根底から覆す「決定版」のデータと言える。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "日本の「カーボンニュートラル」はスギが救う？ 東大が導き出した「1.7億トン」の衝撃と、放置された森林資本の真価",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CcFktT1dfV2dFSDZLRkdieEk4OUhMWkVnd2FXY3VoUUFsbi1idVBBQzFzVXVsZXlfVGRmZm1Mc3V3bVdGM1puT3hzaVdGTU1EVTdSRnNFVDVuLW1wMlZ3?oc=5",
+        "source": "ビジネスジャーナル",
+        "published_at": "2026-06-09 11:10"
+      }
+    ]
   }
 ]

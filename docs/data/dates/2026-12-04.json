@@ -104,6 +104,19 @@
   },
   {
     "article_date": "2026-12-04",
+    "title": "院庄林業が製材ライン刷新へ ２８年稼働、大口径の丸太に対応",
+    "url": "https://www.sanyonews.jp/article/1906780",
+    "source": "山陽新聞",
+    "published_at": "2026-12-04 17:00",
+    "summary": "・院庄林業久米工場にある製材ライン。\n・設備を刷新し、製造能力を高める。\n・製材メーカーの院庄林業（津山市二宮）は、丸太を角材や板材に加工している久米工場（同市くめ）の生産ラインを刷新する。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
     "title": "【人と環境が紡ぐ防災】災害に強い森をつくる、環境に合った森林管理",
     "url": "https://forest-journal.jp/forestry-workers/49253/",
     "source": "FOREST JOURNAL",
@@ -169,7 +182,7 @@
     "summary": "・エヌ・シー・エヌ<7057>は、同社独自の木造建築システム「SE構法」を採用した建築物が相次いで外部評価を獲得したと発表した。\n・また10月には、大規模木造店舗「無印良品 那珂川」「無印良品 精華台」が令和8年度木材利用推進コンクールで優秀賞を受賞した。\n・同社の2027年3月期上期の大規模木造建築(非住宅)分野の売上高は前年同期比20.1%増の14.38億円となり、第2四半期(7-9月)の構造計算出荷数は四半期ベースで過去最高の81棟に達した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 60,
+    "importance_score": 75,
     "is_featured": true,
     "related_articles": [
       {
@@ -188,6 +201,12 @@
         "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ(フィスコ)",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdWx4cmFqYURETHllbHZucnpvVWY5bWlNLWxSc1JpdDZYbUVoaE0wX2UzSWlSSFREaTZHQ0hzbzZQTmlfRHZTX1UteDdqUGc5MnBOeHJNYUt1Rmg0RkJha0FCc2YySm9QV0ZiWWp3Tko0S3N2Q2xLUzBIQWxvQnVpaVRlMHJ2RzQ?oc=5",
         "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-04 13:05"
+      },
+      {
+        "title": "エヌ・シー・エヌ---SE構法採用の大規模木造建築が相次ぎ受賞、非住宅分野の実績を積み上げ",
+        "url": "https://kabutan.jp/news/marketnews/?b=n202612040815",
+        "source": "株探",
         "published_at": "2026-12-04 13:05"
       }
     ]
