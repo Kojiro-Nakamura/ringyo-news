@@ -21,7 +21,7 @@
     "summary": "・ヒノキを中心とした香川県産の木材の利活用を進めようと、香川県まんのう町に建設している製材工場の見学会がきょう（4日）、開かれました。\n・まんのう町で建設中の製材工場を訪れたのは、県内の工務店や木材加工会社の担当者らおよそ60人です。\n・県によりますと、これまで県内には大規模な製材工場がなく、県産木材の8割を県外で加工していました。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 69,
+    "importance_score": 84,
     "is_featured": true,
     "related_articles": [
       {
@@ -47,6 +47,12 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmdzNnlxLWJZYWhVa2VPQXVsMm9OZ01fYy1fRHdJQVZOY3FzanBacksxb1NscTl6WUZFY1JiejNpMGhWejQ2bTRhVFk4Z19rdGtkOUNRTWVvbWFFQUJ2VzZOV2FxUlNURHVsM0tISXRCX1dqdkFieTN4WUZIR1RJTDloODBGR0U?oc=5",
         "source": "日テレNEWS NNN",
         "published_at": "2026-12-04 19:40"
+      },
+      {
+        "title": "香川県産木材を使った製材工場 まんのう町に来春完成予定 建設現場で構造見学会",
+        "url": "https://news.ksb.co.jp/article/17105631",
+        "source": "KSBニュース",
+        "published_at": "2026-12-04 16:38"
       }
     ]
   },
@@ -111,9 +117,9 @@
     "summary": "・院庄林業久米工場にある製材ライン。\n・設備を刷新し、製造能力を高める。\n・製材メーカーの院庄林業（津山市二宮）は、丸太を角材や板材に加工している久米工場（同市くめ）の生産ラインを刷新する。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
