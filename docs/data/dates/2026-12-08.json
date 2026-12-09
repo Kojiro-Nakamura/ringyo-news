@@ -8,16 +8,22 @@
     "summary": "・株式会社鷲見製材が生成AI研修で報告業務を見直し 工事部は原価表への二重入力を解消、設計部は進捗会議を改善。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "株式会社鷲見製材が生成AI研修で報告業務を見直し 工事部は原価表への二重入力を解消、設計部は進捗会議を改善",
         "url": "https://news.nicovideo.jp/watch/nw20100021?news_ref=20_20",
         "source": "ニコニコニュース",
         "published_at": "2026-12-08 13:30"
+      },
+      {
+        "title": "株式会社鷲見製材が生成AI研修で報告業務を見直し 工事部は原価表への二重入力を解消、設計部は進捗会議を改善",
+        "url": "https://www.jiji.com/jc/article?k=000000322.000002500&g=prt",
+        "source": "時事ドットコム",
+        "published_at": "2026-12-08 22:10"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-08",
@@ -28,9 +34,9 @@
     "summary": "・◆今日の内容を10秒でチェック！　・日経平均は3日ぶり反発、米エヌビディア巡る報道に翻弄される・米同業決算を受け住友林業が年初来安値、ソフトクリエイトは累進配当導入今日の株式相場＆話題株 早わかり！　3日ぶり反発、米エヌビディア巡る報道に翻弄される【今日の相場】　日経平均株価は3日ぶりに反発！　 終値で6万円台を回復した。\n・【日経平均】60012.33円↑(+388.97円)【グロース250】684.61↓(-2.48)【NYダウ】50420.61ドル↓(-340.18ドル、7日)【ナスダック】23826.036↓↓(-360.743、7日)　【今日の話題株】◆住友林業(1911)1087円(-5円)　米住宅大手トール・ブラザーズが通常取引の終了後に決算を発表。\n・米国の戸建て販売の不振を受けて11月に通期業績予想を下方修正した住友林業にも売りが波及し、年初来安値を更新した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-08",
@@ -41,6 +47,8 @@
     "summary": "・秋田に関わるあなたの仕事や暮らしに役立つ情報満載です。\n・湯沢市の配置薬小売業「秋田スパーク」が破産手続き開始決定　負債総額３億５千万円か。\n・秋田市飯島のハウスメーカー・秋田林業ホームは８日、クマ被害対策に役立ててもらおうと、秋田県に１００万円を寄付した。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "クマ被害対策に役立てて 秋田林業ホーム、秋田県へ１００万円寄付",
@@ -48,9 +56,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-08 17:50"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-08",
@@ -61,9 +67,9 @@
     "summary": "・住友林業：TPH社買収で全米6位相当のホームビルダーに、配当下限50円で中長期の投資妙味。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-08",
@@ -74,6 +80,8 @@
     "summary": "・和歌山県田辺市の林業会社「中川」が、厚生労働省が主催する「グッドキャリア企業アワード２０２６」で、大賞に次ぐ「イノベーション賞」に選ばれた。\n・【中川（田辺・育林業）が最優秀賞／働き方の全国コンテストの記事】　グッドキャリア企業アワードは、従業員の自律的なキャリア形成支援について模範的な企業を表彰し、その理念や取り組みを広く発信、普及するのが目的。\n・大賞には大阪ガス（大阪市）など５社、イノベーション賞には中川をはじめ、日本航空（東京都）やＰ＆Ｇジャパン（神戸市）など１０社が選ばれた。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林業「中川」が受賞 グッドキャリア企業アワード、和歌山県田辺",
@@ -87,9 +95,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-08 14:30"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-08",
@@ -101,7 +107,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
@@ -173,15 +179,22 @@
   {
     "article_date": "2026-12-08",
     "title": "【プレスリリース】バイウィルが創出支援する鳥取県中部森林組合の森林クレジット 創出プロジェクト、J-クレジット制度にて第2回の認証を取得",
-    "url": "https://www.bywill.co.jp/news/2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uSm0tbUdMbElCOFc5Mk1uelRWa3c4S0RIRGFPZlVPYi1qVTF2azJmV0tETXltbHIyaWhxejhJbUlKX1lCcElBV2ppbkh6dlM0aWc?oc=5",
     "source": "株式会社バイウィル",
-    "published_at": "2026-12-08 10:02",
-    "summary": "・「GXをやりたくなる世界」を目指し、環境価値を活用した経済循環を推進する株式会社バイウィル（本社：東京都中央区、代表取締役社長：下村 雄一郎、以下「バイウィル」）は、鳥取県中部森林組合（所在地：鳥取県倉吉市、代表理事組合長：加藤 栄隆）と連携して進めてきた森林クレジット創出プロジェクトにおいて、第70回J-クレジット制度認証委員会にて、正式に認証を取得したことをお知らせします。\n・鳥取県中部森林組合は、2011年にSGEC森林認証（※1）を取得しており、生物多様性のバランスを崩すことのない共存共生が図られるような施業を念頭に、植える・育てる・伐る・使うという循環を繰り返すことで、持続可能な森林づくりを行っています。\n・今回の認証により、鳥取県中部森林組合が適切な森林管理によって創出した環境価値が国から正式に認められ、創出されたJ-クレジットを販売できるようになりました。",
+    "published_at": "2026-12-08 11:01",
+    "summary": "・【プレスリリース】バイウィルが創出支援する鳥取県中部森林組合の森林クレジット 創出プロジェクト、J-クレジット制度にて第2回の認証を取得。",
     "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "category": "森林管理・地域",
+    "related_articles": [
+      {
+        "title": "【プレスリリース】バイウィルが創出支援する鳥取県中部森林組合の森林クレジット 創出プロジェクト、J-クレジット制度にて第2回の認証を取得",
+        "url": "https://www.bywill.co.jp/news/2026-12-08",
+        "source": "株式会社バイウィル",
+        "published_at": "2026-12-08 10:02"
+      }
+    ],
+    "importance_score": 18,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-08",

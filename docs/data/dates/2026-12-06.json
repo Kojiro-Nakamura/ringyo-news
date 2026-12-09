@@ -47,9 +47,16 @@
     "summary": "・元林野庁の職員で「森林業漫画家」として活動する平田美紗子さん＝札幌市。\n・森林にまつわる魅力を伝える漫画家が札幌市にいる。\n・林野庁で働く傍ら多数の作品を手がけ、２月に早期退職。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "イラストで伝える魅力、森と人つなぐ 林野庁出身の森林業漫画家「恩恵意識して」",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByVWxzRzhRRGRZNC0xV2lIUWZITnR2MkRCbEVscDBXQ1FxM1ItVEJOOFZkbkZNam9yMkNLRlFmMnlkS2M2Nmc1N2k2SVlNSGo5Znc?oc=5",
+        "source": "山陽新聞",
+        "published_at": "2026-12-06 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -100,7 +107,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
