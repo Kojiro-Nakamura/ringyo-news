@@ -8,9 +8,9 @@
     "summary": "・住友林業<1911>の経常利益予想コンセンサスは、前週値の99,416百万円から3.7%下落し、95,666百万円となった。\n・対前年実績で見た場合43.1%の減益予想から45.3%減益予想に下方修正された。\n・会社予想値92,500百万円と比較すると、現在のコンセンサス予想は強気の見方となっている。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -21,9 +21,9 @@
     "summary": "・『FOREST JOURNAL』2026年冬号は、世界の林業機械が集結！ 海を越え日本の山で活躍する現場や「わかやま森林・林業・環境機械展示実演会」で見つけた最新マシンを紹介。\n・フォレストジャーナルは、次世代を担う林業経営者および若手の林業従事者の方々に向けて、最先端の林業テクノロジーや里山経営術、世界中の森林経営の成功例から、森での日常に役立つファッション＆カルチャー情報まで、次世代につながる林業と森林づくりのための情報を発信していきます。\n・2026年冬号は、世界の林業機械が集結！ 木材価格の低迷や担い手不足など、林業が抱える課題を解決するヒントを教育現場から探る。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -34,9 +34,9 @@
     "summary": "・南稜高（あさぎり町）の総合農業科環境コースの2、3年生16人は9日、同町須恵の同校演習林で、チェーンソーを使った木の伐倒方法や木材を運ぶ重機の操作を学んだ。\n・矢部高生、地域農業への理解深める　馬肉製造工場など見学。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -47,9 +47,9 @@
     "summary": "・2026年においても、農業、林業、水産業は安定した成長を維持し、省の経済発展に積極的に貢献するだろう。\n・部門別構造の中で、農業が主導的な役割を果たし、3.57%の成長を遂げ、全体の成長に0.39パーセントポイント貢献しました。\n・林業の成長率は4.34%増加し、全体の成長率に0.03パーセントポイント寄与した。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -60,9 +60,9 @@
     "summary": "・南箕輪村の大芝高原みんなの森で、林業のプロからチェーンソーの扱い方を学ぶ講習会が４日に開かれました。\n・４日の講習会には、上伊那からチェーンソー未経験者や林業に興味がある９人が参加しました。\n・講習会は２日間開かれ、各日９人がチェーンソーの扱い方を学んだということです。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -73,9 +73,9 @@
     "summary": "・インドネシアからやってきた青年の口から飛び出したのは、宮崎弁でした。\n・登録支援機関の株式会社A-station（本社：大阪府大阪市、代表取締役：奥村真弘）が支援する、特定技能「木材産業」のインドネシア人材、MUHAMMAD OKTA ARRIDHO（ムハッマド・オクタ・アッリド、以下「オクタさん」）が、2026年11月30日（月）放送のMRT宮崎放送ラジオ「GO GOワイド」に出演しました。\n・アニメを通じて日本語に親しみ、日本で働くことを夢見ていたオクタさんは、約5か月間の本格的な試験勉強を経て、日本語能力試験（JLPT）N4と木材産業の特定技能評価試験に合格。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -132,9 +132,16 @@
     "summary": "・山形市中心街の通りから脇道に入ると、木造の洋風建築「旧西村写真館」がひっそりとたたずむ。\n・変わりゆく時代に生きる人々を写してきた建物は、これからも穏やかな目で街を見守り続ける。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "変わりゆく時代を写して 築100年超の木造建築に住まう理由",
+        "url": "https://article.auone.jp/3b7219dc-861a-4687-bacc-ad40267c4c29",
+        "source": "au Webポータル",
+        "published_at": "2026-12-09 11:15"
+      }
+    ]
   },
   {
     "article_date": "2026-12-09",
@@ -172,7 +179,7 @@
     "summary_type": "auto",
     "category": "森林管理・地域",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "18歳から林業に従事、同僚と連絡先交換せず突然退職も…容疑者（34）の元同僚が明かす“異変”「辞める1カ月前から茶髪になって…」 宮城・女子高生誘拐事件",
