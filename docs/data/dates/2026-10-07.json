@@ -47,9 +47,16 @@
     "summary": "・住宅の壁や床に使う国産針葉樹合板の流通価格が7カ月ぶりに下落した。\n・中東情勢の悪化に伴う原料高を受けて春から夏にかけて上昇していたが、住宅着工の鈍さなどを背景に需要が振るわない。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "住宅用合板が7カ月ぶり値下がり 国産1.7%安、原料高止まりも需要低調",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQTJMZDh1Y0doOXUzM3dWQWFlall3MGMyVW9sRl9tODI5WHJ3NzB4alFWcHBERDA3WFVOVjc3b2ozVXlVa05oVzRleU9lQ2ZCbjByN3R3QW03YlNvSmZWSjc1d2tWOUczNTFpMA?oc=5",
+        "source": "日本経済新聞",
+        "published_at": "2026-10-07 16:00"
+      }
+    ]
   },
   {
     "article_date": "2026-10-07",

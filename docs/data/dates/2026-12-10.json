@@ -8,9 +8,9 @@
     "summary": "・【福岡県】工務店が挑む「純木造5階建て」新社屋の構造見学会に約400名が来場。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -21,6 +21,8 @@
     "summary": "・レノバ、売り出し価格を578円に決定 住友林業が売却。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 18,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "レノバ、売り出し価格を578円に決定　住友林業が売却",
@@ -28,9 +30,7 @@
         "source": "ｄメニューニュース",
         "published_at": "2026-12-10 16:43"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-10",
@@ -41,9 +41,9 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・設計・施工・性能評価からデジタル活用まで、CLTに関する最新の研究成果や実証事例をオンラインで配信。\n・本年度は、12のワーキンググループによる研究成果や実証事例を「CLT最前線2026」として公開します。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -54,6 +54,8 @@
     "summary": "・住友林業は12月7日、2027年3月に横浜市で開幕する国際園芸博覧会（GREEN×EXPO 2027）の日本政府苑に、東日本大震災の復興の象徴である「奇跡の一本松」の後継樹1本を寄贈した。\n・住友林業は震災直後から米内造園、日本造園建設業協会、浅子生産農場と連携し、接ぎ木や実生による後継樹の育成に取り組んできた。\n・同日開催した寄贈記念式には、国土交通省や陸前高田市、博覧会協会の関係者、住友林業の川田辰己代表取締役副社長らが出席。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「奇跡の一本松」の後継樹をGREEN×EXPO 2027日本政府苑に植樹　～復興の象徴を未来へつなぐ～～住友林業からの寄贈を受け記念式を開催～",
@@ -61,9 +63,7 @@
         "source": "毎日新聞",
         "published_at": "2026-12-10 00:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-10",
@@ -74,9 +74,9 @@
     "summary": "・住友林業（1911）11月度受注速報を更新しました。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -87,16 +87,22 @@
     "summary": "・グリーン建築とプレハブ木造が牽引、木構造用ねじ市場は 2032 年 191 億 9434 万米ドルへ",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "世界マスティンバー建築市場、2035年に131億6,000万米ドルへ拡大予測――脱炭素建築とCLT技術が年平均14.2％の成長を牽引",
         "url": "https://newscast.jp/smart/news/9799505",
         "source": "Newscast.jp",
         "published_at": "2026-12-10 11:00"
+      },
+      {
+        "title": "世界マスティンバー建築市場、2035年に131億6,000万米ドルへ拡大予測――脱炭素建築とCLT技術が年平均14.2％の成長を牽引",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9POHZuN3BYTWlRS0t3RWlyX2VhYXBnOE43Q2t4X1FjdzJUR18xY1htbXZ0OExObmp0YVN2YkktMzZWWjNCR3lj?oc=5",
+        "source": "Newscast.jp",
+        "published_at": "2026-12-10 11:00"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-10",
@@ -107,9 +113,9 @@
     "summary": "・高校生が高性能機械を使った林業の作業学ぶ 熊本 あさぎり町。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -120,9 +126,9 @@
     "summary": "・住友林業 <1911> が小幅安。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -133,9 +139,9 @@
     "summary": "・南都留森林組合（山梨県都留市）と生活協同組合パルシステム山梨 長野、パルシステム生活協同組合連合会など4者は12月5日、山梨県都留市の都留文科大学「つるフィールド・ミュージアム」で、「森林の適正な維持管理及び利用に関する協定書」調印式を開催。\n・同協定は、南都留森林組合、パルシステム山梨 長野、パルシステム連合会、森林所有者の杉本裕昭氏の4者で締結。\n・調印式には、南都留森林組合の杉本光男組合長のほか、パルシステム山梨 長野の小谷眞弓副理事長、パルシステム連合会執行役員商品開発本部の茂木洋介本部長が出席した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -159,9 +165,9 @@
     "summary": "・「現場の市場から実際の検疫・貿易まで」をテーマに掲げた「木材輸出促進セミナー」が12月７日に東京都内で開催され、会場とオンラインを含めて約150人が参加した。\n・国産材の輸出業務を最前線で担っているエキスパートが実践的な知見を伝えた。\n・通関業者である三協で国産材の輸出業務を担当している遠藤兼太氏は、海外に国産の丸太や製品を出荷するときに必要な実務について解説した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",

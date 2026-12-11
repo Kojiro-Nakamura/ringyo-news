@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-07",
+    "title": "森林研究所だより コナラコンテナ苗の育苗試験について（林業にいがた2026年11月号記事）",
+    "url": "https://www.pref.niigata.lg.jp/site/shinrin/202611.html",
+    "source": "新潟県",
+    "published_at": "2026-12-07 17:00",
+    "summary": "・本稿では、新潟県内の広葉樹コンテナ苗の生産拡大に向けた、コナラコンテナ苗の育苗試験について紹介します。\n・​　これまでの育苗試験で、いずれの施肥区の苗においても大幅な成長が見られました。\n・今後も苗の生育状況を継続して調査するとともに、施肥条件等をさらに変えた育苗試験を実施し、コナラコンテナ苗の育苗方法について検討していきたいと考えています。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
     "title": "【破産】（株）ミズモト（熊本）／木造建築工事 - www.data-max.co.jp",
     "url": "https://www.data-max.co.jp/article/88408",
     "source": "www.data-max.co.jp",
@@ -14,6 +27,19 @@
   },
   {
     "article_date": "2026-12-07",
+    "title": "人工林の生物多様性チェック！",
+    "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/12/post-7f909d.html",
+    "source": "田中淳夫 取材メモ",
+    "published_at": "2026-12-07 16:22",
+    "summary": "・と言いたいところだが、肝心の森林の約4割が人工林なので、そこでは生物多様性があるとはなかなか言われにくい。\n・概要国立研究開発法人森林研究・整備機構森林総合研究所、北海道大学、北海道立総合研究機構林業試験場、宮崎大学の研究グループは、人工林景観*1で生物多様性を保全するための実践的なチェックリスト（管理目標・数値目標集）を作成しました。\n・本研究では、人工林の生物多様性に関する国内外の研究を収集・整理し、景観管理*2、渓畔林管理、林分管理の三つの観点から、管理目標と数値目標を提案しました。",
+    "summary_type": "auto",
+    "category": "スマート林業・技術",
+    "related_articles": [],
+    "importance_score": 15,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-07",
     "title": "「素材」で終わらせない林業へ　五島発、森林カーボンクレジットの挑戦",
     "url": "https://forest-journal.jp/forestry-workers/49263/",
     "source": "FOREST JOURNAL",
@@ -22,7 +48,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -60,9 +86,16 @@
     "summary": "・ゲストには、住友林業 代表取締役 社長の光吉敏郎さんをお迎えしています。\n・2019年7月、「文藝春秋digital」プロジェクトマネージャー。\n・2024年7月から「電子版統括編集長」となり、2024年12月に映像メディア「文藝春秋PLUS」編集長に就任。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【街を森にかえる住友林業の木造建築】 | 光吉 敏郎 | 文藝春秋PLUS",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMZXZBZVZXalFJZW5qMVNkSDQ0bnVzd2prSVJ3djI3aDdwdGxqemE4ZlpKdmVfZmlqWm5CRXp2WklGTFdLVWo4YzFqLXhJOXJadlkwS0NkNXdIOFE?oc=5",
+        "source": "文春オンライン",
+        "published_at": "2026-12-07 11:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -100,7 +133,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
