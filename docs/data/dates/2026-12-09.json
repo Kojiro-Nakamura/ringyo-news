@@ -66,6 +66,19 @@
   },
   {
     "article_date": "2026-12-09",
+    "title": "【幾田りら×上村さや香】国産材ギター製作プロジェクト!?",
+    "url": "https://natalie.mu/music/gallery/news/701952/media/145629",
+    "source": "ナタリー",
+    "published_at": "2026-12-09 16:13",
+    "summary": "・【幾田りら×上村さや香】国産材ギター製作プロジェクト!?",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-09",
     "title": "自然共生サイトが700超え！",
     "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/12/post-5373e7.html",
     "source": "田中淳夫 取材メモ",
@@ -73,9 +86,9 @@
     "summary": "・「自然共生サイト」の認定区域が、700カ所を超えたそうだ。\n・「自然共生サイト」とは、ネイチャポジティブ推進のために、民有地ながら生物多様性の保全に取り組んでいる場所である。\n・国際目標に到達するには、国立公園や自然保護区域指定地などだけでは足りないので、なんとか企業などが持つ民有地も含めようと環境省が進めている認定である。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -145,13 +158,19 @@
     "summary": "・山形市中心街の通りから脇道に入ると、木造の洋風建築「旧西村写真館」がひっそりとたたずむ。\n・変わりゆく時代に生きる人々を写してきた建物は、これからも穏やかな目で街を見守り続ける。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": true,
     "related_articles": [
       {
         "title": "変わりゆく時代を写して 築100年超の木造建築に住まう理由",
         "url": "https://article.auone.jp/3b7219dc-861a-4687-bacc-ad40267c4c29",
         "source": "au Webポータル",
+        "published_at": "2026-12-09 11:15"
+      },
+      {
+        "title": "変わりゆく時代を写して　築100年超の木造建築に住まう理由",
+        "url": "https://news.infoseek.co.jp/article/mainichi_20261208k0000m310085000c/",
+        "source": "Infoseek",
         "published_at": "2026-12-09 11:15"
       }
     ]

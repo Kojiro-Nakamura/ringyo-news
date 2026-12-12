@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-11",
+    "title": "再造林等のスマート化に取り組む林業事業者の募集（第2回）を終了しました",
+    "url": "http://www.pref.kagoshima.jp/ad12/saizourinsmart_koubo2_syuuryou.html",
+    "source": "鹿児島県公式ホームページ",
+    "published_at": "2026-12-11 20:33",
+    "summary": "・令和8年度再造林のスマート化加速事業については、再造林等のスマート化に取り組む林業事業者の募集（第2回）を開始します。\n・再造林等の作業において、通常使用していない新たな機械や器具等を活用し、低コスト化、省力化又は軽労化に資する取組。\n・令和8年度再造林のスマート化加速事業応募要領（PDF：348KB）。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-11",
     "title": "「家のように過ごせる病院」をどうつくるか。住友林業が大規模な緩和医療専門病院で挑んだ新しい療養空間。",
     "url": "https://373news.com/lifestyle/info/pr_times/detail/qb6Q3efz26r/",
     "source": "南日本新聞",
@@ -8,9 +21,9 @@
     "summary": "・緩和ケア病床を59床と埼玉県内で最大級の病床数を有し、がんをはじめとする緩和ケアを必要とする患者さんと家族に寄り添う緩和医療専門病院として、地域に根差した医療を提供している。\n・□住友林業が埼玉県内最大級59床を備える緩和ケア専門病院の新病棟をRC造と木造のハイブリッド構造で設計・施工。\n・新病棟に対する想いが伝わってきて、真摯に受け止めたいという使命感を抱きました」</p><p><strong>菊岡</strong>「どこかにあるような病院にはしたくなかったので、北海道まで他の緩和ケア病棟を視察に行ったり、当時はいろいろな方の声を参考にして構想を膨らませていました」</p><p><br></p><p><img src=\"　建築事業部　建築部　越川純哉</p><p><br></p><p>依頼を受けて、グループマネージャーの大西が全国の緩和ケアを専門的に扱う病院を調べたが情報が少なく、加えて59床の緩和ケア専門病院は全国的に見ても大規模で、住友林業にとっても大きな挑戦になると感じていた。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -21,8 +34,28 @@
     "summary": "・【置戸】オホーツク管内置戸、訓子府両町の民有林の管理などを手がける「新生紀森林組合」（置戸町）の参事職の50代男性幹部職員が、事業費を架空計上するなどして約3600万円を横領したとして、同組合が業務上横領と背任で北見署に刑事告訴したことが11日、同組合への取材で分かった。\n・同組合は今月中に男性職員を懲戒解雇する方針。",
     "summary_type": "auto",
     "category": "森林管理・地域",
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【独自】置戸・新生紀森林組合から3600万円横領 50代参事を北見署に告訴",
+        "url": "https://www.47news.jp/15366389.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-11 19:15"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "森林環境譲与税を活用した取組実績について（令和7年度）",
+    "url": "https://www.pref.aichi.jp/soshiki/rinmu/r7jyouyozeisito.html",
+    "source": "愛知県公式Webサイト",
+    "published_at": "2026-12-11 19:04",
+    "summary": "・森林環境譲与税を活用し、「人材育成」「木材利用拡大」「森林情報整備」の3つを柱に市町村に対する支援を実施しました。\n・森林整備を担う人材の確保のため、森林の仕事に関するガイダンスやインターンシップ支援等を実施するとともに、人材の育成のため、現場技能者等や市町村職員に対する研修等を実施することにより知識や技術の向上を図りました。\n・県産木材の普及啓発イベント等を開催し、木材利用の意義等について理解促進を図るなど、木材利用の拡大に取組みました。",
+    "summary_type": "auto",
+    "category": "林政・施策",
     "related_articles": [],
-    "importance_score": 3,
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -34,6 +67,8 @@
     "summary": "・このたび、伊賀市の豊かな森林を未来へ引き継いでいくために、地域おこし協力隊員を募集しています！\n・募集について今回募集するのは、自伐型林業に取り組み、伊賀市の森林を守り育てていく新たな担い手です。\n・自伐型林業は、木を一度に伐採するのではなく、適切な間伐を繰り返しながら、森林環境を守り、長く木材を生産できる森を育てていく林業のスタイルです。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【三重県 伊賀市】地域おこし協力隊（自伐型林業）隊員を募集します",
@@ -41,9 +76,7 @@
         "source": "Excite エキサイト",
         "published_at": "2026-12-11 18:15"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -54,9 +87,9 @@
     "summary": "・圧倒的な世界観でカリスマ的人気を誇る世界最高峰のバンドで2027年6月に日本で19年ぶりに行われる単独公演のチケットは5日間すべて完売。\n・そのチケット1枚につき200円が森林保全に取り組む団体「モア・トゥリーズ」の支援に充てられることになり、バンド側もその総額と同じ額を寄付することを表明している。\n・坂本龍一さんが創設した森林保全団体「モア・トゥリーズ」を、イギリス出身の世界的ロックバンド、レディオヘッドが支援することを表明。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -67,9 +100,9 @@
     "summary": "・八千代エンジニヤリング株式会社（本店：東京都台東区、代表取締役社長執行役員：高橋 努、以下「当社」）は、2027年1月22日（金）に林野庁が主催するセミナー「林地における水資源涵養量（貯留機能）の簡易評価手法に関するセミナー ～活用事例と今後の方向性～」に登壇いたします。\n・また、後半のパネルディスカッション「簡易評価手法の活用事例と今後の方向性」にパネリストとして参加します。\n・こうしたなか林野庁は、森林が持つ水源涵養機能のうち「水資源の貯留」を簡易に数値化する「林地における水資源涵養量（貯留機能）の簡易評価手法」を2026年3月に公表しました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -80,9 +113,9 @@
     "summary": "・住宅資材になる国産針葉樹合板の流通価格が一段と下落した。\n・住宅ローン金利が上昇し注文住宅の販売が振るわず合板の在庫が積み上がり、一部のメーカーが販売価格を引き下げ始めた。\n・東京地区では構造用合板のメーカー出荷価格（問屋卸価格、厚さ12ミリメートル品）が12月上旬時点で1枚1690〜1790円。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -93,9 +126,9 @@
     "summary": "・応募締切は2027年2月26日（日）まで！ 当選者の発表は発送をもってかえさせていただきます。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -106,9 +139,9 @@
     "summary": "・（3）ササ消失は土壌微生物の活性を直接低下させるのではなく、土壌有機物の減少を介して間接的に抑制することが示され、下層植生が残る段階での早期保全の重要性が示されました。\n・一方、こうした影響が下層植生の消失後、長い年月をかけてどのように蓄積するのか、また土壌微生物の働きにどのようにつながるのかは十分に明らかになっていませんでした。\n・つまり、ササ消失の影響はまず土壌有機物などに蓄積し、その変化を介して土壌微生物の働きへ波及する、段階的な連鎖として現れることが示されました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -119,9 +152,9 @@
     "summary": "・岐阜県岐阜市で11月26・27日に開催された森林サービス産業全国交流会「Forest Value Summit」（通称「FVS」）*1に、全国から延べ約150人が参加した。\n・２日目は、①担い手育成、②財源開発、③地域連携、④森林活用の４テーマに分かれて、情報交換などを行った。\n・なお、同県では、森林サービス産業関連の予算が全国でもトップクラスで措置されており、森林空間利用に必要なトイレや駐車場の整備費用などについても助成している。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -132,9 +165,9 @@
     "summary": "・2011年の東日本大震災の津波で被災した岩手県陸前高田市の高田松原で、ただ１本残った「奇跡の一本松」の後継樹が、神奈川県横浜市で整備が進められている「GREEN×EXPO 2027」（2027年国際園芸博覧会）の会場内に植樹された。\n・この後継樹は、住友林業（株）が2012年９月に「奇跡の一本松」から採った種子を育ててきたもので、同社が博覧会協会に寄贈するかたちで、日本政府苑の「令和日本の庭」に12月７日に植樹された。\n・GREEN×EXPO協会（2027年国際園芸博覧会協会、筒井義信会長）は、2027年３月19日（金）から９月26日（日）まで神奈川県横浜市で開催する「2027年国際園芸博覧会（GREEN×EXPO。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -145,6 +178,8 @@
     "summary": "・鳥取県林業担い手育成財団は１０日、日南町で採れたスギの木のこずえ（樹冠部）をクリスマスツリーとして鳥取市内の保育園と幼稚園に贈呈した。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "日南スギ、クリスマスツリーに 県林業担い手育成財団 ２園に贈呈、園児ら飾り付け",
@@ -152,9 +187,7 @@
         "source": "www.nnn.co.jp",
         "published_at": "2026-12-11 05:00"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -165,9 +198,16 @@
     "summary": "・そんな林業の現場に触れられる体験型イベント「山しごと体感フェスティバル」が、2026年12月19日(土)・20日(日)の2日間、国営昭和記念公園で開かれる。\n・東京と聞いて森林や林業を思い浮かべる人は、それほど多くないかもしれない。\n・都はこのイベントを、森林・林業の役割や重要性を広く伝えるとともに、森林を守り育てる林業技術者の認知度を高める場と位置づけている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
+        "url": "https://news.yahoo.co.jp/articles/c0c9050236dc86b7ee00aca8930707fea79ddd3a",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 07:04"
+      }
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -178,9 +218,9 @@
     "summary": "・米国向けに日本から輸出されている杉フェンス材への引き合いが回復している。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -191,9 +231,9 @@
     "summary": "・山北木材加工協同組合（新潟県村上市）は、古い台車をノーマンの傾斜式帯鋸盤（富士製作所）に新規更新し、12月上旬から試運転を始めた。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -204,9 +244,9 @@
     "summary": "・島屋（広島市）は、采グループホールディングス（福岡市）が開発したＣＬＴセルユニットを使った物件を山口県周防大島町内の海岸沿いに別荘として販売、施工した。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -217,9 +257,9 @@
     "summary": "・ライフテック（岐阜県各務原市）は建物用遮熱材「サーモバリア」の累計販売面積が540平方メートル（東京ドーム約115個分）を突破した。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -230,9 +270,9 @@
     "summary": "・ダイドーハント　リフォーム用接合金物を改良。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -243,9 +283,9 @@
     "summary": "・2026年熊本地震で、熊本県内の林業や木材産業が苦境に立っている。\n・山林や林道、木材加工施設などに直接被害を受けたことに加え、県産木材の大口取引先の日本製紙八代工場（八代市）が被災して操業を停止し、輸出拠点の八代港も損傷した。\n・「KUMANICHI レコメンド」は、熊本大学大学院の有次正義教授の研究室（以下、熊大有次研）が研究・開発中の記事推薦システムです。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -256,9 +296,9 @@
     "summary": "・合板素材として注目されるカラマツの造林を推進しようと、但馬県民局は但馬地域で植栽試験を進めている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -269,9 +309,9 @@
     "summary": "・【白糠】白糠学園（蠣崎浩一校長、児童生徒数１６６人）は８、９の両日、同校体育館などで町と連携した防災教室を開いた。\n・児童生徒は地震や津波を想定した体験型学習を通じて、防災への理解と意識を深めた。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",

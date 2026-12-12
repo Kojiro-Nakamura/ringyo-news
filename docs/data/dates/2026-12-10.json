@@ -22,7 +22,7 @@
     "summary_type": "auto",
     "category": "業界・一般",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "レノバ、売り出し価格を578円に決定　住友林業が売却",
@@ -41,9 +41,16 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・設計・施工・性能評価からデジタル活用まで、CLTに関する最新の研究成果や実証事例をオンラインで配信。\n・本年度は、12のワーキンググループによる研究成果や実証事例を「CLT最前線2026」として公開します。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
+        "url": "https://prtimes.jp/main/html/rd/p/000000028.000117099.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-10 15:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-10",
