@@ -14,6 +14,32 @@
   },
   {
     "article_date": "2026-12-10",
+    "title": "CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
+    "url": "https://www.jiji.com/jc/article?k=000000028.000117099&g=prt",
+    "source": "時事ドットコム",
+    "published_at": "2026-12-10 16:46",
+    "summary": "・設計・施工・性能評価からデジタル活用まで、CLTに関する最新の研究成果や実証事例をオンラインで配信。\n・一般社団法人日本CLT協会では、CLTの普及と発展に向けた技術開発や活用提案に取り組んでいます。\n・本年度は、12のワーキンググループによる研究成果や実証事例を「CLT最前線2026」として公開します。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "プレスリリース：CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！（PR TIMES）",
+        "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/826000c",
+        "source": "毎日新聞",
+        "published_at": "2026-12-10 16:23"
+      },
+      {
+        "title": "CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
+        "url": "https://prtimes.jp/main/html/rd/p/000000028.000117099.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-10 15:00"
+      }
+    ],
+    "importance_score": 45,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-10",
     "title": "レノバ、売り出し価格を578円に決定 住友林業が売却",
     "url": "https://www.reuters.com/jp/markets/global-markets/H6HVMR232VO2VOJQDAWMPXUEPE-2026-12-10/",
     "source": "Reuters",
@@ -29,26 +55,6 @@
         "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261210096",
         "source": "ｄメニューニュース",
         "published_at": "2026-12-10 16:43"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-10",
-    "title": "プレスリリース：CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！（PR TIMES）",
-    "url": "https://mainichi.jp/articles/20261210/pr2/00m/020/826000c",
-    "source": "毎日新聞",
-    "published_at": "2026-12-10 16:23",
-    "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・設計・施工・性能評価からデジタル活用まで、CLTに関する最新の研究成果や実証事例をオンラインで配信。\n・本年度は、12のワーキンググループによる研究成果や実証事例を「CLT最前線2026」として公開します。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 27,
-    "is_featured": true,
-    "related_articles": [
-      {
-        "title": "CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
-        "url": "https://prtimes.jp/main/html/rd/p/000000028.000117099.html",
-        "source": "PR TIMES",
-        "published_at": "2026-12-10 15:00"
       }
     ]
   },
@@ -94,7 +100,7 @@
     "summary": "・グリーン建築とプレハブ木造が牽引、木構造用ねじ市場は 2032 年 191 億 9434 万米ドルへ",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 33,
+    "importance_score": 48,
     "is_featured": true,
     "related_articles": [
       {
@@ -106,6 +112,12 @@
       {
         "title": "世界マスティンバー建築市場、2035年に131億6,000万米ドルへ拡大予測――脱炭素建築とCLT技術が年平均14.2％の成長を牽引",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9POHZuN3BYTWlRS0t3RWlyX2VhYXBnOE43Q2t4X1FjdzJUR18xY1htbXZ0OExObmp0YVN2YkktMzZWWjNCR3lj?oc=5",
+        "source": "Newscast.jp",
+        "published_at": "2026-12-10 11:00"
+      },
+      {
+        "title": "世界マスティンバー建築市場、2035年に131億6,000万米ドルへ拡大予測――脱炭素建築とCLT技術が年平均14.2％の成長を牽引",
+        "url": "https://newscast.jp/news/9799505",
         "source": "Newscast.jp",
         "published_at": "2026-12-10 11:00"
       }
