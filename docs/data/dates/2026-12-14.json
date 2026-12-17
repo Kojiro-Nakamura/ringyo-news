@@ -8,6 +8,8 @@
     "summary": "・秋田市の東北森林管理局に勤務していた元林野庁職員の室木直樹被告（36）は去年７月から今年１月の間に不正に入手した合鍵を使って秋田市内の女性の家に侵入しトイレなどに小型カメラを設置・撮影をするなどした罪に問われています。\n・１４日の判決公判で秋田地裁の岡田龍太郎裁判官は「不正に入手した合鍵を使って女性が不在の時に犯行を繰り返したのは計画性のある悪質な手口」「女性の性的部位を盗撮し強い恐怖感や嫌悪感を与えた」などと指摘一方で「被害者の女性２人との間に示談が成立していてそれぞれに２７０万円と２００万円を慰謝料を支払っている」「窃視症の治療を受けるなど再犯防止に取り組み懲戒免職などの不利益に直面している」などとし、拘禁刑３年、保護観察付き執行猶予５年の有罪判決を言い渡しました。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 81,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "盗撮した罪で元林野庁職員に執行猶予付きの判決／秋田",
@@ -39,9 +41,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-14 19:32"
       }
-    ],
-    "importance_score": 81,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -58,6 +58,19 @@
   },
   {
     "article_date": "2026-12-14",
+    "title": "山の木を猫の暮らしへ。製材から始めるキャットウォーク家具づくり",
+    "url": "https://camp-fire.jp/projects/969121/view",
+    "source": "CAMPFIRE (キャンプファイヤー)",
+    "published_at": "2026-12-14 17:00",
+    "summary": "・風林舎を一緒に立ち上げたのは、長年家具づくりをしてきた迎山直樹さんと、山で伐採の仕事をしている持木良太さんです。\n・そして今、私たちは佐用町の山から木を伐り、自分たちで製材し、その木の形をできるだけ残した家具をつくろうとしています。\n・簡易製材機を導入し、伐採から製材、家具づくりまでを自分たちの手でつなぎ、山の木が暮らしへ届く小さな循環を育てます。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-14",
     "title": "木質ペレットの自給率は1.8％",
     "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/12/post-899d66.html",
     "source": "田中淳夫 取材メモ",
@@ -66,7 +79,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -110,16 +123,23 @@
   },
   {
     "article_date": "2026-12-14",
-    "title": "【倒産】木造建築工事「凌」破産手続き開始 負債は約2億1000万円 富山市内に住宅展示場開設も7期連続の赤字計上、債務返済のめど立たず 帝国データバンク",
-    "url": "https://newsdig.tbs.co.jp/articles/-/3154894",
-    "source": "TBS NEWS DIG",
-    "published_at": "2026-12-14 12:50",
-    "summary": "・富山県高岡市伏木東一宮の木造建築工事会社「凌（りょう）」が12月7日、富山地裁高岡支部から破産手続き開始決定を受けたことが、帝国データバンクの調べで分かりました。",
+    "title": "【倒産】木造建築工事「凌」破産手続き開始 負債は約2億1000万円 富山市内に住宅展示場開設も7期連続の赤字計上、債務返済のめど立たず 帝国データバンク（チューリップテレビ）",
+    "url": "https://news.yahoo.co.jp/articles/00766b55a55bd5cd1e3f2ab389bc6cadb39134df",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-14 12:51",
+    "summary": "・「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」。\n・富山県高岡市伏木東一宮の木造建築工事会社「凌（りょう）」が12月7日、富山地裁高岡支部から破産手続き開始決定を受けたことが、帝国データバンクの調べで分かりました。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【倒産】木造建築工事「凌」破産手続き開始 負債は約2億1000万円 富山市内に住宅展示場開設も7期連続の赤字計上、債務返済のめど立たず 帝国データバンク",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3154894",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-12-14 12:50"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-14",

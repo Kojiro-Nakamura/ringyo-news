@@ -80,6 +80,8 @@
     "summary": "・滋賀県湖南市に工場ある企業と地元森林組合が「森林づくりパートナー協定」 活動内容は？",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "滋賀県湖南市に工場ある企業と地元森林組合が「森林づくりパートナー協定」 活動内容は？",
@@ -87,9 +89,7 @@
         "source": "京都新聞デジタル",
         "published_at": "2026-11-27 05:00"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-27",
