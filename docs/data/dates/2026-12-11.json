@@ -251,7 +251,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 36,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
@@ -341,13 +341,19 @@
     "summary": "・2026年熊本地震で、熊本県内の林業や木材産業が苦境に立っている。\n・山林や林道、木材加工施設などに直接被害を受けたことに加え、県産木材の大口取引先の日本製紙八代工場（八代市）が被災して操業を停止し、輸出拠点の八代港も損傷した。\n・「KUMANICHI レコメンド」は、熊本大学大学院の有次正義教授の研究室（以下、熊大有次研）が研究・開発中の記事推薦システムです。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 24,
-    "is_featured": false,
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "＜2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
         "url": "https://www.47news.jp/15385476.html",
         "source": "47NEWS",
+        "published_at": "2026-12-11 05:00"
+      },
+      {
+        "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11REZDWXl0TS1PYzUwVFRNVXUzWnN0bTY5Ujl3T211WTlWUEVtR3dRdlZXUlhfNEpKYWpuQ25QRFEtRC1xbzNTU3hHb010dHc?oc=5",
+        "source": "熊本日日新聞社",
         "published_at": "2026-12-11 05:00"
       }
     ]
