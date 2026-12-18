@@ -1,6 +1,45 @@
 [
   {
     "article_date": "2026-12-19",
+    "title": "［長崎県］眉山 はがれた山肌は36ヘクタール 林野庁 熊本地震の影響調査",
+    "url": "https://www.nishinippon.co.jp/item/1573664/",
+    "source": "西日本新聞me",
+    "published_at": "2026-12-19 06:00",
+    "summary": "・7月の熊本地震の影響で、山肌の一部がはがれた眉山＝11月7日、島原市（撮影・中村太一）。\n・7月の熊本地震で山肌の一部がはがれた眉山（819メートル、長崎県島原市）について、林野庁は地震の影響などで剥離した面積が約36ヘクタールに上り、山腹に約17万2千立方メートルの土砂が堆積していることを明らかにした。\n・▶ 眉山「ただちに影響なし」　熊本地震で表層剥離、長崎・島原市が市広報の号外　平静呼びかけ、災害復旧費計上。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "広島県の林業職の採用について",
+    "url": "https://www.pref.hiroshima.lg.jp/soshiki/89/ringyousaiyou.html",
+    "source": "広島県公式ホームページ",
+    "published_at": "2026-12-19 05:56",
+    "summary": "・「林業職」といっても業務は多岐にわたり、林業の振興、県産材の需要拡大、林業技術の普及指導・研究、森林土木事業に関する企画・施工管理、森林・自然環境の保全、野生生物の保護管理、森づくり活動支援など、やりがいのある様々な業務を担当します。\n・2027年度採用の林業職を追加募集中です！２０２７年度採用の林業職の追加募集を開始しました。\n・令和８年度広島県職員採用試験（林業ほか）受験案内。",
+    "summary_type": "auto",
+    "category": "スマート林業・技術",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "強度維持も材質劣化進行 林野火災１年経過の被災木調査最終報告 県林業技術センター 高い焼損度で乾燥や虫害、変色",
+    "url": "https://tohkaishimpo.com/2026/12/19/540555/",
+    "source": "東海新報",
+    "published_at": "2026-12-19 02:31",
+    "summary": "・県林業技術センターは、大船渡市大規模林野火災の発生から１年が経過したスギ被災木の品質調査に関する最終報告をまとめ、17日に盛岡市内で開かれた令和８年度林野火災・被災木利用セミナーで示した。\n・主に建築分野で用いられる集成材利用に対応する強度は基準を満たす一方、高い焼損度の被災木では、乾燥の進行に加え、火災由来の虫害、変色も見られ「材質劣化の進行が認められた」とまとめた。\n・一方で焼損度が高い被災木は乾燥の進行や虫害、変色が確認され、特に焼損度『激』では火災由来の虫害や干割れによる材質劣化の進行が認められた」と総括した。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "木材の利用拡大へ　武部農水相　群馬県内の伐採現場など視察",
     "url": "https://news.yahoo.co.jp/articles/443217d7db20cfba1b97ed438283b5bf76bd279d",
     "source": "Yahoo!ニュース",
@@ -8,9 +47,9 @@
     "summary": "・武部農水相が訪れたのは、東吾妻町の吾妻森林組合が伐採現場にしている民有林です。\n・１７日は、山本知事が県の要望書を武部農水相に手渡し、県産材の利用拡大と安定供給に向けた加工体制の支援、花粉の発生源となるスギ林を整備するための予算の拡充など要望を伝えました。\n・このほか、武部農水相は伐採した木材の加工現場を訪れ、教育施設や民間企業など住宅以外の建物に県産材を使う群馬の事例を視察しました。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -21,9 +60,9 @@
     "summary": "・半導体や電子部品などを取り扱う商社の東海エレクトロニクス（本社名古屋市）は、木粉と樹脂を混ぜた環境配慮の材料を使ったヘルメットの拡販に取り組む。\n・本年度、静岡県の循環経済ビジネス実証事業に採択され、富士市のヒノキやスギを材料に取り入れたヘルメットを製作。\n・台湾版新幹線に「S0系」ベースの新型車両導入へ、JR東海・台湾高速鉄路が覚書を締結。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -34,9 +73,9 @@
     "summary": "・2025年2月に発生した岩手県大船渡市の山林火災を巡っては12月17日、盛岡市で被災木の活用を図るセミナーが開かれました。\n・1年経過しても被災木の強度は低下していない一方、速やかに活用する重要性が共有されました。\n・一方で、焼損が激しかった木材については、強度は低下していないものの、ひび割れなど山林火災に由来する劣化が進んでいるのが確認されたということで、県では早めの活用が重要としています。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -47,9 +86,9 @@
     "summary": "・長崎 五島 鹿被害軽減のため五島市と長崎森林管理署が協定。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -60,9 +99,9 @@
     "summary": "・日本政策金融公庫が主催する「第１４回高校生ビジネスプラン・グランプリ」で、神島高校（和歌山県田辺市文里２丁目）の生徒が考案したプラン「神島屋プロデュース『紀州おもちゃ美術館』」が、入賞に相当する「ベスト１００」に選ばれた。\n・【神島高が13連覇　生徒商業研究発表、和歌山県大会の記事】　高校生ビジネスプラン・グランプリは、若者の創業意欲向上を目的に開かれている。\n・２５日に大阪市で、大阪、奈良、和歌山３府県の入賞校による発表会があり、神島高からは２年生の徳岡柚月さんと浜野未織さん、３年生の山本美優さんが出場する。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -73,9 +112,9 @@
     "summary": "・薄暗く混み合った人工林に、再び太陽の光を届け、強い山をつくる「間伐」。\n・2人は混み合った人工林で成長の悪い木などを丁寧に見極め、エンジンチェーンソーを入れていきます。\n・安芸太田町の山林で、太田川森林組合の作業班が行う人工林整備「間伐」の現場に密着。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -86,9 +125,9 @@
     "summary": "・片側1車線の直線道路で男性が乗用車にはねられ重傷 　山口・宇部。\n・自然の豊かさや緑の大切さを感じてもらおうと17日、山口県長門市の保育園に県産のヒノキで作られた積み木が贈られました。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -99,8 +138,8 @@
     "summary": "・丹波市山南町の和田地区で、住民らが地域の里山を守る活動を続けている。\n・県指定史跡・岩尾城跡の景観を取り戻す取り組みから始まり、和田小学校の裏山や地域で共同管理する山林へと対象を広げてきた。\n・安全講習を修了した会員らがチェーンソーを使い、年数回、間伐や登山道整備に取り組む。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
