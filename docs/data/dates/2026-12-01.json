@@ -80,15 +80,22 @@
   {
     "article_date": "2026-12-01",
     "title": "2月1日（月曜日）は個人住民税・森林環境税第4期の納期限です！",
-    "url": "https://www.pref.saitama.lg.jp/a0210/library-info/202701nouki4.html?from=pr",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVUctZ1VGQk84R3B2Z1ExcmxqZ1YyeDlHQmlMbmxTa2pzUWhvREd3c0d1R2Z5SUw3UWNsNnJqaUNuRnBuemdlQ05JcVhKTTEyNzMxQUVqaHM1Ni1SMnI1UjM5SEp2NWRqaE03OVJKdC1sTGRCUGJiTi1ESVZmMnB6Vw?oc=5",
     "source": "埼玉県",
-    "published_at": "2026-12-01 15:56",
-    "summary": "・毎月の給与から個人住民税・森林環境税が差し引かれていないかた（自営業のかたなど）は、市町村から送付された納付書で、2月1日（月曜日）までに納めてください。\n・お手元に納付書がない場合など、個人住民税・森林環境税についてのご相談はお住まいの市町村の納税担当課までお問合せください。\n・埼玉県の個人住民税第4期の納期限は2月1日です。",
+    "published_at": "2026-12-01 17:00",
+    "summary": "・2月1日（月曜日）は個人住民税・森林環境税第4期の納期限です！",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "2月1日（月曜日）は個人住民税・森林環境税第4期の納期限です！",
+        "url": "https://www.pref.saitama.lg.jp/a0210/library-info/202701nouki4.html?from=pr",
+        "source": "埼玉県",
+        "published_at": "2026-12-01 15:56"
+      }
+    ],
+    "importance_score": 18,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-01",

@@ -22,7 +22,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -138,9 +138,16 @@
     "summary": "・北海道）木の新しい可能性、道産CLTで新社屋 士別 [北海道]。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "北海道）木の新しい可能性、道産CLTで新社屋 士別 [北海道]",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1adXNJU241MWV1ZDVzUUJWRTFoNzNkUHZBZ21XczVxWVozNnFZWjNoV1F5M2E1akk2cmxHNlQ4LXFYdHpDNHc0YnJkZlhGdkh2RXBkRVF2LTV6dFFEaHI3YmFUOGRBVVQtZ2hsNXNJZEI1TkU?oc=5",
+        "source": "朝日新聞",
+        "published_at": "2026-12-15 08:50"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -343,5 +350,18 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "栃木　危険木の見極め学ぶ　那須の別荘オーナーらが樹木管理の講習会",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1477277",
+    "source": "shimotsuke.co.jp",
+    "published_at": "2026-12-15 00:30",
+    "summary": "・那須町高久乙の別荘地「藤和那須ハイランド」のオーナーらでつくる「山荘会」と別荘管理会社「藤和那須リゾート」はこのほど、同別荘地内のレストランなどで樹木管理の講習会を開いた。\n・12/15餃子やアヒージョでキノコ堪能を　栃木県内ホテルなど5カ所で「フェア」順次スタート。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   }
 ]

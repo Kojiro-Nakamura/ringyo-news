@@ -99,9 +99,16 @@
     "summary": "・インドネシアからやってきた青年の口から飛び出したのは、宮崎弁でした。\n・登録支援機関の株式会社A-station（本社：大阪府大阪市、代表取締役：奥村真弘）が支援する、特定技能「木材産業」のインドネシア人材、MUHAMMAD OKTA ARRIDHO（ムハッマド・オクタ・アッリド、以下「オクタさん」）が、2026年11月30日（月）放送のMRT宮崎放送ラジオ「GO GOワイド」に出演しました。\n・アニメを通じて日本語に親しみ、日本で働くことを夢見ていたオクタさんは、約5か月間の本格的な試験勉強を経て、日本語能力試験（JLPT）N4と木材産業の特定技能評価試験に合格。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【特定技能「木材産業」】来日わずか4か月、飛び出した宮崎弁「てげー寒い」！日本の木材産業で働くインドネシア人が宮崎放送ラジオに出演",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucC1rRTNqVjlmSm5Ya2xZYlI2UUtfbVFGUDc0ZjN5WERraG9TVW12Z21NLTBZMmxtVm9mYzJCSmFQQmMtbTVvbTJpcEFSclFYNkRVSk9TWU9ZaTk4S2Z4V3hoeTNKUkhuSGc?oc=5",
+        "source": "PR TIMES",
+        "published_at": "2026-12-09 14:49"
+      }
+    ]
   },
   {
     "article_date": "2026-12-09",
@@ -191,7 +198,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

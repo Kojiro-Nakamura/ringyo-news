@@ -185,7 +185,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 30,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "日本住宅・木材技術センター、日本建築士会連合会　中大規模木造建築推進サポーター開始",
@@ -243,12 +243,18 @@
     "summary": "・地域で木造建築に取り組む際のポイントについて、日本福祉大学工学部准教授の坂口大史氏に聞いた。\n・2026年10月21日に開催した「木造建築ビジネスフォーラム in 東北」、同11月13日に開催した「木造建築ビジネスフォーラム in 九州」の基調講演にも登壇した坂口氏は、3～5階建て非住宅を主ターゲットに、戦略的にチームで取り組む重要性を説いた。\n・現在、木造建築を取り巻く状況は、建築界全体の様相や課題に重なり合う。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": true,
     "related_articles": [
       {
         "title": "木造建築を実現する地域チームのつくり方",
         "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00461/112500118/",
+        "source": "日経クロステック",
+        "published_at": "2026-12-18 08:00"
+      },
+      {
+        "title": "木造建築を実現する地域チームのつくり方",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yQVVYbmlvalFnTGZsYzdCRmdKSW5YRUhPRURIR2dob29yUklzQ1pkeVk0bkFMa3dwc29Pc2xtbmhtXzhGVzE4bWdlcE1YODBFcXVYQlNuQklQNC00NExEV1BqZzNpMXcwbTJxSg?oc=5",
         "source": "日経クロステック",
         "published_at": "2026-12-18 08:00"
       }
@@ -276,12 +282,18 @@
     "summary": "・東京電力福島第１原発事故に伴う帰還困難区域の森林整備を巡り、林野庁は２０２７（令和９）年度、南相馬、浪江、葛尾３市町村の国有林計９２・３０ヘクタールを対象に作業に乗り出す方向で検討に入った。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 18,
-    "is_featured": false,
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "南相馬、浪江、葛尾の帰還困難区域 森林整備９２ヘクタール着手検討 林野庁が来年度、間伐を想定",
         "url": "https://www.minpo.jp/articles/-/301822",
+        "source": "福島民報デジタル",
+        "published_at": "2026-12-18 06:20"
+      },
+      {
+        "title": "南相馬、浪江、葛尾の帰還困難区域 森林整備９２ヘクタール着手検討 林野庁が来年度、間伐を想定",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14d0sxekFfVTIwS3pwUU5RSElDNmNpZ0x6ZHpWY1dQUjNvbG9fNmdETGdiWTVhNEI2RlFObGpSd2twSEVHM1BQNVB1Sk9FNFE?oc=5",
         "source": "福島民報デジタル",
         "published_at": "2026-12-18 06:20"
       }

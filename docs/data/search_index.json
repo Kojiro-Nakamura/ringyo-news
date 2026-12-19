@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-19",
+    "title": "昭和記念公園で森林や林業を体感",
+    "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_354726",
+    "source": "テレ東BIZ",
+    "published_at": "2026-12-19 17:20",
+    "summary": "・会場ではチェーンソーを使ったパフォーマンスやクリスマスツリーをつくるワークショップなどが行われ、東京都はイベントを通して森林や林業への理解を広げたい考えです。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、 首都圏で高層建築も",
     "url": "https://www.sanyonews.jp/article/2041158?rct=syuyo",
     "source": "山陽新聞",
@@ -8,9 +21,9 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -21,9 +34,22 @@
     "summary": "・一般社団法人バイオマス熱利用ユーザー協会（略称：BUUHA）が、12月３日に東京都内で設立記念シンポジウムを開催したというニュース。\n・そこで発電を切り離してバイオマス熱利用だけにしぼった協会の設立かな、という印象だ。\n・バイオマス発電を批判するだけでは埒があかないので、発電以外の道＝熱利用を増やそうと転進したか。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "無花粉スギ７品種開発／花粉症対策で県林業試験場",
+    "url": "https://www.agara.co.jp/article/728931",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-19 14:30",
+    "summary": "・林業「中川」が受賞　グッドキャリア企業アワード、和歌山県田辺。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",
@@ -184,9 +210,9 @@
     "summary": "・お出かけナビ トップページ■ 「お出かけナビ」とは「#きになるところ #木のあるところ」をテーマに、木材を建物の構造や内装などに使った施設・店舗と、木製品を扱う店を紹介するサイトです。\n・施設の紹介ページの例：和オーベルジュ 神等楽来(島根県)。\n・施設の紹介ページの例：五泉市交流拠点複合施設 ラポルテ五泉(新潟県)■ 探し方・「木でできた施設・店舗」「木製品を扱う店」の2つの種別・文化、公園・スポーツ、宿泊、木育、物販、飲食などの施設タイプ・地方・都道府県から選べるエリア検索・地図(Google マップ)での場所の確認■ サイト概要・運営者サイト名： #きになるところ #木のあるところ お出かけナビURL   ：  ： 一般社団法人全国木材組合連合会所在地 ： 〒102-0082 東京都千代田区一番町25 全国町村議員会館6階URL   ：。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -374,7 +400,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 30,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "日本住宅・木材技術センター、日本建築士会連合会　中大規模木造建築推進サポーター開始",
@@ -432,12 +458,18 @@
     "summary": "・地域で木造建築に取り組む際のポイントについて、日本福祉大学工学部准教授の坂口大史氏に聞いた。\n・2026年10月21日に開催した「木造建築ビジネスフォーラム in 東北」、同11月13日に開催した「木造建築ビジネスフォーラム in 九州」の基調講演にも登壇した坂口氏は、3～5階建て非住宅を主ターゲットに、戦略的にチームで取り組む重要性を説いた。\n・現在、木造建築を取り巻く状況は、建築界全体の様相や課題に重なり合う。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": true,
     "related_articles": [
       {
         "title": "木造建築を実現する地域チームのつくり方",
         "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00461/112500118/",
+        "source": "日経クロステック",
+        "published_at": "2026-12-18 08:00"
+      },
+      {
+        "title": "木造建築を実現する地域チームのつくり方",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yQVVYbmlvalFnTGZsYzdCRmdKSW5YRUhPRURIR2dob29yUklzQ1pkeVk0bkFMa3dwc29Pc2xtbmhtXzhGVzE4bWdlcE1YODBFcXVYQlNuQklQNC00NExEV1BqZzNpMXcwbTJxSg?oc=5",
         "source": "日経クロステック",
         "published_at": "2026-12-18 08:00"
       }
@@ -465,12 +497,18 @@
     "summary": "・東京電力福島第１原発事故に伴う帰還困難区域の森林整備を巡り、林野庁は２０２７（令和９）年度、南相馬、浪江、葛尾３市町村の国有林計９２・３０ヘクタールを対象に作業に乗り出す方向で検討に入った。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 18,
-    "is_featured": false,
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "南相馬、浪江、葛尾の帰還困難区域 森林整備９２ヘクタール着手検討 林野庁が来年度、間伐を想定",
         "url": "https://www.minpo.jp/articles/-/301822",
+        "source": "福島民報デジタル",
+        "published_at": "2026-12-18 06:20"
+      },
+      {
+        "title": "南相馬、浪江、葛尾の帰還困難区域 森林整備９２ヘクタール着手検討 林野庁が来年度、間伐を想定",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14d0sxekFfVTIwS3pwUU5RSElDNmNpZ0x6ZHpWY1dQUjNvbG9fNmdETGdiWTVhNEI2RlFObGpSd2twSEVHM1BQNVB1Sk9FNFE?oc=5",
         "source": "福島民報デジタル",
         "published_at": "2026-12-18 06:20"
       }
@@ -618,6 +656,19 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-17",
+    "title": "北洲、「(仮称)長命ヶ丘北洲メゾン 5 階建 新築工事」が国土交通省「令和 8 年度優良木造建築物等整備推進事業」(普及枠)に採択",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZWN4VWZPdDFaMjhqY0o3UGZIeGdlbjRHZkk0a243bE1LQ3JMNHkyZUhzSFhpVU12SXQwSnp2ZWpZdkZHbjJpQjFXaEwzYTA4SGNz?oc=5",
+    "source": "仙台経済新聞",
+    "published_at": "2026-12-17 17:40",
+    "summary": "・北洲、「(仮称)長命ヶ丘北洲メゾン 5 階建 新築工事」が国土交通省「令和 8 年度優良木造建築物等整備推進事業」(普及枠)に採択。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-17",
@@ -1070,9 +1121,16 @@
     "summary": "・熊など野生鳥獣への対策を強化するため市町村の専門人材育成などを推進するほか、県産材の需要拡大と供給体制の整備に1500万円を求めた。\n・長野県経済県・県議会農林水産木材・エネルギー長野県、県産材の需要拡大や供給体制整備　主伐と再造林の加速化も　2027年度の予算要求2026/12/16 20:37会員記事紙面ビューアーで見る　県は16日、2027年度当初予算編成に向け、林務部の予算要求概要を公表した。\n・県産材の供給体制整備では、製材事業者の日本農林規格（JAS）認証取得を支援し、取得後は…長野県の求人情報スポンサー 求人ボックスあわせて読みたい速報ニュース速報12/17 08:11傷害容疑で｢指導役｣５人逮捕､長野県警が17日午前10時から会見へ　松本市での｢訓練｣死亡速報12/17 06:14陸自OBや隊員5人逮捕へ　松本市での「訓練」で自衛官死亡フラッシュ12/17 10:35高市首相と小池都知事が会談へニュースランキング毎分更新現在24時間1週間1早朝の松本駐屯地に捜査員　逮捕の容疑者､うつむいたまま　｢訓練｣で自衛官死亡2陸自OBや松本駐屯地の隊員ら計5人を傷害の疑いで逮捕　松本市での「訓練」で自衛官死亡3傷害容疑で｢指導役｣５人逮捕､長野県警が17日午前10時から会見へ　松本市での｢訓練｣死亡4【独自】3日間続けて“指導役”が交代で暴行　スタンガンや手錠も使用か、松本市での「訓練」5｢訓練｣企画の陸自OBの身柄も確保､尼崎市の住宅街は物々しい雰囲気　松本市での自衛官死亡6「訓練参加を漏らした」と死亡の自衛官に金銭要求　陸自OBら“指導役”　7おくやみ（12月17日付）8赤字続く大糸線、JR西日本が示した運行継続の条件　小谷村「負担は厳しい」92038年冬季五輪、スイスが優先候補地に　長野JCは42年大会へ「招致展開」10「軽く考えられている。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": true,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "長野県、県産材の需要拡大や供給体制整備 主伐と再造林の加速化も 2027年度の予算要求",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9idktKZ2tjbXplanlkY0RLd3JoX0tlczFQRTJfYk1uYk91d2lSX0pUY3NsR3g1OFAxMlYwWXk5dHRIcXFyb01yTmFreWd1Z3dPbDY0d0lHY091UENkRVh2dEttbnNGVjZVOGNmbGVQSXQ?oc=5",
+        "source": "信濃毎日新聞デジタル",
+        "published_at": "2026-12-16 20:37"
+      }
+    ]
   },
   {
     "article_date": "2026-12-16",
@@ -1109,9 +1167,9 @@
     "summary": "・［なっ解く］「国産材」家具などに特典 林野庁の「木材利用ポイント」。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-16",
@@ -1637,7 +1695,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -1753,9 +1811,16 @@
     "summary": "・北海道）木の新しい可能性、道産CLTで新社屋 士別 [北海道]。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "北海道）木の新しい可能性、道産CLTで新社屋 士別 [北海道]",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1adXNJU241MWV1ZDVzUUJWRTFoNzNkUHZBZ21XczVxWVozNnFZWjNoV1F5M2E1akk2cmxHNlQ4LXFYdHpDNHc0YnJkZlhGdkh2RXBkRVF2LTV6dFFEaHI3YmFUOGRBVVQtZ2hsNXNJZEI1TkU?oc=5",
+        "source": "朝日新聞",
+        "published_at": "2026-12-15 08:50"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -1960,6 +2025,19 @@
     "related_articles": []
   },
   {
+    "article_date": "2026-12-15",
+    "title": "栃木　危険木の見極め学ぶ　那須の別荘オーナーらが樹木管理の講習会",
+    "url": "https://www.shimotsuke.co.jp/articles/-/1477277",
+    "source": "shimotsuke.co.jp",
+    "published_at": "2026-12-15 00:30",
+    "summary": "・那須町高久乙の別荘地「藤和那須ハイランド」のオーナーらでつくる「山荘会」と別荘管理会社「藤和那須リゾート」はこのほど、同別荘地内のレストランなどで樹木管理の講習会を開いた。\n・12/15餃子やアヒージョでキノコ堪能を　栃木県内ホテルなど5カ所で「フェア」順次スタート。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
     "article_date": "2026-12-14",
     "title": "盗撮した罪で元林野庁職員に執行猶予付きの判決／秋田（秋田朝日放送）",
     "url": "https://news.yahoo.co.jp/articles/4a3cdad4fa1756ba7d2b5c3bad11e9061d2f1e0f",
@@ -2077,9 +2155,16 @@
     "summary": "・コマツ（社長：今吉琢也）は、CTL工法（Cut-to-Length工法）に対応したタイヤ式林業機械のハーベスター「901XC」「931XC」、フォワーダー「825TX」「855」の４機種を、本年12月より日本で販売開始しました。\n・コマツは、2025年５月より、100％子会社で林業機械の製造販売を行うコマツフォレストAB（スウェーデン・ウメオ、CEO：Jens Bengtsson）製のハーベスター931XC・フォワーダー855を用いて、日本の林業現場数カ所でCTL工法のトライアル導入や、ICTを活用したソリューションの検証を行ってきました。\n・さらに、林業機械とクラウドサービスを連携させるデジタルソリューション「Smart Forestry」も日本へ導入します。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "CTL工法に対応したタイヤ式林業機械ハーベスター・フォワーダー４機種を新発売",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56SHRBMldPTVQyUjNvZFhUTXlzWXlhZFF2M2RtRGU5Y3EyUzhpdXpuVUVfbHN6bnphQmk5S2puamx1MGZ6OGNXSWZmRFIyWXdKYjhZZm53NnZMWldv?oc=5",
+        "source": "小松製作所",
+        "published_at": "2026-12-14 14:06"
+      }
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -2100,94 +2185,5 @@
         "published_at": "2026-12-14 12:50"
       }
     ]
-  },
-  {
-    "article_date": "2026-12-14",
-    "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情",
-    "url": "https://news.yahoo.co.jp/articles/d92e45bd41e49f89d196ae51f741878e7827d97f?page=4",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-14 11:15",
-    "summary": "・■木造高層ビルを可能にした新技術　他社でも、京王電鉄が2015年に高尾山口駅(設計は隈研吾氏)、小田急が2020年に参宮橋駅を木造・木質化している。\n・2021年には、対象を民間建築物や都市全体に広げた「都市(まち)の木造化推進法」が施行され、三井不動産と竹中工務店による木造高層ビルなどにつながった。\n・それでも直交集成材(CLT)・単板積層材(LVL)・外壁用厚板集成材パネル(WOOD.ALC)などが開発・普及するにつれて、木造建築の幅を飛躍的に広げた。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 108,
-    "is_featured": true,
-    "related_articles": [
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情",
-        "url": "https://news.yahoo.co.jp/articles/d92e45bd41e49f89d196ae51f741878e7827d97f/images/000",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-14 11:15"
-      },
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情",
-        "url": "https://president.jp/articles/-/123800?page=1",
-        "source": "PRESIDENT Online（プレジデントオンライン）",
-        "published_at": "2026-12-14 11:00"
-      },
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情",
-        "url": "https://news.yahoo.co.jp/articles/d92e45bd41e49f89d196ae51f741878e7827d97f",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-14 11:15"
-      },
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情",
-        "url": "https://news.infoseek.co.jp/topics/president_123800/",
-        "source": "Infoseek",
-        "published_at": "2026-12-14 11:15"
-      },
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情 (3ページ目)",
-        "url": "https://president.jp/articles/-/123800?page=3",
-        "source": "PRESIDENT Online（プレジデントオンライン）",
-        "published_at": "2026-12-14 11:00"
-      },
-      {
-        "title": "木造建築は隈研吾だけのブームではなかった…業界1位の三井不動産が高層ビルをあえて｢木｣で建てる大人の事情 (2ページ目)",
-        "url": "https://president.jp/articles/-/123800?page=2",
-        "source": "PRESIDENT Online（プレジデントオンライン）",
-        "published_at": "2026-12-14 11:00"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-14",
-    "title": "素材生産業者の業況見通しが悪化、木材加工業は持ち直し──日本政策金融公庫調査",
-    "url": "https://rinseinews.com/news/28617",
-    "source": "林政ニュース",
-    "published_at": "2026-12-14 09:00",
-    "summary": "・（株）日本政策金融公庫（東京都千代田区）は、林業・木材産業事業者を対象にして８月に実施した景況に関する調査の結果を12月10日に公表した。\n・素材生産業者の今年度（2026年度）の景況見通し（景況DI（Diffusion Index＝動向指数））は、前年度（2025年度）実績より0.7ポイント低下し、マイナス幅が拡大した。\n・（株）日本政策金融公庫（日本公庫）が取り扱っている利用間伐推進資金が来年度（2023年度）以降も継続され、内容が拡充されることが決まった。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-14",
-    "title": "「バイオマス熱利用ユーザー協会」が設立記念シンポジウムを開く",
-    "url": "https://rinseinews.com/news/28613",
-    "source": "林政ニュース",
-    "published_at": "2026-12-14 09:00",
-    "summary": "・５回目となる森林づくり全国推進会議とシンポジウムが10月29日に東京都江東区の木材会館で開催された。",
-    "summary_type": "auto",
-    "category": "スマート林業・技術",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-14",
-    "title": "鳥取県日南町のLVLメーカー・（株）オロチの森英樹会長が退任【人事・消息】",
-    "url": "https://rinseinews.com/news/28624",
-    "source": "林政ニュース",
-    "published_at": "2026-12-14 09:00",
-    "summary": "・（前編からつづく）鳥取県日南町の２月末時点の人口は4,222人。\n・鳥取県日南町でLVL（単板積層材）を生産・販売している（株）オロチが過去最高益を記録し、超過債務も解消した。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
   }
 ]

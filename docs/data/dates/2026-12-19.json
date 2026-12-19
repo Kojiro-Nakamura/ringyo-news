@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-19",
+    "title": "昭和記念公園で森林や林業を体感",
+    "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_354726",
+    "source": "テレ東BIZ",
+    "published_at": "2026-12-19 17:20",
+    "summary": "・会場ではチェーンソーを使ったパフォーマンスやクリスマスツリーをつくるワークショップなどが行われ、東京都はイベントを通して森林や林業への理解を広げたい考えです。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、 首都圏で高層建築も",
     "url": "https://www.sanyonews.jp/article/2041158?rct=syuyo",
     "source": "山陽新聞",
@@ -8,9 +21,9 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -21,9 +34,22 @@
     "summary": "・一般社団法人バイオマス熱利用ユーザー協会（略称：BUUHA）が、12月３日に東京都内で設立記念シンポジウムを開催したというニュース。\n・そこで発電を切り離してバイオマス熱利用だけにしぼった協会の設立かな、という印象だ。\n・バイオマス発電を批判するだけでは埒があかないので、発電以外の道＝熱利用を増やそうと転進したか。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "無花粉スギ７品種開発／花粉症対策で県林業試験場",
+    "url": "https://www.agara.co.jp/article/728931",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-19 14:30",
+    "summary": "・林業「中川」が受賞　グッドキャリア企業アワード、和歌山県田辺。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",
@@ -184,8 +210,8 @@
     "summary": "・お出かけナビ トップページ■ 「お出かけナビ」とは「#きになるところ #木のあるところ」をテーマに、木材を建物の構造や内装などに使った施設・店舗と、木製品を扱う店を紹介するサイトです。\n・施設の紹介ページの例：和オーベルジュ 神等楽来(島根県)。\n・施設の紹介ページの例：五泉市交流拠点複合施設 ラポルテ五泉(新潟県)■ 探し方・「木でできた施設・店舗」「木製品を扱う店」の2つの種別・文化、公園・スポーツ、宿泊、木育、物販、飲食などの施設タイプ・地方・都道府県から選べるエリア検索・地図(Google マップ)での場所の確認■ サイト概要・運営者サイト名： #きになるところ #木のあるところ お出かけナビURL   ：  ： 一般社団法人全国木材組合連合会所在地 ： 〒102-0082 東京都千代田区一番町25 全国町村議員会館6階URL   ：。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

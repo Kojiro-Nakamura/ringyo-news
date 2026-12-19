@@ -48,7 +48,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "クマ被害対策に役立てて 秋田林業ホーム、秋田県へ１００万円寄付",
@@ -83,6 +83,32 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-08",
+    "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tZ21mVG91dmRtakdNZjhSLWF4MnZ3VGl1ZEUxdTNqamZoMUZna1lsMm5kRldSM0doWnJiUFJMY2tBazZUbGVYUEgyN050SU1OeWxYMDRxRFZ6aHhMd2I4Y0xsRnI?oc=5",
+    "source": "Impress Watch",
+    "published_at": "2026-12-08 17:00",
+    "summary": "・銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」施工",
+        "url": "https://www.watch.impress.co.jp/docs/news/2162852.html",
+        "source": "Impress Watch",
+        "published_at": "2026-12-08 15:02"
+      },
+      {
+        "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」 (Impress Watch)",
+        "url": "https://news.yahoo.co.jp/articles/62d9524b84e28ffc4049abad9aa4d73c4d973648/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-08 15:02"
+      }
+    ],
+    "importance_score": 33,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-08",
@@ -140,26 +166,6 @@
         "url": "https://prtimes.jp/main/html/rd/p/000000013.000174668.html",
         "source": "PR TIMES",
         "published_at": "2026-12-08 10:10"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-08",
-    "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」施工",
-    "url": "https://www.watch.impress.co.jp/docs/news/2162852.html",
-    "source": "Impress Watch",
-    "published_at": "2026-12-08 15:02",
-    "summary": "・熊谷組は、住友林業との共同企業体で施工し、日鉄興和不動産を事業主とする、東京都中央区銀座七丁目の地上12階建て高層ハイブリッド木造建築「(仮称)木挽ビルホテル計画」に着工したと発表した。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」 (Impress Watch)",
-        "url": "https://news.yahoo.co.jp/articles/62d9524b84e28ffc4049abad9aa4d73c4d973648/images/000",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-08 15:02"
       }
     ]
   },
