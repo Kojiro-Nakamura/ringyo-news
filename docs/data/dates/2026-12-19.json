@@ -1,6 +1,32 @@
 [
   {
     "article_date": "2026-12-19",
+    "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、 首都圏で高層建築も",
+    "url": "https://www.sanyonews.jp/article/2041158?rct=syuyo",
+    "source": "山陽新聞",
+    "published_at": "2026-12-19 16:41",
+    "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "バイオマス熱利用ユーザー協会が設立",
+    "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/12/post-f1db75.html",
+    "source": "田中淳夫 取材メモ",
+    "published_at": "2026-12-19 16:41",
+    "summary": "・一般社団法人バイオマス熱利用ユーザー協会（略称：BUUHA）が、12月３日に東京都内で設立記念シンポジウムを開催したというニュース。\n・そこで発電を切り離してバイオマス熱利用だけにしぼった協会の設立かな、という印象だ。\n・バイオマス発電を批判するだけでは埒があかないので、発電以外の道＝熱利用を増やそうと転進したか。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 15,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "［長崎県］眉山 はがれた山肌は36ヘクタール 林野庁 熊本地震の影響調査",
     "url": "https://www.nishinippon.co.jp/item/1573664/",
     "source": "西日本新聞me",
@@ -8,9 +34,16 @@
     "summary": "・7月の熊本地震の影響で、山肌の一部がはがれた眉山＝11月7日、島原市（撮影・中村太一）。\n・7月の熊本地震で山肌の一部がはがれた眉山（819メートル、長崎県島原市）について、林野庁は地震の影響などで剥離した面積が約36ヘクタールに上り、山腹に約17万2千立方メートルの土砂が堆積していることを明らかにした。\n・▶ 眉山「ただちに影響なし」　熊本地震で表層剥離、長崎・島原市が市広報の号外　平静呼びかけ、災害復旧費計上。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "長崎・島原市の眉山 、はがれた山肌は36ヘクタール 林野庁が熊本地震の影響調査",
+        "url": "https://www.47news.jp/15401589.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-19 06:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-19",
@@ -21,9 +54,9 @@
     "summary": "・「林業職」といっても業務は多岐にわたり、林業の振興、県産材の需要拡大、林業技術の普及指導・研究、森林土木事業に関する企画・施工管理、森林・自然環境の保全、野生生物の保護管理、森づくり活動支援など、やりがいのある様々な業務を担当します。\n・2027年度採用の林業職を追加募集中です！２０２７年度採用の林業職の追加募集を開始しました。\n・令和８年度広島県職員採用試験（林業ほか）受験案内。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -34,9 +67,9 @@
     "summary": "・県林業技術センターは、大船渡市大規模林野火災の発生から１年が経過したスギ被災木の品質調査に関する最終報告をまとめ、17日に盛岡市内で開かれた令和８年度林野火災・被災木利用セミナーで示した。\n・主に建築分野で用いられる集成材利用に対応する強度は基準を満たす一方、高い焼損度の被災木では、乾燥の進行に加え、火災由来の虫害、変色も見られ「材質劣化の進行が認められた」とまとめた。\n・一方で焼損度が高い被災木は乾燥の進行や虫害、変色が確認され、特に焼損度『激』では火災由来の虫害や干割れによる材質劣化の進行が認められた」と総括した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -141,5 +174,18 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "寒い日こそ、木のあるところへ。ふれるとあたたかい木の施設を全国から紹介",
+    "url": "https://woman.excite.co.jp/article/lifestyle/rid_atpress_659360/",
+    "source": "woman.excite.co.jp",
+    "published_at": "2026-12-19 00:30",
+    "summary": "・お出かけナビ トップページ■ 「お出かけナビ」とは「#きになるところ #木のあるところ」をテーマに、木材を建物の構造や内装などに使った施設・店舗と、木製品を扱う店を紹介するサイトです。\n・施設の紹介ページの例：和オーベルジュ 神等楽来(島根県)。\n・施設の紹介ページの例：五泉市交流拠点複合施設 ラポルテ五泉(新潟県)■ 探し方・「木でできた施設・店舗」「木製品を扱う店」の2つの種別・文化、公園・スポーツ、宿泊、木育、物販、飲食などの施設タイプ・地方・都道府県から選べるエリア検索・地図(Google マップ)での場所の確認■ サイト概要・運営者サイト名： #きになるところ #木のあるところ お出かけナビURL   ：  ： 一般社団法人全国木材組合連合会所在地 ： 〒102-0082 東京都千代田区一番町25 全国町村議員会館6階URL   ：。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   }
 ]
