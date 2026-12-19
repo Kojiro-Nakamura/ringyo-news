@@ -93,6 +93,8 @@
     "summary": "・銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」施工",
@@ -106,9 +108,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-08 15:02"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-08",

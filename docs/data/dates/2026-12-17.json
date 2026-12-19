@@ -86,9 +86,16 @@
     "summary": "・北洲、「(仮称)長命ヶ丘北洲メゾン 5 階建 新築工事」が国土交通省「令和 8 年度優良木造建築物等整備推進事業」(普及枠)に採択。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
-    "importance_score": 3,
-    "is_featured": false
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "北洲、「(仮称)長命ヶ丘北洲メゾン 5 階建 新築工事」が国土交通省「令和 8 年度優良木造建築物等整備推進事業」(普及枠)に採択",
+        "url": "https://sendai.keizai.biz/release/705282/",
+        "source": "仙台経済新聞",
+        "published_at": "2026-12-17 17:40"
+      }
+    ]
   },
   {
     "article_date": "2026-12-17",
@@ -178,7 +185,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

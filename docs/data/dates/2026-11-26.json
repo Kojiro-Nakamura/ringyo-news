@@ -107,6 +107,8 @@
     "summary": "・11月木材価格は横ばい 港満床で合板の輸入量減――JAWIC。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "11月木材価格は横ばい 港満床で合板の輸入量減――JAWIC",
@@ -114,9 +116,7 @@
         "source": "新建ハウジング",
         "published_at": "2026-11-26 08:15"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-26",

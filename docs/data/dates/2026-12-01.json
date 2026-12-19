@@ -86,6 +86,8 @@
     "summary": "・2月1日（月曜日）は個人住民税・森林環境税第4期の納期限です！",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "2月1日（月曜日）は個人住民税・森林環境税第4期の納期限です！",
@@ -93,9 +95,7 @@
         "source": "埼玉県",
         "published_at": "2026-12-01 15:56"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-01",
