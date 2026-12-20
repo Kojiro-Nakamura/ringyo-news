@@ -34,9 +34,9 @@
     "summary": "・パソコン版の掲示板ページをリニューアルし、見た目や機能を一部変更しました。\n・下記リンクから以前の掲示板もご利用いただけます。\n・Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
