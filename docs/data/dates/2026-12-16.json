@@ -192,7 +192,7 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -275,9 +275,16 @@
     "summary": "・CLTの最新技術・研究成果を公開――日本CLT協会。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "CLTの最新技術・研究成果を公開――日本CLT協会",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JbVpjZVNuUlJzVF8xX0R5X09Tb0l2MjFqdzMzSWI4NTduTEwzRVVrRlRyejJMWXg3cmVTUkxmQ0ZQWUxhLXFYMFhENk1Ocm9DUFE?oc=5",
+        "source": "新建ハウジング",
+        "published_at": "2026-12-16 08:15"
+      }
+    ]
   },
   {
     "article_date": "2026-12-16",
@@ -451,9 +458,16 @@
     "summary": "・東京湾を臨む東京・新木場にある地上7階、地下1階建ての「木材会館」には、内外装にヒノキや杉、タモなど9種の国産木材約1000立方メートルがふんだんに使われている。\n・運営する東京木材問屋協同組合によると、今の場所に移転、新築する際に「木材を使った都市建築を提案し、需要喚起につなげよう」とデザインを決め、平成21年に完成した。\n・会館周辺は、多くの木材卸問屋の倉庫が軒を連ねる〝木材の町〟。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "東京木材問屋協同組合の「木材会館」＝東京・新木場",
+        "url": "https://www.sankei.com/article/20261216-6ZCKSYVF3VMIFMOUIGKHOBJ3YE/photo/H25NSZMVUBI77HEJE2OHGJH5YM/",
+        "source": "産経ニュース",
+        "published_at": "2026-12-16 05:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-16",

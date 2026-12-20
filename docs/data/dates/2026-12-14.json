@@ -53,7 +53,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "盗撮目的で複数の女性の住宅に侵入→トイレなどに小型カメラ設置…元林野庁の男に有罪判決 秋田地方裁判所",
@@ -144,14 +144,20 @@
     "summary": "・「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」。\n・富山県高岡市伏木東一宮の木造建築工事会社「凌（りょう）」が12月7日、富山地裁高岡支部から破産手続き開始決定を受けたことが、帝国データバンクの調べで分かりました。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 24,
-    "is_featured": false,
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【倒産】木造建築工事「凌」破産手続き開始 負債は約2億1000万円 富山市内に住宅展示場開設も7期連続の赤字計上、債務返済のめど立たず 帝国データバンク",
         "url": "https://newsdig.tbs.co.jp/articles/-/3154894",
         "source": "TBS NEWS DIG",
         "published_at": "2026-12-14 12:50"
+      },
+      {
+        "title": "【倒産】木造建築工事「凌」破産手続き開始 負債は約2億1000万円 富山市内に住宅展示場開設も7期連続の赤字計上、債務返済のめど立たず 帝国データバンク（チューリップテレビ）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTazVsS2Y0MkZFc1cwWUJlOEdNV0RYbWtWTDlmSnBFaDhnQmh4dUY4MGgxN0NqdVNhVjluams1ZzlmUEVxSkR0SEFNdlVoenlwRVJ5WEZpakRvUEtsV0lCNUJ3MGx4ZDNONlFtVHFuZDctR0d6WVRVRWc0Y0RYYTA?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-14 12:51"
       }
     ]
   },

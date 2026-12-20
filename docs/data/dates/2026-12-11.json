@@ -101,7 +101,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 36,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "住友林業(株)【1911】：決算情報",
@@ -129,6 +129,38 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4NlVxVDJIR21HMHB3SEJocTlTNS1KLTVveVd1SmZ2by1HTmJtRHFndEZDX3RYT25LY3JsbG5QaFRBYlN2ZVZUTmFobmJLdUh0djZ0VHphV1hjUHNxY1ROYjZvaVYxRTZoM1pXdlQxM3dPUWtRX25oR1RvenRkSW8?oc=5",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-11 17:00",
+    "summary": "・林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [
+      {
+        "title": "東京にも、山を守り育てる仕事がある。立川で林業を五感で味わう「山しごと体感フェスティバル」",
+        "url": "https://finders.me/kqFQxAgFm7gIU5IYuA",
+        "source": "finders.me",
+        "published_at": "2026-12-11 08:04"
+      },
+      {
+        "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
+        "url": "https://news.yahoo.co.jp/articles/c0c9050236dc86b7ee00aca8930707fea79ddd3a",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 07:04"
+      },
+      {
+        "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
+        "url": "https://news.yahoo.co.jp/articles/c0c9050236dc86b7ee00aca8930707fea79ddd3a?page=2",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 07:04"
+      }
+    ],
+    "importance_score": 45,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-11",
@@ -238,32 +270,6 @@
         "url": "https://www.nnn.co.jp/articles/-/843931",
         "source": "www.nnn.co.jp",
         "published_at": "2026-12-11 05:00"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-11",
-    "title": "東京にも、山を守り育てる仕事がある。立川で林業を五感で味わう「山しごと体感フェスティバル」",
-    "url": "https://finders.me/kqFQxAgFm7gIU5IYuA",
-    "source": "finders.me",
-    "published_at": "2026-12-11 08:04",
-    "summary": "・そんな林業の現場に触れられる体験型イベント「山しごと体感フェスティバル」が、2026年12月19日(土)・20日(日)の2日間、国営昭和記念公園で開かれる。\n・東京と聞いて森林や林業を思い浮かべる人は、それほど多くないかもしれない。\n・都はこのイベントを、森林・林業の役割や重要性を広く伝えるとともに、森林を守り育てる林業技術者の認知度を高める場と位置づけている。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 36,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
-        "url": "https://news.yahoo.co.jp/articles/c0c9050236dc86b7ee00aca8930707fea79ddd3a",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-11 07:04"
-      },
-      {
-        "title": "林業を丸ごと体感する2日間 EXITとQuizKnockも立川へ（FINDERS）",
-        "url": "https://news.yahoo.co.jp/articles/c0c9050236dc86b7ee00aca8930707fea79ddd3a?page=2",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-11 07:04"
       }
     ]
   },
