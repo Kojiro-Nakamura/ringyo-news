@@ -21,6 +21,8 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、 首都圏で高層建築も",
@@ -28,9 +30,7 @@
         "source": "山陽新聞",
         "published_at": "2026-12-19 16:41"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-19",

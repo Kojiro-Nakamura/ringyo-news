@@ -1,6 +1,32 @@
 [
   {
     "article_date": "2026-12-20",
+    "title": "タンタイン市は林業の可能性を開発している。",
+    "url": "https://www.vietnam.vn/ja/tan-thanh-phat-huy-tiem-nang-lam-nghiep",
+    "source": "Vietnam.vn",
+    "published_at": "2026-12-20 14:49",
+    "summary": "・タンタイン村（タイグエン省）は、広大な生産林を擁し、森林生産者と林産物の採取・加工施設との連携を徐々に強化している。\n・行政区域の統合後、タンタイン村は広大な面積を有し、主に丘陵地帯と山岳地帯で構成されており、林業の発展に好条件が整っている。\n・加工施設の関与は、原材料の受け入れ、選別、そして後続の生産段階への供給を可能にし、森林から価値を引き出す可能性を拡大する。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-20",
+    "title": "ベトナムの木材産業は戦略を変更し、250億ドルの目標達成を目指す。",
+    "url": "https://www.vietnam.vn/ja/go-viet-nam-doi-chien-luoc-chinh-phuc-muc-tieu-25-ty-usd",
+    "source": "Vietnam.vn",
+    "published_at": "2026-12-20 13:42",
+    "summary": "・ベトナムの木材産業は、2030年までに輸出額250億ドルを目指しており、そのためには、加工から高度加工への大幅な転換、原材料産地の開発、そして国際的な流通システムの積極的な構築が必要となる。\n・トゥエンクアン省やザライ省のアカシア林から輸出家具製品に至るまで、ベトナムの木材産業は、植林サイクルの延長、原材料地域の開発、高度加工への投資を通じて付加価値を高める機会に直面している。\n・ベトナム木材・林産物協会（Viforest）のグエン・クオック・カイン会長によると、これは木材産業が競争力を高め、持続可能な発展を達成するための重要な方向性である。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-20",
     "title": "福岡市立小中学校の桜の木を５年間で１５０本撤去…老木化など理由、市議「伐採するだけでは消えてしまう」",
     "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261219-GYS1T00034/",
     "source": "読売新聞",
@@ -8,9 +34,9 @@
     "summary": "・福岡市教育委員会は１８日、市議会定例会で、市立小中学校に植えられた桜の木について、老木化などを理由に５年間で約１５０本を撤去したと明らかした。\n・市議からは「伐採するだけで何も植えなければ、学校から桜が消えてしまう」との指摘があり、市教委は、安全管理を行いつつ、「次世代への継承に向けた植え替えのあり方について検討していく」とした。\n・昨年までの５年間で撤去された桜は約１５０本で、老木化や枯れたことによる安全管理が主な理由だった。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -21,9 +47,9 @@
     "summary": "・Google検索で北海道新聞デジタルを見つけやすく。\n・間伐したトドマツの枝を使って「トド玉」を作る参加者たち（石川崇子撮影）。\n・トドマツを間伐し、その枝葉を使って杉玉のトドマツ版「トド玉」を作る催しが29日、帯広市内の「帯広の森・はぐくーむ」で開かれた。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -34,9 +60,9 @@
     "summary": "・岡山県は18日、県の「森林クラウド」を利用停止にすると発表しました。\n・県によりますと、同じネットワークセグメントで管理されていた他県の森林クラウドのWEBサーバが不正アクセスを受けたことから、予防的措置として利用停止にしたということです。\n・県の森林クラウドへの不正アクセスは確認されていませんが、委託業者が他県への具体的な侵入経路や詳しい原因を調べています。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -47,9 +73,9 @@
     "summary": "・佐賀県唐津市の国の特別名勝・虹の松原を通る県道で２０１９年、折れた松の木と軽乗用車が衝突し、小学５年の男児が死亡したのは道路管理の瑕疵（かし）があったのが原因などとして、遺族が、国と県、市に計約３１００万円の損害賠償を求めた訴訟で、佐賀地裁は１８日、県と市の賠償責任を認め、計約１４００万円の支払いを命じる判決を言い渡した。\n・判決によると、１９年７月２０日深夜、県道上で折れた木と内山明日香さん（４４）が運転する車が衝突。\n・倒木が車のフロントガラスを突き破り、助手席にいた長男辿皇（てんこう）さん（当時１１歳）が死亡した。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -60,9 +86,9 @@
     "summary": "・元日から首里城公園で行われる正月イベントに向けた準備が進んでいます。\n・首里城公園で正月に毎年行われている「新春の宴」2027年は正殿の復元で使われたヒノキの端材を活用して香り袋を作る体験が予定されています。\n・生徒たちが材料を準備した香り袋を作る体験は2027年の元日から3日間、首里城公園の復興展示室で行われます。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -73,8 +99,8 @@
     "summary": "・福島県南会津町舘岩地域の製材業「オグラ」は、木材を加工する際に出る木粉を再利用してお香「薬木香（やくぼくこう）」を開発した。\n・漢方の生薬として活用される薬木の木粉を線香のような形に固めた。\n・自然のままの香りで森林資源が豊富な地域の魅力を発信する。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   }
 ]

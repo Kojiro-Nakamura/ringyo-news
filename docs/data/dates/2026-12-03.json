@@ -139,6 +139,8 @@
     "summary": "・世界最大級の木造建築物としてギネスに登録された大阪関西万博のリング。\n・かつて「木で大きな建物は難しい」と言われていたにもかかわらず、なぜ今、木造建築が注目されているのでしょうか。\n・木造建築の可能性を大きく広げたCLT。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 57,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "万博リングが示した木造建築の未来～なぜ今、木が注目されているのか。脱炭素、森林活用、そしてCLTへ～",
@@ -158,9 +160,7 @@
         "source": "沖縄タイムス社",
         "published_at": "2026-12-03 09:00"
       }
-    ],
-    "importance_score": 57,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-03",
