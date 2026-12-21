@@ -21,7 +21,7 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": true,
     "related_articles": [
       {
@@ -29,6 +29,12 @@
         "url": "https://www.sanyonews.jp/article/2041158?rct=syuyo",
         "source": "山陽新聞",
         "published_at": "2026-12-19 16:41"
+      },
+      {
+        "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、首都圏で高層建築も",
+        "url": "https://www.sanyonews.jp/article/2041158",
+        "source": "山陽新聞",
+        "published_at": "2026-12-19 15:21"
       }
     ]
   },
@@ -44,6 +50,19 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "より良い施業実現へ開発・改良進む高性能林業機械",
+    "url": "https://n-simpo.co.jp/special/23991/",
+    "source": "農経しんぽう",
+    "published_at": "2026-12-19 16:51",
+    "summary": "・高性能林業機械を中心とした、より良い森林施業の実現に向けて、作業システムの改善、機械開発・改良が進められている。\n・特に最近は素材生産ばかりでなく、これまでやや出遅れていた造林の作業機械化体系への実証が行われるなど、新たなステージに進みつつある。\n・高性能林業機械の導入は、生産性の向上、省力化の実現、コスト低減などに加えて、労働環境の改善、重筋労働からの解放、作業負担の軽減など、林業従事者確保といった就労の面からも大きな役割を果たしているが、最近の機械・システム開発の進展は、新たな芽を林業の現場に提供していく、牽引力となっている。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",

@@ -121,15 +121,19 @@
   {
     "article_date": "2026-11-26",
     "title": "中大規模木造で活用が広がる「CLT」を基礎から実務まで学べる『CLT実務講習会2026』を配信中",
-    "url": "https://news.nicovideo.jp/watch/nw20033819?news_ref=media274_media274",
-    "source": "ニコニコニュース",
-    "published_at": "2026-11-26 13:15",
-    "summary": "・中大規模木造で活用が広がる「CLT」を基礎から実務まで学べる『CLT実務講習会2026』を配信中。",
+    "url": "https://prtimes.com/main/html/rd/p/000000025.000117099.html",
+    "source": "PR TIMES",
+    "published_at": "2026-11-26 17:00",
+    "summary": "・一般社団法人日本CLT協会（東京都中央区、代表理事：中島浩一郎）は、CLT（Cross Laminated Timber：直交集成板）の基礎知識から設計計画、構造設計、施工実務までを体系的に学べる「CLT実務講習会2026」を現在配信しています。\n・高い強度を有することに加え、木材への炭素固定による脱炭素化への貢献や国産材の利用促進の観点からも注目されており、近年は中大規模木造建築や非住宅建築でも利用が広がっています。\n・日本CLT協会では設計者、施工者、事業者、行政担当者、学生などを対象に、CLTに関する知識と実務力の向上を支援する講習会を実施しています。",
     "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 36,
-    "is_featured": true,
+    "category": "林政・施策",
     "related_articles": [
+      {
+        "title": "中大規模木造で活用が広がる「CLT」を基礎から実務まで学べる『CLT実務講習会2026』を配信中",
+        "url": "https://news.nicovideo.jp/watch/nw20033819?news_ref=media274_media274",
+        "source": "ニコニコニュース",
+        "published_at": "2026-11-26 13:15"
+      },
       {
         "title": "中大規模木造で活用が広がる「CLT」を基礎から実務まで学べる『CLT実務講習会2026』を配信中",
         "url": "https://www.jiji.com/jc/article?k=000000025.000117099&g=prt",
@@ -142,7 +146,9 @@
         "source": "PR TIMES",
         "published_at": "2026-11-26 10:00"
       }
-    ]
+    ],
+    "importance_score": 60,
+    "is_featured": true
   },
   {
     "article_date": "2026-11-26",
