@@ -8,9 +8,9 @@
     "summary": "・林業の担い手を養成する「かごしま林業大学校」が、２０２７年度研修生を募集している。\n・県内の林業事業体に就職を希望する高校卒業見込み者と既卒者が対象で、８人程度。\n・２２日午前９時〜午後４時、姶良市の県森林技術総合センターで実習見学会を開く。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-21",
@@ -21,6 +21,8 @@
     "summary": "・森の中を探索できるバーチャル森林体験。\n・【美唄】道立総合研究機構林業試験場が、実際の森林の様子を仮想現実（VR）で体験できるコンテンツ「バーチャル森林体験」を開発した。\n・市内の防風林や千歳川の河畔林を3Dデータ化し、昨年から小中高生の体験学習に活用。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "美唄の森をVRで探索 道立林業試験場が開発 体験学習に活用",
@@ -28,9 +30,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-21 20:29"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-21",
@@ -67,8 +67,21 @@
     "summary": "・官僚的な手続き上の障害による木材輸送の遅延から、輸出市場におけるますます厳しくなる基準への対応圧力まで、木材業界の企業は、差し迫ったボトルネックの解消と成長モデルの変革という両方の課題に直面している。\n・必要な書類はすべて揃っているにもかかわらず、官僚的な手続きのために物事が滞っている。\n・さらに、乾燥、含浸、保存処理を経たものの、まだ表面が滑らかに加工されていない木材の分類についても解釈が分かれており、実施段階で企業に混乱を招いている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-21",
+    "title": "高性能林業機械は5678台／24年度保有状況・林野庁まとめ",
+    "url": "https://n-simpo.co.jp/green_machinery/13298/",
+    "source": "農経しんぽう",
+    "published_at": "2026-12-21 16:19",
+    "summary": "・林野庁はこのほど、平成24年度末（平成25年3月31日現在）の林業機械の民有林での保有状況調査の結果をまとめ、公表した。\n・調査結果によると、平成24年度末の高性能林業機械8カテゴリーの保有台数は、5678台となり、前年度に比べ589台増加しており、前年対比で111.6％と二桁以上の伸びとなった。\n・これに対して、主な在来型機械の保有台数は、トラクタ、索道、樹木粉砕機などの一部の機種を除けばチェンソー、刈払機などの手持ち用機械をも含めて軒並み下落し続けており、作業能力の高い高性能な林業機械導入の影響が及び始めている。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -120,7 +133,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "1/27（水）開催＞林野庁主催「森林由来Ｊ-クレジット創出・活用セミナー ～自治体・森林事業者・企業による最新実践事例～」を実施します (2026年12月21日掲載)",
@@ -165,9 +178,16 @@
     "summary": "・ＣＬＴ製造で国内最大手の銘建工業（岡山県真庭市）は２０２６年７月、ＣＬＴを用いた外壁２件と間仕切り壁３件で１・５時間耐火認定を取得した。\n・同社が今般１・５時間耐火認定を取得したことで、中規模ビルでの木造化を進めるうえで最大のネックを取り除いた。\n・２６年７月に外壁と間仕切り壁で１・５時間耐火認定を取得した銘建工業の谷口翼・開発部課長に１・５時間耐火認定を取得したことの意義を聞くと、「コスト面でのメリットを提供できることだ」と強調する。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 30,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "CLT外壁や間仕切り壁で「1.5時間耐火」 中規模ビル開発へネック取り除く",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZSlY5MV8yaDlMSmNyY2UxbmlNUkl6SEtCX3U4TmpwTVp4VTN6NzNqUjRjY1lNcnl0WURuMDZJeFB0d2laZ05jTDJLdTNDYXFpMnFTOWdLUnc4aWtoQ2NJ?oc=5",
+        "source": "週刊不動産経営",
+        "published_at": "2026-12-21 11:23"
+      }
+    ]
   },
   {
     "article_date": "2026-12-21",
@@ -217,9 +237,9 @@
     "summary": "・日本のATV・UTV市場が成長機会を拡大 ― 農業・林業・アウトドア需要が多目的オフロード車両の普及を後押し。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-21",
