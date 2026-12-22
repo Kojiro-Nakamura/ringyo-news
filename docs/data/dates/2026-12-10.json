@@ -21,6 +21,8 @@
     "summary": "・一般社団法人日本CLT協会では、CLTの普及と発展に向けた技術開発や活用提案に取り組んでいます。\n・本年度は、12のワーキンググループによる研究成果や実証事例を「CLT最前線2026」として公開します。\n・一般社団法人 日本CLT協会のプレスリリース（2026年12月10日 15時00分）CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 60,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "CLTの最新技術・研究成果をオンライン配信『CLT最前線2026』開催中！",
@@ -40,9 +42,7 @@
         "source": "PR TIMES",
         "published_at": "2026-12-10 15:00"
       }
-    ],
-    "importance_score": 60,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-10",
