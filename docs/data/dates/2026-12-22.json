@@ -67,9 +67,9 @@
     "summary": "・国産材活用やSDGsへの貢献を目指して 都市型菜園システム「プチまち菜園」を展示会「国際ガーデン＆アウトドアEXPO」に出展。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -145,9 +145,16 @@
     "summary": "・銘建工業株式会社（岡山県真庭市）は、建築家の武松氏（E.P.A 環境変換装置建築研究所）と当社の中島洋による対談動画を2026年11月26日に公開しました。\n・今回の対談では、CLTの可能性をはじめ、建築のライフサイクルを見据えた設計や、木質空間の心地よさについて語り合いました。\n・銘建工業株式会社のプレスリリース（2026年12月22日 09時00分）速く建てる。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "速く建てる。でも、長く使う。CLTをめぐる建築家と銘建工業の対談動画を公開",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EYVNlaEw0c01JMFJRRHBkSHZ2YUpuWDRGTHQxcy1sLXZqOThsRXJ4SzROT2tXdFRkWFhYVDAyZ3pzTGZHcWxQUU9wRVlQamRuTml4ZHE3c2hvRkJxb25VdnFMZTB3TXZKalhN?oc=5",
+        "source": "PR TIMES",
+        "published_at": "2026-12-22 09:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -171,9 +178,9 @@
     "summary": "・「青森ヒバだけで究極の木造建築を造りたかった」。\n・山形県天童市の常安寺境内に五重塔を建てた松岡康雄（こうゆう）住職は、青森県産の天然ヒバに魅せられ、約10年間、計60回青森県に足を運び、原木を買い付けた。\n・青森ヒバで建設した五重塔を前にした松岡住職（右）と設計を担当した関さん。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -184,9 +191,9 @@
     "summary": "・林野庁が標榜する「グリーン成長」の実現、そして「新しい林業」を確立させていく上で大きなカギを握る一つに高性能な作業能力を持った林業機械がある。\n・素材生産量が増加していく一方で林業従事者の確保が難しくなる中、機械化対応は避けられない課題となっている。\n・先に開かれた令和3年度の林業機械化推進シンポジウムでも「革新的な林業機械の導入に向けて」をテーマにディスカッションしこれからのあり方を探っており、機械化対応の重要性の共有が図られている。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -315,7 +322,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
