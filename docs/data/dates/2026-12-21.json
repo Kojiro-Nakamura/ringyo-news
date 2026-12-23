@@ -22,7 +22,7 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "美唄の森をVRで探索 道立林業試験場が開発 体験学習に活用",
@@ -80,9 +80,9 @@
     "summary": "・林野庁はこのほど、平成24年度末（平成25年3月31日現在）の林業機械の民有林での保有状況調査の結果をまとめ、公表した。\n・調査結果によると、平成24年度末の高性能林業機械8カテゴリーの保有台数は、5678台となり、前年度に比べ589台増加しており、前年対比で111.6％と二桁以上の伸びとなった。\n・これに対して、主な在来型機械の保有台数は、トラクタ、索道、樹木粉砕機などの一部の機種を除けばチェンソー、刈払機などの手持ち用機械をも含めて軒並み下落し続けており、作業能力の高い高性能な林業機械導入の影響が及び始めている。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-21",
@@ -211,9 +211,16 @@
     "summary": "・森林・林業・木材産業にとって新たな方向性がはっきりと示された1年ということになろう。\n・2026年6月には林政の基本方針を示す新たな森林・林業基本計画が策定され、百年つづく「森の国・木の街」づくりが目標として示されたほか、技術面では、林野庁が「林業イノベーション現場実装新ビジョン」を制定するなど、今後進むべき方向が明らかになっている。\n・今後の林業イノベーションを推進する目的で策定された新たなビジョンでは、スマート林業の必要性やスマート林業技術を実装した林業の将来像、そのために必要となる技術をまとめている。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 27,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "スマート林業元年に/回顧2026",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81d3FySFlCVEVKZVluS1I5dlNFOF9KZTIxLXg3ZXNWMmZlQVdXLWxadm41eDl2M2NXZm51VkRnOEFyaUJkR29VeWVvU1hBR1U0Qlgzbm1MQQ?oc=5",
+        "source": "農経しんぽう",
+        "published_at": "2026-12-21 10:17"
+      }
+    ]
   },
   {
     "article_date": "2026-12-21",

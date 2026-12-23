@@ -60,9 +60,22 @@
     "summary": "・林業・造園緑化コース1年生の専門科目の授業において、樹木を伐採する技能を習得してもらうための実習を行いました。\n・まず、平地で伐倒練習機を活用して伐木のトレーニングを行った後、森林に行き、大きくなったヒノキの立木伐採に取り組みました。\n・学生には、今後も授業の中で、林業に必要な知識と技能を習得してもらいたいと思います。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 36,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "《担い手》林業・造園緑化コース 林業分野の授業の様子（枝打ちの実習）",
+        "url": "https://www.pref.kagawa.lg.jp/shigoto/nogyo/1011453/1011471/1011475/1011476/1021865.html",
+        "source": "香川県公式ホームページ",
+        "published_at": "2026-12-19 17:00"
+      },
+      {
+        "title": "《担い手》林業・造園緑化コース 造園分野の授業の様子（箱庭の製作）",
+        "url": "https://www.pref.kagawa.lg.jp/shigoto/nogyo/1011453/1011471/1011475/1011476/1021864.html",
+        "source": "香川県公式ホームページ",
+        "published_at": "2026-12-19 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-19",
@@ -73,9 +86,9 @@
     "summary": "・函館市内で個人が所有する私有林は，小規模で隣接森林との集約や大規模機械による整備が困難なケースが多く，手入れが難しい急峻な箇所やコスト面などで対応が難しい小規模な森林を適切に管理するための有効な手段として，函館市では「自伐型林業」の普及を推進しています。\n・これらの森林の適切な整備を促すため，小規模機械やチェーンソーを用いて最小限の整備を行う「自伐型林業」の普及に向けた取組を進めており，こうした取組が進むことで未整備森林の解消につながるものと期待しています。\n・北海道函館市の行政サービスポータルサイト。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -86,9 +99,16 @@
     "summary": "・高性能林業機械を中心とした、より良い森林施業の実現に向けて、作業システムの改善、機械開発・改良が進められている。\n・特に最近は素材生産ばかりでなく、これまでやや出遅れていた造林の作業機械化体系への実証が行われるなど、新たなステージに進みつつある。\n・高性能林業機械の導入は、生産性の向上、省力化の実現、コスト低減などに加えて、労働環境の改善、重筋労働からの解放、作業負担の軽減など、林業従事者確保といった就労の面からも大きな役割を果たしているが、最近の機械・システム開発の進展は、新たな芽を林業の現場に提供していく、牽引力となっている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "より良い施業実現へ開発・改良進む高性能林業機械",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pTnZ5QUFGa3ZVYnRyOHlPRkl6aHlCWUhNX2lHRnBkdk5GT0xzUWNHRDIzQ1MxQjNLU09ua0NrWUx3WVFqYVpGRkNfbFc?oc=5",
+        "source": "農経しんぽう",
+        "published_at": "2026-12-19 16:51"
+      }
+    ]
   },
   {
     "article_date": "2026-12-19",
@@ -100,7 +120,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -126,7 +146,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "長崎・島原市の眉山 、はがれた山肌は36ヘクタール 林野庁が熊本地震の影響調査",
