@@ -177,6 +177,8 @@
     "summary": "・国交省「優良木造建築物事業」普及枠、第2回募集で8件採択。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "国交省「優良木造建築物事業」普及枠、第2回募集で8件採択",
@@ -184,9 +186,7 @@
         "source": "新建ハウジング",
         "published_at": "2026-12-03 08:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-03",

@@ -1,14 +1,20 @@
 [
   {
     "article_date": "2026-12-23",
-    "title": "国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
-    "url": "https://www.jiji.com/jc/article?k=2026122301004&g=eco",
-    "source": "時事ドットコム",
-    "published_at": "2026-12-23 17:24",
-    "summary": "・三井不動産と竹中工務店（大阪市）は２３日、東京・日本橋で建設を進めてきた国内最大・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング　＆ｆｏｒｅｓｔ」を報道陣に公開した。\n・構造材には１１００立方メートル超の国産木材を使い、このうち１割近くは三井不グループの保有林から調達した。\n・三井不は日本橋で２棟目の木造賃貸オフィスビルの開発も進めている。",
+    "title": "国内最高層の木造ビル公開 地上18階、国産材活用 三井不など (時事通信)",
+    "url": "https://news.yahoo.co.jp/articles/3ac2786acbc243499c1b75ce3f040384f5c4aefe/images/000",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-23 17:25",
+    "summary": "・国内最大・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング　＆ｆｏｒｅｓｔ」のエントランス＝２３日、東京都中央区。",
     "summary_type": "auto",
     "category": "建築・木材利用",
     "related_articles": [
+      {
+        "title": "国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
+        "url": "https://www.jiji.com/jc/article?k=2026122301004&g=eco",
+        "source": "時事ドットコム",
+        "published_at": "2026-12-23 17:24"
+      },
       {
         "title": "国内最高層の木造ビル公開＝地上１８階、国産材活用―三井不など",
         "url": "http://www.excite.co.jp/news/article/Jiji_3938327/",
@@ -16,7 +22,7 @@
         "published_at": "2026-12-23 17:24"
       }
     ],
-    "importance_score": 30,
+    "importance_score": 36,
     "is_featured": true
   },
   {
@@ -28,9 +34,9 @@
     "summary": "・公益社団法人熊本県林業公社（以下、熊本県林業公社）とENEOS株式会社（以下、ENEOS）は、森林由来のJ-クレジット※1の売買に関する基本契約（以下、本契約）を締結しましたので、お知らせいたします。\n・ENEOSは、熊本県林業公社が創出する森林由来のJ-クレジットを長期的に購入し、自社の事業活動に伴う温室効果ガス排出のオフセットに活用します。\n・熊本県林業公社とENEOSは、本契約を契機として、森林が持つ環境価値を活かした持続可能な森林経営と地域課題の解決に取り組み、カーボンニュートラル社会および循環型社会の実現に貢献してまいります。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -41,9 +47,9 @@
     "summary": "・11月に和歌山県で開催された「2026 わかやま 森林・林業・環境機械展示実演会」。\n・マニトウのテレハンドラーで木材を持ち上げ、ドップシュタットの破砕機へと投入する。\n・林業や木質バイオマス関連施設においては、木材の移動や積み込み、破砕機への投入など、幅広い活躍が期待できる。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -54,9 +60,9 @@
     "summary": "・阿里山林業鉄道の新型車両＝23日、台湾南部・嘉義の奮起湖駅（共同）｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -67,9 +73,9 @@
     "summary": "・三井不と竹中、国内最大・最高層の木造建築を公開。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -80,9 +86,9 @@
     "summary": "・十勝岳の噴火に備えた流木対策工事が進む美瑛川流域=10月11日、本社ヘリから（打田達也撮影）。\n・【美瑛】旭川開発建設部は十勝岳の噴火に備え、美瑛川周辺で流木対策工事を進めている。\n・上流の治山を担う林野庁と流木量の数値を計画段階から共有するなど、全国初となる連携した火山流木対策を展開している。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -93,9 +99,9 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・〈LC-core構法採用〉構造躯体を間近で体感しながら、設計・施工の関係者が耐震・遮音性能を解説する貴重な機会。\n・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎／本社：岡山県岡山市）が運営する、CLTフランチャイズネットワーク本部『日本CLT技術研究所』の加盟企業である株式会社ヤマウラ（代表取締役社長：山浦正貴/本社：長野県駒ヶ根市）が現在、長野県駒ヶ根市にて建築中の自社社員寮において、2027年1月23日（土）に構造見学会を開催いたします。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -106,9 +112,9 @@
     "summary": "・日本統治時代に建設された登山鉄道である阿里山林業鉄道を運営する「農業部（日本の農林水産省に相当）林業及び自然保育署阿里山林業鉄路・文化資産管理処」は22日、新型車両「森里号」を発表し、2027年1月1日から営業運転を開始すると明らかにしました。\n・「森里号」をお披露目する式典は同日、南部・嘉義市に位置する阿里山林業鉄道の北門駅で開かれ、農業部の杜文珍・常務次長（事務次官）、林業及び自然保育署の林華慶・署長、交通部鉄道局の楊正君・局長、嘉義市の黄敏恵・市長、王美恵・立法委員（民進党所属の国会議員）、林倩綺・立法委員（国民党所属の国会議員）らが出席しました。\n・同式典では、21号蒸気機関車、阿里山号、そして主役の森里号が順に登場。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -119,9 +125,16 @@
     "summary": "・QYResearchのデータによると、世界のフェノール合板市場規模は2025年に14,697.50百万米ドル、2026年に15,402.98百万米ドルとなる見込みです。\n・2032年には20,406.68百万米ドルに達し、2026年から2032年までの年平均成長率（CAGR）は4.80%と予測されています。\n・図：世界のフェノール合板市場規模（百万米ドル）、2025年・2026年・2032年。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "フェノール合板市場分析レポート：2027年15403百万米ドル規模、成長率4.8%推移",
+        "url": "https://newscast.jp/news/1571647",
+        "source": "Newscast.jp",
+        "published_at": "2026-12-23 11:18"
+      }
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -132,9 +145,9 @@
     "summary": "・その結果、尾根・斜面のメタン吸収量は谷底の約2倍あり、地形の違いによって生じる土壌水分の違いが、森林土壌のメタン吸収に影響を与えていることが明らかになりました。\n・これまでにも、地形によって森林土壌のメタン吸収量が異なることは報告されていましたが、尾根、斜面、谷底、渓畔域における吸収量の違いが、土壌のどの深さでメタンが消費されることと関係しているのかは、十分に分かっていませんでした。\n・本研究では、京都府の山地にある森林を対象に、2023年～2025年の約3年間、東西方向の斜面と渓畔域を含む31地点でメタンの吸収・放出量を観測しました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -158,9 +171,9 @@
     "summary": "・林政審議会（立花敏会長）は５月27日に開催した会合で、林野庁が示した新しい森林・林業基本計画と全国森林計画の案について内容を認め、答申した。\n・また、同審議会の施策部会内に「国有林小委員会」を設置し、９。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -171,9 +184,9 @@
     "summary": "・住友林業　水守で分譲宅地を造成静岡08:30スクラップブックへ保存印刷【藤枝】住友林業（東京都千代田区大手町１ノ３ノ２）は、藤枝市内で分譲用の宅地を造成する。\n・開発地は藤枝市水守２ノ20ノ12他で、面積は１２３９平方㍍。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
