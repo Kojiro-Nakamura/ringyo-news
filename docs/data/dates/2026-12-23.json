@@ -1,16 +1,20 @@
 [
   {
     "article_date": "2026-12-23",
-    "title": "国内最高層の木造ビル公開 地上18階、国産材活用 三井不など (時事通信)",
-    "url": "https://news.yahoo.co.jp/articles/3ac2786acbc243499c1b75ce3f040384f5c4aefe/images/000",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-23 17:25",
-    "summary": "・国内最大・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング　＆ｆｏｒｅｓｔ」のエントランス＝２３日、東京都中央区。",
+    "title": "国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
+    "url": "https://newspicks.com/news/18177816/?ref=market&tabKey=C%3A4",
+    "source": "NewsPicks",
+    "published_at": "2026-12-23 17:28",
+    "summary": "・国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 36,
-    "is_featured": true,
     "related_articles": [
+      {
+        "title": "国内最高層の木造ビル公開 地上18階、国産材活用 三井不など (時事通信)",
+        "url": "https://news.yahoo.co.jp/articles/3ac2786acbc243499c1b75ce3f040384f5c4aefe/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-23 17:25"
+      },
       {
         "title": "国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
         "url": "https://www.jiji.com/jc/article?k=2026122301004&g=eco",
@@ -23,7 +27,9 @@
         "source": "Excite エキサイト",
         "published_at": "2026-12-23 17:24"
       }
-    ]
+    ],
+    "importance_score": 51,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-23",
@@ -125,12 +131,18 @@
     "summary": "・QYResearchのデータによると、世界のフェノール合板市場規模は2025年に14,697.50百万米ドル、2026年に15,402.98百万米ドルとなる見込みです。\n・2032年には20,406.68百万米ドルに達し、2026年から2032年までの年平均成長率（CAGR）は4.80%と予測されています。\n・図：世界のフェノール合板市場規模（百万米ドル）、2025年・2026年・2032年。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": true,
     "related_articles": [
       {
         "title": "フェノール合板市場分析レポート：2027年15403百万米ドル規模、成長率4.8%推移",
         "url": "https://newscast.jp/news/1571647",
+        "source": "Newscast.jp",
+        "published_at": "2026-12-23 11:18"
+      },
+      {
+        "title": "フェノール合板市場分析レポート：2027年15403百万米ドル規模、成長率4.8%推移",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XR1l6QTJZVEZHUjlfNmk2T3dFbEJRZGt0aXhCSzBxN2pkQlM5eVFVc0xJeVFjVmNfRHNzSFQ0NEZpRXdSSUJr?oc=5",
         "source": "Newscast.jp",
         "published_at": "2026-12-23 11:18"
       }

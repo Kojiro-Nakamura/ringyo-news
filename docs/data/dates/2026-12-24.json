@@ -1,6 +1,58 @@
 [
   {
     "article_date": "2026-12-24",
+    "title": "『巨樹と樹齢』という本",
+    "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/12/post-843f02.html",
+    "source": "田中淳夫 取材メモ",
+    "published_at": "2026-12-24 20:04",
+    "summary": "・古本市で見つけた、『巨樹と樹齢』（渡辺新一郎著　新風舎刊）という本。\n・タイトルに引かれたのだが、内容は巨樹を論じているのではなく、写真が大半だ。\n・私も、世情に言われる巨樹の樹齢ほどいい加減と思っていた。",
+    "summary_type": "auto",
+    "category": "スマート林業・技術",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-24",
+    "title": "林業就業者、長野で増加 県の移住支援策に効果",
+    "url": "https://www.nikkei.com/article/DGXZQOCC244OF0U6A221C2000000/",
+    "source": "日本経済新聞",
+    "published_at": "2026-12-24 20:00",
+    "summary": "・県は2023年度から、県内に転居し林業に就く人に移住支援金を出す「全国トップクラス」（担当者）のサポートを展開しており、効果が出ているとする。\n・県内の林業就業者数は、統計を取り始めた1992年度は3087人だったが、木材価格低迷などの影響で、2019年度に1446人まで減少。\n・一方で全国の林業就業者数は、国勢調査によると1990年の約10万8千人から20年は約6万1千人になるなど減少傾向だ。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-24",
+    "title": "ENEOS、熊本県林業公社と森林由来J-クレジットの売買基本契約を締結 - 収益は被災した作業道の復旧に",
+    "url": "https://topics.smt.docomo.ne.jp/article/mycom/business/mycom_3259679",
+    "source": "ｄメニューニュース",
+    "published_at": "2026-12-24 19:15",
+    "summary": "・ENEOSと公益社団法人熊本県林業公社は12月23日、森林由来のJ-クレジットの売買に関する基本契約を締結したと発表した。\n・クレジットの販売収益は、被災した作業道の復旧に加え、新たな作業道の整備や、森林管理と森林資源評価を効率化するICT技術の導入などに使う。\n・熊本県が2026年8月に公表した熊本県林業公社の経営状況に関する資料によると、同公社の分収林契約は2025年度末時点で1,409件、約8,922haにのぼる。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [
+      {
+        "title": "熊本県林業公社とENEOS、森林由来J-クレジット売買基本契約を締結",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000144_000039980/",
+        "source": "Infoseek",
+        "published_at": "2026-12-24 03:15"
+      },
+      {
+        "title": "熊本県林業公社とENEOS、森林由来J－クレジットの基本契約",
+        "url": "https://news.dellows.jp/1821007/",
+        "source": "デローズニュース",
+        "published_at": "2026-12-24 00:30"
+      }
+    ],
+    "importance_score": 42,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-24",
     "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、首都圏で高層建築も",
     "url": "https://www.sanyonews.jp/article/2041158",
     "source": "山陽新聞",
@@ -8,9 +60,9 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -21,9 +73,9 @@
     "summary": "・「木材生産以外にも森の魅力は幅広く」秋田で森林シンポ、活性化議論 [秋田県]。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -34,9 +86,9 @@
     "summary": "・2026年には輸出額が193億米ドルに達すると予測されるベトナムの木材産業は、記録的な成長を続けている。\n・研究開発（R&D）への投資、技術、デザイン、ブランディングの習得が喫緊の課題となっている。\n・木材と家具の世界的中心地となるためには、研究開発センター、新素材研究所、グリーン物流クラスターから、潜在的に豊かな国内市場のより効率的な活用に至るまで、産業エコシステム全体に包括的に投資する必要がある。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -47,9 +99,9 @@
     "summary": "・（伊賀市）自伐型林業に取り組む地域おこし協力隊の募集開始。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -60,9 +112,9 @@
     "summary": "・クリエイト礼文とウイングが共同出資、RAYGROVE株式会社を設立 木造建築の新たな価値を、社会に実装する。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -73,16 +125,22 @@
     "summary": "・住友林業の2027年カレンダー、全国カレンダー展の2部門で受賞。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 33,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "住友林業の2027年カレンダー、全国カレンダー展の2部門で受賞",
         "url": "https://kyodonewsprwire.jp/release/202612232922",
         "source": "共同通信PRワイヤー",
         "published_at": "2026-12-24 13:00"
+      },
+      {
+        "title": "住友林業の2027年カレンダー、全国カレンダー展の2部門で受賞",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1995850",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-24 13:00"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -93,9 +151,9 @@
     "summary": "・来年３月に閉学を予定している田村町の滋賀文教短期大学の跡地に、住友林業が大工や左官などを育成する「住友林業建築技術専門校」（仮称）を開設する計画が明らかになった。\n・住友林業は１９８８年、千葉県四街道市に企業内訓練校「住友林業建築技術専門校」を開設。\n・短大の誘致に当たり、市は土地開発公社から用地を８５００万円で買い上げ、１９７４年に短大を運営する学校法人松翠学園に無償譲渡した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -106,16 +164,28 @@
     "summary": "・デジタル化による林業振興を目指す長崎県林業ＤＸ（デジタルトランスフォーメーション）推進コンソーシアムは本年度、林野庁のデジタル林業戦略拠点構築推進事業に採択され、県央地域で実証事業に着手した。\n・長崎新聞のニュースサイトです。\n・長崎の社会、経済、スポーツ、文化などのニュースを掲載しています。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 54,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林業ＤＸ戦略拠点で実証　長崎県コンソーシアム　林内の通信環境を整備",
         "url": "https://topics.smt.docomo.ne.jp/article/nagasaki/region/nagasaki-20261224111113?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
         "source": "ｄメニューニュース",
         "published_at": "2026-12-24 11:30"
+      },
+      {
+        "title": "林業DX戦略拠点で実証 長崎県コンソーシアム 林内の通信環境を整備",
+        "url": "https://article.auone.jp/a97d0c44-00e5-4457-9a7f-82b4b7814141",
+        "source": "au Webポータル",
+        "published_at": "2026-12-24 11:30"
+      },
+      {
+        "title": "林業ＤＸ戦略拠点で実証 長崎県コンソーシアム 林内の通信環境を整備",
+        "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=14094c611111432d8431f63220d1a3bf",
+        "source": "長崎新聞ホームページ",
+        "published_at": "2026-12-24 11:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -126,9 +196,9 @@
     "summary": "・研究グループは、捕獲数や目撃記録、WiLCaMによる撮影頻度、糞塊数などを用いる統合個体群モデル（IPM）に、カメラトラップの動画から局所的な生息密度を推定するモデル（REST）を直接組み込みました。\n・今後は、調査する地域や年を広げて局所密度情報を蓄積し、どのような場所でどの程度調査すれば広域の個体数を安定して推定できるかを検証します。\n・RESTなどで得られる頑健な局所密度情報、捕獲記録、各種広域モニタリングを組み合わせることで、個体数の推移の把握や管理施策の効果の検討に役立つと期待されます。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -152,9 +222,16 @@
     "summary": "・プレートを渡す下嶋副組合長（右）と岩澤村長、川瀬久弥副村長。\n・<　清川村森林組合は12月21日、村の間伐材で作成したネームプレート220枚を清川村に寄贈した。\n・同組合によると、職員に身に着けてもらうことで、役場を訪れてプレートを目にした人に木の良さや村の豊かな森林に興味を持ってもらうとともに、木材の可能性をＰＲする目的もあるという。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "清川村森林組合 間伐材でネームプレート220枚を寄贈",
+        "url": "https://www.townnews.co.jp/0404/2026/12/24/869095.html",
+        "source": "タウンニュース",
+        "published_at": "2026-12-24 00:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -178,6 +255,8 @@
     "summary": "・（株）乃村工藝社（東京都港区、奥本清孝社長）と関連企業２社は、農林水産省との間で都市（まち）の木造化推進法に基づく建築物木材利用促進協定を12月18日に締結した。\n・明治期の1892年に芝居の大道具業として創業した同社は、戦時下の1942年に日本軍事工藝（株）として法人化し、大東亜戦争博覧会の施工などで業容を広げ、終戦直後の1945年に商号を（株）乃村工藝社に改めた。\n・（トップ画像＝協定書を手にする奥本清孝・乃村工藝社社長（左から３人目）と保岡宏武・農林水産大臣政務官（右から２人目））。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "乃村工藝社グループ、農林水産省と「建築物木材利用促進協定」締結",
@@ -185,9 +264,7 @@
         "source": "朝日新聞",
         "published_at": "2026-12-24 00:30"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -407,19 +484,6 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "熊本県林業公社とENEOS、森林由来J－クレジットの基本契約",
-    "url": "https://news.dellows.jp/1821007/",
-    "source": "デローズニュース",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・ENEOS株式会社は、公益社団法人熊本県林業公社が創出するクレジットを長期的に購入し、自社の事業活動に伴う温室効果ガス排出のオフセットに活用する。\n・公益社団法人熊本県林業公社は、契約による収益を、熊本地震などで被災した森林作業道の復旧や新たな森林作業道の整備に充てる。\n・本記事は公益社団法人熊本県林業公社とENEOS株式会社の発表をもとに作成。",
-    "summary_type": "auto",
-    "category": "スマート林業・技術",
-    "importance_score": 9,
     "is_featured": false,
     "related_articles": []
   }
