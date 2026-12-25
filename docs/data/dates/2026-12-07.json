@@ -60,6 +60,8 @@
     "summary": "・【プレスリリース】バイウィルが創出支援する秩父広域森林組合の森林管理事業、J-クレジット制度におけるプロジェクト登録が完了。",
     "summary_type": "auto",
     "category": "森林管理・地域",
+    "importance_score": 18,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【プレスリリース】バイウィルが創出支援する埼玉県横瀬町、秩父広域森林組合の森林管理事業、J-クレジット制度におけるプロジェクト登録が完了",
@@ -67,9 +69,7 @@
         "source": "株式会社バイウィル",
         "published_at": "2026-12-07 12:12"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-07",

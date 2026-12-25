@@ -8,9 +8,9 @@
     "summary": "・古本市で見つけた、『巨樹と樹齢』（渡辺新一郎著　新風舎刊）という本。\n・タイトルに引かれたのだが、内容は巨樹を論じているのではなく、写真が大半だ。\n・私も、世情に言われる巨樹の樹齢ほどいい加減と思っていた。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -21,9 +21,9 @@
     "summary": "・県は2023年度から、県内に転居し林業に就く人に移住支援金を出す「全国トップクラス」（担当者）のサポートを展開しており、効果が出ているとする。\n・県内の林業就業者数は、統計を取り始めた1992年度は3087人だったが、木材価格低迷などの影響で、2019年度に1446人まで減少。\n・一方で全国の林業就業者数は、国勢調査によると1990年の約10万8千人から20年は約6万1千人になるなど減少傾向だ。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -34,6 +34,8 @@
     "summary": "・ENEOSと公益社団法人熊本県林業公社は12月23日、森林由来のJ-クレジットの売買に関する基本契約を締結したと発表した。\n・クレジットの販売収益は、被災した作業道の復旧に加え、新たな作業道の整備や、森林管理と森林資源評価を効率化するICT技術の導入などに使う。\n・熊本県が2026年8月に公表した熊本県林業公社の経営状況に関する資料によると、同公社の分収林契約は2025年度末時点で1,409件、約8,922haにのぼる。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 57,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "熊本県林業公社とENEOS、森林由来J-クレジット売買基本契約を締結",
@@ -46,23 +48,34 @@
         "url": "https://news.dellows.jp/1821007/",
         "source": "デローズニュース",
         "published_at": "2026-12-24 00:30"
+      },
+      {
+        "title": "熊本県林業公社とENEOS、森林由来J-クレジット売買基本契約を締結",
+        "url": "https://news.nicovideo.jp/watch/nw20169315?news_ref=top_newComments",
+        "source": "ニコニコニュース",
+        "published_at": "2026-12-24 03:00"
       }
-    ],
-    "importance_score": 42,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-24",
-    "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、首都圏で高層建築も",
-    "url": "https://www.sanyonews.jp/article/2041158",
+    "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多 １ ８８件 強度優れ、首都圏で高層建築も",
+    "url": "https://www.sanyonews.jp/article/2041158?rct=chihou_keizai&kw=%EF%BC%91",
     "source": "山陽新聞",
-    "published_at": "2026-12-24 15:58",
+    "published_at": "2026-12-24 16:57",
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【新・地域考】活用広がるＣＬＴ、岡山は全国最多１８８件 強度優れ、首都圏で高層建築も",
+        "url": "https://www.sanyonews.jp/article/2041158",
+        "source": "山陽新聞",
+        "published_at": "2026-12-24 15:58"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-24",
@@ -112,9 +125,16 @@
     "summary": "・クリエイト礼文とウイングが共同出資、RAYGROVE株式会社を設立 木造建築の新たな価値を、社会に実装する。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "クリエイト礼文とウイングが共同出資、RAYGROVE株式会社を設立",
+        "url": "https://prtimes.com/main/html/rd/p/000000120.000058352.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-24 10:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-24",

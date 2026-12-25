@@ -142,6 +142,8 @@
     "summary": "・山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム。",
     "summary_type": "auto",
     "category": "森林管理・地域",
+    "importance_score": 75,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
@@ -166,10 +168,14 @@
         "url": "https://prtimes.jp/main/html/rd/p/000001494.000006976.html",
         "source": "PR TIMES",
         "published_at": "2026-12-04 10:10"
+      },
+      {
+        "title": "山梨県南都留森林組合で奨学生が林業体験 「パルシステム若者応援基金」社会体験プログラム",
+        "url": "https://prtimes.com/main/html/rd/p/000001494.000006976.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-04 17:00"
       }
-    ],
-    "importance_score": 60,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",

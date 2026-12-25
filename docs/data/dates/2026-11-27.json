@@ -100,6 +100,8 @@
     "summary": "・「令和7年（2025年）木材需給表」の公表について",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「令和7年（2025年）木材需給表」の公表について",
@@ -107,9 +109,7 @@
         "source": "林野庁 報道発表",
         "published_at": "2026-11-27 10:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-27",
