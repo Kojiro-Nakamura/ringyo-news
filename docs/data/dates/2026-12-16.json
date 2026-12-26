@@ -80,6 +80,8 @@
     "summary": "・木場木材工業で製造された木材チップ＝11月26日、山鹿市（熊本日日新聞）。\n・週末ピークに冬の嵐　日本海側の広範囲で警報級大雪・ふぶきのおそれ　車の立ち往生に警戒。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 63,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "＜2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
@@ -105,9 +107,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-16 09:29"
       }
-    ],
-    "importance_score": 63,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-16",

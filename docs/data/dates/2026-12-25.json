@@ -1,6 +1,45 @@
 [
   {
     "article_date": "2026-12-25",
+    "title": "AMAホールディングスとVUILDが協業、島根県海士町で林業と建築をつなぐサプライチェーンの再構築へ",
+    "url": "https://news.nicovideo.jp/watch/nw20178361?news_ref=watch_20_nw19947965",
+    "source": "ニコニコニュース",
+    "published_at": "2026-12-25 20:21",
+    "summary": "・AMAホールディングスとVUILDが協業、島根県海士町で林業と建築をつなぐサプライチェーンの再構築へ",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "田中道子、木造建築の魅力アピール「まだまだ大きな可能性がある」 2022年12月に一級建築士試験合格（サンケイスポーツ）",
+    "url": "https://news.yahoo.co.jp/articles/6406bb5066fb89937f9687303921b7014b81ebab",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-25 19:18",
+    "summary": "・女優、田中道子（37）が25日、東京・有明の東京ビッグサイトで行われた「WOODコレクション（モクコレ）2026Plus」に出席した。\n・2022年12月に一級建築士試験に合格し、この日は「木とともに生きる、心地よい暮らしのかたち」をテーマにトーク。\n・木造建築について「20年前には実現不可能と言われていた木造高層ビルが、今では建設できるようになっている」と進化をアピール。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "田中道子、木造建築の魅力アピール「まだまだ大きな可能性がある」 2022年12月に一級建築士試験合格",
+        "url": "https://www.sanspo.com/article/20261225-5XL7YSBSWJBBNKNLDDL5Q3R2LM/",
+        "source": "サンスポ",
+        "published_at": "2026-12-25 19:18"
+      },
+      {
+        "title": "田中道子、木造建築の魅力アピール「まだまだ大きな可能性がある」 2022年12月に一級建築士試験合格 (サンケイスポーツ)",
+        "url": "https://news.yahoo.co.jp/articles/6406bb5066fb89937f9687303921b7014b81ebab/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-25 19:18"
+      }
+    ],
+    "importance_score": 39,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "林業の仕事と経営を支えるDXに向け連携協定を締結 ― テミクス・グリーン、リバネスナレッジ、佐伯広域森林組合",
     "url": "https://www.agrinews.co.jp/news/prtimes/427582",
     "source": "日本農業新聞",
@@ -8,6 +47,8 @@
     "summary": "・株式会社リバネスナレッジ、株式会社テミクス・グリーンおよび佐伯広域森林組合（大分県佐伯市）は、2026年10月20日、林業DXの実現に向けた連携協定を締結しました。\n・本協定では、山林管理・事業収支管理・組合員管理に関する情報を活用するデジタルプラットフォームの構築と、森林経営計画等の林政手続のデジタル化に向けて連携します。\n・三者は、佐伯広域森林組合が培ってきた森林経営の実践と、テミクス・グリーンの業界・制度への知見、リバネスナレッジの開発・実装力を持ち寄り、現場の仕事と経営判断に役立つ仕組みづくりを目指します。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林業の仕事と経営を支えるDXに向け連携協定を締結 ― テミクス・グリーン、リバネスナレッジ、佐伯広域森林組合",
@@ -21,9 +62,7 @@
         "source": "日刊木材新聞",
         "published_at": "2026-12-25 06:00"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -34,8 +73,21 @@
     "summary": "・再造林率向上に立ちはだかる壁……それが「高品質苗の確保」と「作業効率」だ。\n・製材からバイオマス発電まで、山に関わる事業を幅広く展開して循環型林業の実現に取り組む製材最大手の中国木材。\n・「高品質苗を量産して伐ったら植える再造林を推進して、日本林業を持続可能にしたい」との想いから、2023年に宮崎市の長倉樹苗園を子会社化した。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 21,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "ノリウツギ生産で文化庁長官表彰 標津町と森林組合",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97610",
+    "source": "NHKニュース",
+    "published_at": "2026-12-25 16:45",
+    "summary": "・ノリウツギ生産で文化庁長官表彰 標津町と森林組合。",
+    "summary_type": "auto",
+    "category": "森林管理・地域",
+    "related_articles": [],
+    "importance_score": 0,
     "is_featured": false
   },
   {
@@ -47,9 +99,9 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・本社会議室を見学可能なショールームにリノベーション！\n・三洋工業株式会社（本社：東京都墨田区、代表取締役社長：山岸 茂、以下当社）は、2026年11月25日、CLT パネルの木目を仕上材とする OA フロア「WOOD FLOOR UNIT 3.2（以下、本製品）」を当社本社会議室の床に施工し、会議室としての機能に加え、ショールームとしても活用できる空間にリノベーションしたことをお知らせいたします。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -60,9 +112,9 @@
     "summary": "・福岡県(服部誠太郎知事)は27年1月23日、「福岡県木造建築フォーラム2027」を会場とオンラインのハイブリッド形式で開催する。\n・当日は服部知事のあいさつに続き、福岡県学生木造建築デザインコンペの表彰式を実施。\n・また、県内での木造建築物の普及をテーマに官民の関係者によるパネルディスカッションを行う。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -73,6 +125,8 @@
     "summary": "・担当部署名／農林水産部総務課総務班。\n・農林水産業の経営、技術に優れているとともに、多年にわたり兵庫県の農林水産業の振興に貢献し、その功績が顕著な者または団体に対して「兵庫県農業賞」「兵庫県林業賞」「兵庫県水産賞」を贈り、その功績を讃える。\n・表彰式は令和8年12月25日（金曜日）に執り行いました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
+    "importance_score": 24,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "令和8年度兵庫県農業賞・林業賞・水産賞に係る被表彰者の決定(洲本農林)",
@@ -80,9 +134,7 @@
         "source": "兵庫県",
         "published_at": "2026-12-25 15:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -93,9 +145,9 @@
     "summary": "・>>山形新聞トップ >>県内ニュース >> 経済。\n・この記事を読むには山形新聞電子版サービスへの加入が必要です。\n・山形新聞電子版サービスへの加入はマイページより行えます。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -106,9 +158,9 @@
     "summary": "・みなかみ町森林活用協議会が農林水産大臣賞を受賞。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -119,9 +171,9 @@
     "summary": "・近年、国内外で大規模な山火事が相次いでいる。\n・最初に押さえておきたいのは、国内での山火事の件数自体は年々減っているという点だ。\n・総務省消防庁によると、1974年の8351件をピークに近年は1300件前後で推移している。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -132,9 +184,9 @@
     "summary": "・国内市場は、ベトナムの木材産業に新たな成長機会をもたらしている。\n・1億200万人を超える人口と、ますます多様化するニーズを抱える国内市場は、大きな潜在力を秘めていると考えられている。\n・しかし、木材製品は167の国と地域で販売されているものの、国内市場はまだその潜在能力を十分に活用できていない。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -145,8 +197,21 @@
     "summary": "・3つの層で直射日光を整える、埼玉県行田市の歯科医院〈LUSIA DENTAL CLINIC〉 / 平岡建築デザイン。\n・その受け皿として期待されているのが、都市に建つ中高層木造建築です。\n・脱炭素への貢献、利用期を迎えた森林資源、木造化を後押しする法制度、CLTなどの新しい木質建材の性能という4つの視点から、その可能性を整理します。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "「住友林業の家」の新TVCMを公開",
+    "url": "https://news.infoseek.co.jp/article/kyodopr202612232900/",
+    "source": "Infoseek",
+    "published_at": "2026-12-25 10:00",
+    "summary": "・住友林業株式会社（社長：光吉敏郎　本社：東京都千代田区）は12月25日から、長澤まさみさんが出演する「住友林業の家」の新しいTVCM 木感「母が来た日」篇、木感「妹が来た日」篇を放映します。\n・本CMでは「住友林業の家」で体感できる木の心地よさや豊かさを「木感（moccan）」と名付け、五感で感じる木の家の魅力を伝えます。\n・「住友林業の家」の木の香りや肌触り、時とともに深まる風合いなど、暮らしの中で実感できる木ならではの魅力を表現するメッセージです。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {
@@ -197,9 +262,9 @@
     "summary": "・林野庁関係の来年度当初予算（概算決定額）は4,746億円で、今年度（2026（令和８）年度）当初予算比で4.7％増加した。\n・来年度林野庁関係当初予算の内訳は、公共事業が同5.2％増の3,313億円、非公共事業が同3.6％増の1,433億円。\n・林野庁予算の主力である一般公共事業は、来年度当初予算の2,766億円に、今年度補正予算の125億円と非公共事業の「路網整備・機能強化対策」（35億円）が加わり、農山漁村地域整備交付金（林野関係事業）の137億円も上乗せすることで合計額は3,062億円に達し、目標額としていた3,000億円を突破した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 24,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -223,9 +288,9 @@
     "summary": "・日刊紙の主な記事、週刊誌「木材建材ウイクリー」の特集内容などの他、随時速報も掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -236,9 +301,9 @@
     "summary": "・奥会津五町村活性化協議会　奥会津ストックヤード事業が本格始動。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -249,9 +314,9 @@
     "summary": "・ハンプトンランバー（米国オレゴン州）は、ウィラマイナ工場（同）のプレーナー設備を改修し、７メートル材に対応した長さカットを可能にした。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -262,9 +327,9 @@
     "summary": "・アイ工務店（大阪市）アイコス事業部は、工務店向けに新たなサービス「アイコスレーベル」の提供を2027年４月から始める。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
