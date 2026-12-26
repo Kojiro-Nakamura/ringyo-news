@@ -8,9 +8,9 @@
     "summary": "・AMAホールディングスとVUILDが協業、島根県海士町で林業と建築をつなぐサプライチェーンの再構築へ",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -21,6 +21,8 @@
     "summary": "・女優、田中道子（37）が25日、東京・有明の東京ビッグサイトで行われた「WOODコレクション（モクコレ）2026Plus」に出席した。\n・2022年12月に一級建築士試験に合格し、この日は「木とともに生きる、心地よい暮らしのかたち」をテーマにトーク。\n・木造建築について「20年前には実現不可能と言われていた木造高層ビルが、今では建設できるようになっている」と進化をアピール。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "田中道子、木造建築の魅力アピール「まだまだ大きな可能性がある」 2022年12月に一級建築士試験合格",
@@ -34,9 +36,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-25 19:18"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -86,9 +86,9 @@
     "summary": "・ノリウツギ生産で文化庁長官表彰 標津町と森林組合。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -210,9 +210,9 @@
     "summary": "・住友林業株式会社（社長：光吉敏郎　本社：東京都千代田区）は12月25日から、長澤まさみさんが出演する「住友林業の家」の新しいTVCM 木感「母が来た日」篇、木感「妹が来た日」篇を放映します。\n・本CMでは「住友林業の家」で体感できる木の心地よさや豊かさを「木感（moccan）」と名付け、五感で感じる木の家の魅力を伝えます。\n・「住友林業の家」の木の香りや肌触り、時とともに深まる風合いなど、暮らしの中で実感できる木ならではの魅力を表現するメッセージです。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
