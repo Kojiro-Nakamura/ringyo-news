@@ -40,9 +40,16 @@
     "summary": "・公益社団法人熊本県林業公社（以下、熊本県林業公社）とENEOS株式会社（以下、ENEOS）は、森林由来のJ-クレジット※1の売買に関する基本契約（以下、本契約）を締結しましたので、お知らせいたします。\n・ENEOSは、熊本県林業公社が創出する森林由来のJ-クレジットを長期的に購入し、自社の事業活動に伴う温室効果ガス排出のオフセットに活用します。\n・熊本県林業公社とENEOSは、本契約を契機として、森林が持つ環境価値を活かした持続可能な森林経営と地域課題の解決に取り組み、カーボンニュートラル社会および循環型社会の実現に貢献してまいります。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 24,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【画像】熊本県林業公社とENEOS、森林由来J-クレジット売買基本契約を締結 1/3",
+        "url": "https://news.livedoor.com/pr_article/detail/33135615/image/58471266/",
+        "source": "ライブドアニュース",
+        "published_at": "2026-12-23 15:04"
+      }
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -54,7 +61,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 15,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
