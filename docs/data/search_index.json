@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-27",
+    "title": "「呼吸する家」が林野庁長官賞 古材組み合わせ、伝統技法で完成",
+    "url": "https://mainichi.jp/articles/20261225/k00/00m/310/109000c",
+    "source": "毎日新聞",
+    "published_at": "2026-12-27 11:15",
+    "summary": "・福岡県八女市の住宅建築業「井上建築」が古材を活用して5月、筑後市中心部に建てた新築住宅「呼吸する家」（木造平屋106平方メートル）で、全国古民家再生協会（東京）の「第13回再築大賞」林野庁長官賞を受けた。\n・今年は古民家再築▽古材活用▽古民家宿（やど）活用――の3部門に41件の応募があり、各部門最優秀賞と、それに次ぐ林野庁長官賞など各賞が決まった。\n・「呼吸する家」も築約120年の古民家解体時に出た古材を組み合わせて「貫（ぬき）」や「込栓（こみせん）」と呼ぶ伝統工法で完成させた。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-27",
     "title": "目指せ国産木材の利用拡大、展示会「モクコレ」開催…オンライン展は来月２２日まで",
     "url": "https://news.yahoo.co.jp/articles/15dd5cc2f2f4539039510f3443376a8ebc75ec43",
     "source": "Yahoo!ニュース",
@@ -8,9 +21,9 @@
     "summary": "・国産木材の利用拡大を目指す展示会「ＷＯＯＤコレクション（モクコレ）２０２６プラス」が２４、２５日、東京ビッグサイト（東京都江東区）で開かれた。\n・木製品の展示・販売のほか、国産木材の活用アイデアや新しい価値付けも発表し、国産木材の利用拡大を目指している。\n・都は多摩地域の「多摩産材」を始めとする国産木材の普及を後押しし、都庁内の職員食堂のテーブルや都立学校の机・椅子などで活用している。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -21,9 +34,9 @@
     "summary": "・三洋工業がCLTを活用し、地球にやさしく、おしゃれな会議室を提案。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -34,9 +47,9 @@
     "summary": "・綿半ホールディングス（HD）は25日、森林伐採や木材加工を手掛ける蓼科高原農場（長野県立科町）の全株式を取得したと発表した。\n・蓼科高原農場が持っている一般建設業許可や産業廃棄物処理の許可、木材伐採と破砕のノウハウを取り込み、東信地域での事業を強化する。\n・25日付で綿半建材の有賀博代表が会長に、蓼科高原農場の橋詰正清元代表が取締役にそれぞれ就任した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -47,9 +60,9 @@
     "summary": "・日本で年間どれぐらいの鉛筆が作られているか、知っていますか？約1億579万本です（2025／日本筆記具工業会／色鉛筆を含む）。\n・1970年代にボールペン、シャープペンが広く流通したことに加え、急速に進む少子化、パソコンやスマホの普及などが「鉛筆離れ」の理由として挙げられます。\n・ゴミを商品化して得たお金を鉛筆の開発に投じることを、同社は「循環型鉛筆産業システム」と名付けています。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -60,9 +73,9 @@
     "summary": "・スギやヒノキなどの木材を薄く削った「経木（きょうぎ）」と呼ばれるもので、精肉や鮮魚、納豆などを包むのに使われる。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -73,9 +86,9 @@
     "summary": "・青森県花粉情報研究会（事務局・弘前大学大学院医学研究科耳鼻咽喉科・頭頸部外科学講座内）は２５日、今秋に実施した着花状況調査をもとに、２０２７年のスギ花粉の飛散量予測を「県内全域で例年を大幅に下回り、かなり少ない」と発表した。\n・研究会は来年２月下旬に気象状況を加味した飛散情報を改めて発表する予定。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -86,9 +99,9 @@
     "summary": "・宮城県南三陸町の林業会社「佐久」が、町内の山林で採取した南三陸杉とクロモジ、マタタビの葉を使った商品「森のハーブティ」を発売した。\n・南三陸杉とマタタビにレモングラスやショウガ、コリアンダーを加え、森の中にいるような爽やかな味わいに仕上げた。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -99,9 +112,9 @@
     "summary": "・観光に関する国際認証団体「グリーン・デスティネーションズ」（本部・オランダ）によるコンテスト「持続可能な観光の優れた実践事例100選」に、鶴岡市手向地区が選ばれた。\n・2024年に続き2度目の選出で、国指定特別天然記念物「羽黒山のスギ並木」の衰退などの課題に、地域主導で取り組んできた実績が高く評価された。\n・今年は41カ国から約200件の応募があり、手向地区は10月末に山形県から唯一選出されたほか、11月には同コンテスト内のストーリーアワード「文化・遺産部門」にノミネートされた。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -112,9 +125,9 @@
     "summary": "・福井県から京都府につながるJR小浜線の複数個所で、雪の重みで竹が線路上に倒れる被害が出ました。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -125,9 +138,9 @@
     "summary": "・増える一方の放置竹林の竹を使って魚が集まる魚礁をつくり、資源を活用しようというプロジェクトが愛媛県の国立弓削商船高専で進んでいる。\n・島の放置竹林が増えると、土砂崩れなどの原因となり、イノシシのすみかとなることで獣害が進む懸念もある。\n・そこで森講師らは同校近くにある放置竹林で伐採した竹を利用して魚礁を製作した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -138,9 +151,9 @@
     "summary": "・三原特別支援学校（広島県三原市小泉町）の高等部の生徒が、地元産ヒノキを使った背もたれのないいす（スツール）作りに取り組んでいる。\n・3年前から家具職人の指導を受け、腕を磨いてきた。\n・2027年1月に三原市内で開く高等部のイベントで完成品を販売する。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -1552,9 +1565,16 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・〈LC-core構法採用〉構造躯体を間近で体感しながら、設計・施工の関係者が耐震・遮音性能を解説する貴重な機会。\n・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎／本社：岡山県岡山市）が運営する、CLTフランチャイズネットワーク本部『日本CLT技術研究所』の加盟企業である株式会社ヤマウラ（代表取締役社長：山浦正貴/本社：長野県駒ヶ根市）が現在、長野県駒ヶ根市にて建築中の自社社員寮において、2027年1月23日（土）に構造見学会を開催いたします。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【1/23（土）】長野県駒ヶ根市｜CLTパネル工法の社員寮にて構造見学会開催",
+        "url": "https://prtimes.com/main/html/rd/p/000000065.000035877.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-23 12:02"
+      }
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -1878,9 +1898,9 @@
     "summary": "・国内木材市場は2030年までに約50億ドルから70億～80億ドルに成長すると予測されているが、原材料の供給と競争力は依然として大きな課題となっている。\n・12月23日には、「国内木材市場 ― 先駆的なモデルから持続可能な未来に向けた根本的な変革へ」をテーマとしたフォレストトーク＆リンク第4回が開催され、経営者、専門家、業界団体、企業が一堂に会し、国内木材市場の発展における機会、課題、解決策について意見交換を行った。\n・長年輸出に注力してきたベトナムの木材産業にとって、国内市場は新たな成長エンジンとなる態勢が整っている。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -2140,19 +2160,6 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-22",
-    "title": "県内林業の発展誓う 県造林公社６０年記念式典 愛称「とりぞー」に決定",
-    "url": "https://www.nnn.co.jp/articles/-/849361",
-    "source": "www.nnn.co.jp",
-    "published_at": "2026-12-22 05:00",
-    "summary": "・鳥取県造林公社の創立６０周年記念式典が１８日、鳥取市千代水４丁目の県土地改良会館で開かれた。\n・歴代理事長や県内の森林組合理事ら関係者約５０人が出席し、安定的な組織運営や県内林業の発展を誓い合った。",
-    "summary_type": "auto",
-    "category": "森林管理・地域",
-    "importance_score": 6,
     "is_featured": false,
     "related_articles": []
   }
