@@ -68,7 +68,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -171,6 +171,26 @@
   },
   {
     "article_date": "2026-10-20",
+    "title": "【日本初*】【11/19,20】福岡市にて「純木造CLTパネル工法5階建てビル」の構造見学会を開催",
+    "url": "https://prtimes.com/main/html/rd/p/000000064.000035877.html",
+    "source": "PR TIMES",
+    "published_at": "2026-10-20 16:00",
+    "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）が運営する、CLTフランチャイズネットワーク本部『日本CLT技術研究所』は、加盟企業である株式会社フォレストヴィラホーム（代表取締役：中安章/本社：福岡県福岡市）が現在CLTパネル工法にて建築中の、本社新社屋において、2026年11月19日（木）、20日（金）の2日間、両社共同にて構造見学会を開催いたします。\n・株式会社フォレストヴィラホームは福岡県内において、日本初*であるCLTパネル工法による純木造5階建てビルディングの建築を進めています。\n・また、2026年11月18日（水）、26日（木）の2日間は株式会社フォレストヴィラホームと福岡県林業振興課の共同にて構造見学会を開催いたします。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [
+      {
+        "title": "【日本初*】【11/19,20】福岡市にて「純木造CLTパネル工法5階建てビル」の構造見学会を開催",
+        "url": "https://prtimes.jp/main/html/rd/p/000000064.000035877.html",
+        "source": "PR TIMES",
+        "published_at": "2026-10-20 12:45"
+      }
+    ],
+    "importance_score": 30,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-10-20",
     "title": "奈良県フォレスターアカデミーがグッドデザイン賞",
     "url": "http://ikoma.cocolog-nifty.com/moritoinaka/2026/10/post-475912.html",
     "source": "田中淳夫 取材メモ",
@@ -212,19 +232,6 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-10-20",
-    "title": "【日本初*】【11/19,20】福岡市にて「純木造CLTパネル工法5階建てビル」の構造見学会を開催",
-    "url": "https://prtimes.jp/main/html/rd/p/000000064.000035877.html",
-    "source": "PR TIMES",
-    "published_at": "2026-10-20 12:45",
-    "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）が運営する、CLTフランチャイズネットワーク本部『日本CLT技術研究所』は、加盟企業である株式会社フォレストヴィラホーム（代表取締役：中安章/本社：福岡県福岡市）が現在CLTパネル工法にて建築中の、本社新社屋において、2026年11月19日（木）、20日（金）の2日間、両社共同にて構造見学会を開催いたします。\n・株式会社フォレストヴィラホームは福岡県内において、日本初*であるCLTパネル工法による純木造5階建てビルディングの建築を進めています。\n・また、2026年11月18日（水）、26日（木）の2日間は株式会社フォレストヴィラホームと福岡県林業振興課の共同にて構造見学会を開催いたします。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 15,
     "is_featured": false,
     "related_articles": []
   },
