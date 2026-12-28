@@ -79,6 +79,32 @@
   },
   {
     "article_date": "2026-12-25",
+    "title": "住友林業(株)【1911】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+    "url": "https://finance.yahoo.co.jp/quote/1911.T/profile",
+    "source": "Yahoo!ファイナンス",
+    "published_at": "2026-12-25 17:00",
+    "summary": "・住友林業(株)【1911】：企業情報（決算時期・代表者名・大株主情報・IR動画など）。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [
+      {
+        "title": "住友林業(株)【1911】：決算情報",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/financials",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-25 17:00"
+      },
+      {
+        "title": "住友林業(株)【1911】：掲示板",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/forum",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-25 17:00"
+      }
+    ],
+    "importance_score": 30,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "ノリウツギ生産で文化庁長官表彰 標津町と森林組合",
     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97610",
     "source": "NHKニュース",
@@ -126,7 +152,7 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 24,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "令和8年度兵庫県農業賞・林業賞・水産賞に係る被表彰者の決定(洲本農林)",

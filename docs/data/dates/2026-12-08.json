@@ -94,7 +94,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 33,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "銀座に地上12階建て高層ハイブリッド木造建築「木挽ビルホテル」施工",
@@ -129,6 +129,32 @@
         "published_at": "2026-12-08 11:01"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-08",
+    "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
+    "url": "https://prtimes.com/main/html/rd/p/000000013.000174668.html",
+    "source": "PR TIMES",
+    "published_at": "2026-12-08 17:00",
+    "summary": "・株式会社カイタク（岡山市）が展開する木製軽量敷板「ハイパーCLT敷板」が、沖縄県に初進出した。\n・今回、沖縄県の「合同会社ここはれて」がハイパーCLT敷板の取り扱いを開始し、沖縄への納品が実現した。\n・岡山県内で導入実績を積み重ねながら、関東、東海、九州などへと展開を広げてきたハイパーCLT敷板。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
+        "url": "https://news.nicovideo.jp/watch/nw20100525?news_ref=search_search",
+        "source": "ニコニコニュース",
+        "published_at": "2026-12-08 15:30"
+      },
+      {
+        "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
+        "url": "https://prtimes.jp/main/html/rd/p/000000013.000174668.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-08 10:10"
+      }
+    ],
+    "importance_score": 42,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-08",
@@ -168,26 +194,6 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
-  },
-  {
-    "article_date": "2026-12-08",
-    "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
-    "url": "https://news.nicovideo.jp/watch/nw20100525?news_ref=search_search",
-    "source": "ニコニコニュース",
-    "published_at": "2026-12-08 15:30",
-    "summary": "・岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "岡山発「ハイパーCLT敷板」、沖縄に初進出 全国へ広がる木製仮設敷板",
-        "url": "https://prtimes.jp/main/html/rd/p/000000013.000174668.html",
-        "source": "PR TIMES",
-        "published_at": "2026-12-08 10:10"
-      }
-    ]
   },
   {
     "article_date": "2026-12-08",
