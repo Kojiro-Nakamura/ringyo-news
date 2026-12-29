@@ -8,9 +8,9 @@
     "summary": "・住友林業<1911>の経常利益予想コンセンサスは、前週値の95,666百万円から3.9%下落し、91,933百万円となった。\n・対前年実績で見た場合45.3%の減益予想から47.4%減益予想に下方修正された。\n・会社予想値92,500百万円と比較すると、現在のコンセンサス予想はやや弱気の見方となっている。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -21,9 +21,9 @@
     "summary": "・「筋肉は分解」「脂肪は蓄積」“たった一晩の徹夜” で代謝が変化 健康的な食事でも糖尿病やメタボのリスク上昇【医師が警鐘】。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -73,9 +73,16 @@
     "summary": "・2026年度／高知県立林業大学校 オンライン木造建築講座 第3回目。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "2026年度／高知県立林業大学校 オンライン木造建築講座 第3回目",
+        "url": "https://prtimes.com/main/html/rd/p/000000033.000050061.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-28 08:54"
+      }
+    ]
   },
   {
     "article_date": "2026-12-28",
@@ -203,9 +210,16 @@
     "summary": "・27年国際園芸博、主要施設が姿現す テーマ館は国内最大級のCLT建築。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
-    "importance_score": 3,
-    "is_featured": false
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "27年国際園芸博、主要施設が姿現す テーマ館は国内最大級のCLT建築",
+        "url": "https://www.nikkei.com/article/DGXZQOUC115G70R11C26A2000000/",
+        "source": "日本経済新聞",
+        "published_at": "2026-12-28 05:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-28",
@@ -269,7 +283,7 @@
     "summary_type": "auto",
     "category": "林政・施策",
     "importance_score": 12,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

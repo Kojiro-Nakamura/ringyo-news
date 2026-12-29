@@ -87,7 +87,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 30,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "住友林業(株)【1911】：決算情報",
@@ -243,13 +243,19 @@
     "summary": "・住友林業株式会社（社長：光吉敏郎　本社：東京都千代田区）は12月25日から、長澤まさみさんが出演する「住友林業の家」の新しいTVCM 木感「母が来た日」篇、木感「妹が来た日」篇を放映します。\n・本CMでは「住友林業の家」で体感できる木の心地よさや豊かさを「木感（moccan）」と名付け、五感で感じる木の家の魅力を伝えます。\n・「住友林業の家」の木の香りや肌触り、時とともに深まる風合いなど、暮らしの中で実感できる木ならではの魅力を表現するメッセージです。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "importance_score": 21,
-    "is_featured": false,
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「住友林業の家」の新TVCMを公開",
         "url": "https://www.47news.jp/15431836.html",
         "source": "47NEWS",
+        "published_at": "2026-12-25 10:00"
+      },
+      {
+        "title": "「住友林業の家」の新TVCMを公開 ～新たなメッセージ「木感(moccan)」で、五感で感じる木の家の魅力を発信～",
+        "url": "https://prtimes.com/main/html/rd/p/000000326.000052275.html",
+        "source": "PR TIMES",
         "published_at": "2026-12-25 10:00"
       }
     ]

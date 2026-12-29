@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-29",
+    "title": "ニホンイヌワシの狩り場再現へ 盛岡市動物公園ZOOMO 林業団体と野生動物の隠れ家4カ所整備",
+    "url": "https://www.iwate-np.co.jp/article/2026/12/29/199821",
+    "source": "岩手日報",
+    "published_at": "2026-12-29 14:30",
+    "summary": "・盛岡市新庄の市動物公園ズーモ（辻本恒徳園長）は、岩手県や林業団体などと連携した「里山再生モデル」の一環として、園内に生息する野生動物の隠れ家を整備している。\n・敷地の多くを森林が占める環境を生かし、ニホンイヌワシの狩り場を再現したエリア創出につなげる取り組み。\n・来園者の林業への関心を高めるとともに、生物多様性を守ることにつなげる。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-29",
     "title": "11月の住宅会社受注　金利上昇の影響広がる",
     "url": "https://jfpj.jp/mokuzai_news/46029",
     "source": "日刊木材新聞",
@@ -8,9 +21,9 @@
     "summary": "・大手ハウスメーカー・ビルダーの11月の受注金額は、９月以降３カ月連続で11社中８社が前年同月比減となった。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -21,9 +34,9 @@
     "summary": "・前年比で回復基調となった新設住宅着工戸数とは裏腹に、回復の実感を欠く一年となった。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -34,9 +47,9 @@
     "summary": "・岡本銘木店（大阪府吹田市）は、丹波篠山工場（兵庫県丹波篠山市）に三田工場（同三田市）からフンデガーK2iを移設し、2027年１月中旬から試験稼働を始める。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -47,9 +60,9 @@
     "summary": "・クリエイト礼文（山形市）とウイング（東京都）は24日、共同出資で中大規模木造建築の設計・施工を一括して請け負う新会社「RAYGROVE(レイグローブ）」（東京都）を設立した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -60,9 +73,9 @@
     "summary": "・東京都は24日から、東京ビッグサイト西１、２ホールで「ＷＯＯＤコレクション（モクコレ）2026Plus」を開いている。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -73,9 +86,9 @@
     "summary": "・スノーボードの現役ライダーでありながら、森林整備を手がけるディバースライン（長野県小諸市）の代表を務める天野紗智さん。\n・林業の担い手不足や放置山林の解決策として注目される「自伐型林業」に取り組み、荒廃した森の再生を進めている。\n・林業家と現役ボーダーの2つの顔を持つ。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -86,9 +99,9 @@
     "summary": "・12月木材価格動向、原木不足で国産ヒノキ材上昇懸念　JAWIC。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -99,9 +112,9 @@
     "summary": "・神奈川　山北町と東京のコンサルが連携、森林の価値を次世代へ　世附地区で実証実験。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -112,9 +125,9 @@
     "summary": "・総務省消防庁は、林野火災の被害を抑えるため、消火剤の本格使用を今冬から始めるよう全国の消防機関に促している。\n・現在は水による消火が主流だが、2025年の岩手県大船渡市での大規模林野火災を受け、消火剤使用に関する指針を策定。\n・消防庁によると、長年消火剤を必要とするような大規模林野火災があまりなかったことや、環境への影響を評価する指針も整備されていなかったことから、ほとんど使用されていなかった。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -125,9 +138,9 @@
     "summary": "・2027年3月19日に始まる2027年国際園芸博覧会（以下GREEN×EXPO 2027）で、主要な3つの主催者展示施設になる「テーマ館（愛称ねっこ）」「園芸文化館（いろはにわ）」「屋内出展施設（はなめぐり）」及び、日本政府が出展する「日本政府苑」の建設中の外観がメディアに初公開された。\n・注目は木造主体で、国産材の直交集成板（CLT）を建物の内外に大胆に取り入れたテーマ館だ。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -138,9 +151,9 @@
     "summary": "・温泉旅館「富の環」、12月29日よりハイボール・お湯割りを館内限定提供（PR TIMES）。\n・富山県富山市で温泉旅館を運営する春日温泉観光開発株式会社は、地元の有限会社呉羽木材およびキリンビール株式会社 北陸支社と協力し、オリジナルドリンク「立山杉香る 陸ハイボール」「立山杉香る 陸お湯割り」を、2026年12月29日（火）より「神通峡春日温泉 富の環（とみのわ）」の館内限定で提供いたします。\n・「キリンウイスキー 陸」に立山杉のスティックを漬け込み、温泉上がりのひとときに富山ならではの香りや味わいを楽しむ、“大人の木育”ともいえる新たな飲み方をご提案します。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -151,9 +164,9 @@
     "summary": "・モモやサクラなどの木を枯らす特定外来生物「クビアカツヤカミキリ」が、新たに山梨県南アルプス市で確認されました。\n・県内で確認された自治体は、これで4市目となり山梨県は被害の拡大を防ぐため、周辺の一斉調査を行う方針です。\n・県は今後、JAなどと連携して周辺のモモやスモモなどの一斉調査を行うほか、被害を受けた木の伐採や処分を進める方針です。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -164,9 +177,9 @@
     "summary": "・さいたま市の公園で27日昼ごろ、高さ8.5メートルほどの木が倒れて道路を塞ぎ、撤去作業が行われました。\n・公園の管理事務所によりますと、倒れたのは幹周りおよそ170センチ、高さおよそ8.5メートルのナラの木で、根元が腐っていたということです。\n・さいたま市では26日、強風注意報が出ていて、強風の影響で木が倒れたとみられています。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -177,9 +190,9 @@
     "summary": "・【宇都宮】強風による街路樹の倒木が市内で相次いだことを受け、市は緊急点検を行うなどして、倒木の恐れがある樹木の予防的な伐採を進めている。\n・市は本年度中に危険と判断した計213本の街路樹を伐採する方針。\n・市が管理する街路樹のうち高さ１メートル以上の「中高木」は約１万７千本あり、その１％超を１年間で伐採するのは極めて異例という。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -190,9 +203,9 @@
     "summary": "・第3回「CLT36MS と BIM・AI の取り組み」は、2027年1月29日（金）19:00〜20:30に開催する。\n・講座の主催は高知県立林業大学校、後援は公益社団法人 日本建築士会連合会と一般社団法人 高知県木材協会。\n・高知県立林業大学校は、高知県で林業、木材産業、木造建築の各分野について基礎から専門的な技術まで学べる学校。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -203,8 +216,8 @@
     "summary": "・【豊見城】首里城正殿の復元に使用されたヒノキの端材を使った香り袋を楽しんでもらおうと、首里城公園管理センターは17日、南部農林高校に依頼し、木材のチップ加工を行った。\n・首里城公園は来年1月1〜3日の新春イベントで「香り袋作り体験」（各日定員100人、参加費500円）を実施する。\n・端材をチップ状にする必要があり、枝や木材を粉砕する「チッパーシュレッダー」を所有する同校環境創造科に作業を依頼した。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

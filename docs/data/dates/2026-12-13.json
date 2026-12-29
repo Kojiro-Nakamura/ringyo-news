@@ -47,6 +47,8 @@
     "summary": "・新潟県村上市立さんぽく小学校の教室。\n・5年生の児童たちが、大型モニターに映し出された地元の森林や、そこで働く人たちの姿を見ています。\n・児童たちが見ているのは、村上市とBSN新潟放送、地元の林業関係者らでつくる「次世代の集い」が連携して制作したテレビ番組「森を守ること」です。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 111,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「森を未来へ、恩送り！」地元の森林と林業について学ぶ子どもたち 新潟・村上市【森を守ること・第24話】",
@@ -90,9 +92,7 @@
         "source": "TBS NEWS DIG",
         "published_at": "2026-12-13 05:00"
       }
-    ],
-    "importance_score": 111,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-13",
