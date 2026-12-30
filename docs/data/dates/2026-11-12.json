@@ -68,7 +68,7 @@
     "summary_type": "auto",
     "category": "流通・市場",
     "importance_score": 21,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ミス日本みどりの大使・永田愛実、和歌山で年に一度開催の大型林業機械の祭典に登場「迫力と技術の進歩にとても驚きました」",
@@ -97,6 +97,32 @@
         "published_at": "2026-11-12 17:00"
       }
     ]
+  },
+  {
+    "article_date": "2026-11-12",
+    "title": "RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢 | 銘建工業株式会社のプレスリリース",
+    "url": "https://prtimes.com/main/html/rd/p/000000023.000175346.html",
+    "source": "PR TIMES",
+    "published_at": "2026-11-12 17:00",
+    "summary": "・資材価格の高騰や建設業界の人手不足を背景に、RC造マンションの建設費上昇と工期長期化が続いています。\n・特に賃貸マンション事業では、「いつ入居開始できるか」が事業収益に大きく影響するため、建設期間の長期化は事業採算性を左右する重要な課題となっています。\n・こうした課題に対する新たな選択肢として、銘建工業株式会社（本社：岡山県真庭市、代表取締役社長：中島浩一郎、以下銘建工業）は、CLT（直交集成板）を活用した都市型中層木造マンションモデル「CLT Mid-Rise Asset」を提案。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢",
+        "url": "https://www.iza.ne.jp/pressrelease/prtimes/CNDYBT7TDBPORCYU2WYK43GP5I/",
+        "source": "イザ！",
+        "published_at": "2026-11-12 09:00"
+      },
+      {
+        "title": "RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢",
+        "url": "https://prtimes.jp/main/html/rd/p/000000023.000175346.html",
+        "source": "PR TIMES",
+        "published_at": "2026-11-12 09:00"
+      }
+    ],
+    "importance_score": 42,
+    "is_featured": true
   },
   {
     "article_date": "2026-11-12",
@@ -156,26 +182,6 @@
     "importance_score": 12,
     "is_featured": false,
     "related_articles": []
-  },
-  {
-    "article_date": "2026-11-12",
-    "title": "RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢",
-    "url": "https://www.iza.ne.jp/pressrelease/prtimes/CNDYBT7TDBPORCYU2WYK43GP5I/",
-    "source": "イザ！",
-    "published_at": "2026-11-12 09:00",
-    "summary": "・RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "RC建設費高騰×工期長期化の時代に：CLTによる都市型木造マンションという新たな選択肢",
-        "url": "https://prtimes.jp/main/html/rd/p/000000023.000175346.html",
-        "source": "PR TIMES",
-        "published_at": "2026-11-12 09:00"
-      }
-    ]
   },
   {
     "article_date": "2026-11-12",

@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-30",
+    "title": "大規模な輸出を行うにあたり、木材産業が新たな競争優位性を築くために必要なものは何だろうか？",
+    "url": "https://www.vietnam.vn/ja/quy-mo-xuat-khau-lon-nganh-go-can-gi-de-tao-loi-the-moi",
+    "source": "Vietnam.vn",
+    "published_at": "2026-12-30 16:14",
+    "summary": "・市場の多様化、デザインの洗練、そして独自のブランド開発は、ベトナムの家具産業が競争力を強化し、輸出額を増やすための喫緊の課題となっている。\n・税関局の暫定データによると、2026年12月15日時点で、ベトナムの木材および木材製品の輸出額は174億3000万米ドルに達し、前年同期比7.1%増加した。\n・木材産業は、主要市場における地位を固めるとともに、成長の可能性を拡大し、貿易政策、輸入基準、消費者の需要の変化に積極的に適応することで、生産、事業、そして労働者の雇用における安定性を確保する必要がある。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-30",
     "title": "一年を振り返って2026＞尾鷲市、大型製材工場の誘致計画白紙 火力発電所跡地活用が混迷（伊勢新聞）",
     "url": "https://news.yahoo.co.jp/articles/264707c54f36b11735a53c99b6a8196f3c96e998",
     "source": "Yahoo!ニュース",
@@ -8,9 +21,9 @@
     "summary": "・三重県尾鷲市の中部電力尾鷲三田火力発電所跡地（同市国市松泉町）の活用案を巡り、市は10月、大型製材工場の誘致計画が停止になったと発表した。\n・誘致計画は令和2年以降、市や中電、尾鷲商工会議所が主導する跡地活用案「おわせSEAモデル」の中核事業として進められてきた。\n・製材工場の誘致は、加藤市長が3期目の公約に掲げた「10の大型事業」の中でも、最重要項目の一つと目されていた。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -678,6 +691,19 @@
   },
   {
     "article_date": "2026-12-27",
+    "title": "イラストで伝える魅力、森と人つなぐ 林野庁出身の森林業漫画家「恩恵意識して」",
+    "url": "https://www.sanyonews.jp/photo/detail?article_id=1885930&pid=5785124",
+    "source": "山陽新聞",
+    "published_at": "2026-12-27 17:00",
+    "summary": "・元林野庁の職員で「森林業漫画家」として活動する平田美紗子さん＝札幌市。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
     "title": "【法大４年生進路】一般就職組はキーエンス、富士通、住友林業など ソフトバンク４位・藤森康淳ら１３人が野球継続",
     "url": "https://news.yahoo.co.jp/articles/c43ca42d7c9e4abd1f206f50f73de7ec56d53d03",
     "source": "Yahoo!ニュース",
@@ -1259,6 +1285,8 @@
     "summary": "・プレスリリース：三洋工業がCLTを活用し、地球にやさしく、おしゃれな会議室を提案。（PR TIMES）。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "プレスリリース：三洋工業がCLTを活用し、地球にやさしく、おしゃれな会議室を提案。（PR TIMES）",
@@ -1272,9 +1300,7 @@
         "source": "PR TIMES",
         "published_at": "2026-12-25 15:18"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -2113,32 +2139,6 @@
     "summary_type": "auto",
     "category": "業界・一般",
     "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "長野　森を育て、山の魅力を次世代へ　現役ライダーが挑む「自伐型林業」",
-    "url": "https://www.nikkei.com/article/DGXZQOCC186ZS0Y6A111C2000000/",
-    "source": "日本経済新聞",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・スノーボードの現役ライダーでありながら、森林整備を手がけるディバースライン（長野県小諸市）の代表を務める天野紗智さん。\n・林業の担い手不足や放置山林の解決策として注目される「自伐型林業」に取り組み、荒廃した森の再生を進めている。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "長野　ヤマウラ、1月23日にCLT造社員寮の構造見学会",
-    "url": "https://news.dellows.jp/1814758/",
-    "source": "デローズニュース",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・株式会社ヤマウラは、長野県駒ヶ根市で建築中の自社社員寮で、2027年1月23日（土）に構造見学会を開催する。\n・建物は長野県初のLC-core構法（CLTパネル工法）として、林野庁補助事業「CLT建築実証事業」に採択されている。\n・仕上げ前の状態で、完成後には見えなくなるCLTパネルの配置や、構造部材をつなぐ独自開発の高耐力接合金物を見学できる。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 18,
     "is_featured": false,
     "related_articles": []
   }

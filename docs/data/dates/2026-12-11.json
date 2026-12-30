@@ -198,6 +198,8 @@
     "summary": "・2026年熊本地震で、熊本県内の林業や木材産業が苦境に立っている。",
     "summary_type": "auto",
     "category": "流通・市場",
+    "importance_score": 30,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
@@ -211,9 +213,7 @@
         "source": "熊本日日新聞社",
         "published_at": "2026-12-11 05:00"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-11",

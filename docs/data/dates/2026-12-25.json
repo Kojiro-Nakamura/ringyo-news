@@ -125,6 +125,8 @@
     "summary": "・プレスリリース：三洋工業がCLTを活用し、地球にやさしく、おしゃれな会議室を提案。（PR TIMES）。",
     "summary_type": "auto",
     "category": "建築・木材利用",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "プレスリリース：三洋工業がCLTを活用し、地球にやさしく、おしゃれな会議室を提案。（PR TIMES）",
@@ -138,9 +140,7 @@
         "source": "PR TIMES",
         "published_at": "2026-12-25 15:18"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-25",
