@@ -8,9 +8,16 @@
     "summary": "・令和8年度再造林のスマート化加速事業については、再造林等のスマート化に取り組む林業事業者の募集（第2回）を開始します。\n・再造林等の作業において、通常使用していない新たな機械や器具等を活用し、低コスト化、省力化又は軽労化に資する取組。\n・令和8年度再造林のスマート化加速事業応募要領（PDF：348KB）。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "再造林等のスマート化に取り組む林業事業者の募集（第2回）を終了しました",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40TG5RV3pyQTZQcVBJMVhaY3M3TUxYV1M0QzJiT1F6RXAtdGZtOGVzR0czS2Q3Tno4QV91NnNfYmNaRUZqX0loRmtLYVdYWk5talB2Y1FZeE80Ynptb0tURGRwcXM5RGR2RTRIUW9rcnROUUtJRTdtMw?oc=5",
+        "source": "鹿児島県公式ホームページ",
+        "published_at": "2026-12-11 20:33"
+      }
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -101,7 +108,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 36,
-    "is_featured": false,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "住友林業(株)【1911】：決算情報",
@@ -181,6 +188,32 @@
         "published_at": "2026-12-11 11:00"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "＜2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
+    "url": "https://www.47news.jp/15385476.html",
+    "source": "47NEWS",
+    "published_at": "2026-12-11 17:00",
+    "summary": "・2026年熊本地震で、熊本県内の林業や木材産業が苦境に立っている。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [
+      {
+        "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
+        "url": "https://kumanichi.com/articles/2067306",
+        "source": "熊本日日新聞社",
+        "published_at": "2026-12-11 05:00"
+      },
+      {
+        "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11REZDWXl0TS1PYzUwVFRNVXUzWnN0bTY5Ujl3T211WTlWUEVtR3dRdlZXUlhfNEpKYWpuQ25QRFEtRC1xbzNTU3hHb010dHc?oc=5",
+        "source": "熊本日日新聞社",
+        "published_at": "2026-12-11 05:00"
+      }
+    ],
+    "importance_score": 30,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-11",
@@ -344,32 +377,6 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
-  },
-  {
-    "article_date": "2026-12-11",
-    "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
-    "url": "https://kumanichi.com/articles/2067306",
-    "source": "熊本日日新聞社",
-    "published_at": "2026-12-11 05:00",
-    "summary": "・2026年熊本地震で、熊本県内の林業や木材産業が苦境に立っている。\n・山林や林道、木材加工施設などに直接被害を受けたことに加え、県産木材の大口取引先の日本製紙八代工場（八代市）が被災して操業を停止し、輸出拠点の八代港も損傷した。\n・「KUMANICHI レコメンド」は、熊本大学大学院の有次正義教授の研究室（以下、熊大有次研）が研究・開発中の記事推薦システムです。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 39,
-    "is_featured": true,
-    "related_articles": [
-      {
-        "title": "＜2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
-        "url": "https://www.47news.jp/15385476.html",
-        "source": "47NEWS",
-        "published_at": "2026-12-11 05:00"
-      },
-      {
-        "title": "2026年熊本地震＞林業・木材産業、地震で苦境 日本製紙八代工場、八代港被災 県産材、行き場失い対応迫られる",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11REZDWXl0TS1PYzUwVFRNVXUzWnN0bTY5Ujl3T211WTlWUEVtR3dRdlZXUlhfNEpKYWpuQ25QRFEtRC1xbzNTU3hHb010dHc?oc=5",
-        "source": "熊本日日新聞社",
-        "published_at": "2026-12-11 05:00"
-      }
-    ]
   },
   {
     "article_date": "2026-12-11",

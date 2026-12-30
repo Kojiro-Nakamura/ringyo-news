@@ -8,8 +8,15 @@
     "summary": "・根室,観光都市,ふるさと納税。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "森林環境税（国税）について／朝日にいちばん近い街",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVm1Pai1PRlVLVm95aTFway1QWWZEVUZ0dzhfeHM3c25qQy1yMlByWGxPQlhOYkZXeVlydlM0RnlqbkFFM2FRdUxyMDlEMnFSZmxQa2hscDJHd1RHdjUwWTB4ZG5ETmc2eW5OWVhHVE4tMzR3dkNNZHlzeEJ6cXc2OVpXclhTYy1ub25hWXhyVQ?oc=5",
+        "source": "根室市",
+        "published_at": "2026-05-19 16:00"
+      }
+    ]
   }
 ]
