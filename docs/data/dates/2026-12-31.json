@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-31",
+    "title": "丸太１本の芸術 チェーンソーアート、龍神村",
+    "url": "https://www.agara.co.jp/article/731529?rct=area_tanabe",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-31 10:00",
+    "summary": "・丸太１本の芸術 チェーンソーアート、龍神村。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-31",
     "title": "林野庁・森業アワード リニュー津軽が準グランプリ",
     "url": "https://www.47news.jp/15455340.html",
     "source": "47NEWS",
@@ -8,6 +21,8 @@
     "summary": "・林野庁・森業アワード リニュー津軽が準グランプリ。",
     "summary_type": "auto",
     "category": "林政・施策",
+    "importance_score": 18,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "林野庁・森業アワード リニュー津軽が準グランプリ｜青森ニュース｜Web東奥",
@@ -15,9 +30,7 @@
         "source": "東奥日報社",
         "published_at": "2026-12-31 09:00"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-31",
@@ -28,9 +41,9 @@
     "summary": "・日刊紙の主な記事、週刊誌「木材建材ウイクリー」の特集内容などの他、随時速報も掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-31",
@@ -41,9 +54,9 @@
     "summary": "・相続登記されないまま所有者が分からなくなっている「所有者不明森林」が課題となっている。\n・森林に限らず不動産の所有者が分からなくなる要因となる相続登記の放置は、2024年4月に不動産を相続した際の相続登記の義務化によって対策が取られた。\n・◇ 所有者不明森林　相続登記されないまま放置されるなどの理由から、持ち主が分からない森林。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-31",
@@ -54,9 +67,9 @@
     "summary": "・三重県尾鷲市の中部電力尾鷲三田火力発電所跡地（同市国市松泉町）の活用案を巡り、市は10月、大型製材工場の誘致計画が停止になったと発表した。\n・誘致計画は令和２年以降、市や中電、尾鷲商工会議所が主導する跡地活用案「おわせＳＥＡモデル」の中核事業として進められてきた。\n・製材工場の誘致は、加藤市長が３期目の公約に掲げた「10の大型事業」の中でも、最重要項目の一つと目されていた。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-31",
@@ -67,8 +80,8 @@
     "summary": "・木材加工会社から出る木の端材を活用しようと、小野工業高校（小野市片山町）生活創造科の生徒が、木造住宅用材を事前加工する「ヨドプレ」（加西市田原町）の協力で商品開発に取り組んだ。\n・県、尼崎市の住宅購入補助打ち切りへ　財政悪化影響　子育て世帯対象、市単独で継続方針。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
