@@ -1,5 +1,77 @@
 [
   {
+    "article_date": "2026-12-31",
+    "title": "林野庁・森業アワード リニュー津軽が準グランプリ",
+    "url": "https://www.47news.jp/15455340.html",
+    "source": "47NEWS",
+    "published_at": "2026-12-31 09:11",
+    "summary": "・林野庁・森業アワード リニュー津軽が準グランプリ。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [
+      {
+        "title": "林野庁・森業アワード リニュー津軽が準グランプリ｜青森ニュース｜Web東奥",
+        "url": "https://www.toonippo.co.jp/articles/-/2435114",
+        "source": "東奥日報社",
+        "published_at": "2026-12-31 09:00"
+      }
+    ],
+    "importance_score": 18,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "【電子版速報】中東がＪＡＳ法違反　　ＪＡＳ法違反の集成材85棟、同ＣＬＴ９棟で使用",
+    "url": "https://jfpj.jp/mokuzai_news/46025",
+    "source": "日刊木材新聞",
+    "published_at": "2026-12-31 06:00",
+    "summary": "・日刊紙の主な記事、週刊誌「木材建材ウイクリー」の特集内容などの他、随時速報も掲載しています。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "森林の相続放置…懸念　所有者不明、整備の障害に",
+    "url": "https://news.yahoo.co.jp/articles/aaf55fe46894258d82e05761ae41722ee69d268b",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-31 00:30",
+    "summary": "・相続登記されないまま所有者が分からなくなっている「所有者不明森林」が課題となっている。\n・森林に限らず不動産の所有者が分からなくなる要因となる相続登記の放置は、2024年4月に不動産を相続した際の相続登記の義務化によって対策が取られた。\n・◇ 所有者不明森林　相続登記されないまま放置されるなどの理由から、持ち主が分からない森林。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "三重　＜一年を振り返って２０２６＞尾鷲市、大型製材工場の誘致計画白紙　火力発電所跡地活用が混迷",
+    "url": "https://www.isenp.co.jp/2026/12/30/158312/%ef%bc%9c%e4%b8%80%e5%b9%b4%e3%82%92%e6%8c%af%e3%82%8a%e8%bf%94%e3%81%a3%e3%81%a6%ef%bc%92%ef%bc%90%ef%bc%92%ef%bc%96%ef%bc%9e%e5%b0%be%e9%b7%b2%e5%b8%82%e3%80%81%e5%a4%a7%e5%9e%8b%e8%a3%bd%e6%9d%90/",
+    "source": "isenp.co.jp",
+    "published_at": "2026-12-31 00:30",
+    "summary": "・三重県尾鷲市の中部電力尾鷲三田火力発電所跡地（同市国市松泉町）の活用案を巡り、市は10月、大型製材工場の誘致計画が停止になったと発表した。\n・誘致計画は令和２年以降、市や中電、尾鷲商工会議所が主導する跡地活用案「おわせＳＥＡモデル」の中核事業として進められてきた。\n・製材工場の誘致は、加藤市長が３期目の公約に掲げた「10の大型事業」の中でも、最重要項目の一つと目されていた。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "兵庫　小野工高生、木の端材で香り袋とブロック開発　加西の住宅用材加工会社が協力",
+    "url": "https://www.kobe-np.co.jp/news/hokuban/202612/0021184938.shtml",
+    "source": "神戸新聞",
+    "published_at": "2026-12-31 00:30",
+    "summary": "・木材加工会社から出る木の端材を活用しようと、小野工業高校（小野市片山町）生活創造科の生徒が、木造住宅用材を事前加工する「ヨドプレ」（加西市田原町）の協力で商品開発に取り組んだ。\n・県、尼崎市の住宅購入補助打ち切りへ　財政悪化影響　子育て世帯対象、市単独で継続方針。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
     "article_date": "2026-12-30",
     "title": "大規模な輸出を行うにあたり、木材産業が新たな競争優位性を築くために必要なものは何だろうか？",
     "url": "https://www.vietnam.vn/ja/quy-mo-xuat-khau-lon-nganh-go-can-gi-de-tao-loi-the-moi",
@@ -8,22 +80,29 @@
     "summary": "・市場の多様化、デザインの洗練、そして独自のブランド開発は、ベトナムの家具産業が競争力を強化し、輸出額を増やすための喫緊の課題となっている。\n・税関局の暫定データによると、2026年12月15日時点で、ベトナムの木材および木材製品の輸出額は174億3000万米ドルに達し、前年同期比7.1%増加した。\n・木材産業は、主要市場における地位を固めるとともに、成長の可能性を拡大し、貿易政策、輸入基準、消費者の需要の変化に積極的に適応することで、生産、事業、そして労働者の雇用における安定性を確保する必要がある。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
-    "title": "一年を振り返って2026＞尾鷲市、大型製材工場の誘致計画白紙 火力発電所跡地活用が混迷（伊勢新聞）",
-    "url": "https://news.yahoo.co.jp/articles/264707c54f36b11735a53c99b6a8196f3c96e998",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-30 08:00",
-    "summary": "・三重県尾鷲市の中部電力尾鷲三田火力発電所跡地（同市国市松泉町）の活用案を巡り、市は10月、大型製材工場の誘致計画が停止になったと発表した。\n・誘致計画は令和2年以降、市や中電、尾鷲商工会議所が主導する跡地活用案「おわせSEAモデル」の中核事業として進められてきた。\n・製材工場の誘致は、加藤市長が3期目の公約に掲げた「10の大型事業」の中でも、最重要項目の一つと目されていた。",
+    "title": "＜一年を振り返って２０２６＞尾鷲市、大型製材工場の誘致計画白紙 火力発電所跡地活用が混迷",
+    "url": "https://www.isenp.co.jp/2026/12/30/158312/%EF%BC%9C%E4%B8%80%E5%B9%B4%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%81%A3%E3%81%A6%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%EF%BC%9E%E5%B0%BE%E9%B7%B2%E5%B8%82%E3%80%81%E5%A4%A7%E5%9E%8B%E8%A3%BD%E6%9D%90/",
+    "source": "伊勢新聞",
+    "published_at": "2026-12-30 10:02",
+    "summary": "・三重県尾鷲市の中部電力尾鷲三田火力発電所跡地（同市国市松泉町）の活用案を巡り、市は10月、大型製材工場の誘致計画が停止になったと発表した。\n・誘致計画は令和２年以降、市や中電、尾鷲商工会議所が主導する跡地活用案「おわせＳＥＡモデル」の中核事業として進められてきた。\n・製材工場の誘致は、加藤市長が３期目の公約に掲げた「10の大型事業」の中でも、最重要項目の一つと目されていた。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "importance_score": 12,
-    "is_featured": true,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "一年を振り返って2026＞尾鷲市、大型製材工場の誘致計画白紙 火力発電所跡地活用が混迷（伊勢新聞）",
+        "url": "https://news.yahoo.co.jp/articles/264707c54f36b11735a53c99b6a8196f3c96e998",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-30 08:00"
+      }
+    ],
+    "importance_score": 27,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-30",
@@ -193,6 +272,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-29",
+    "title": "築120年の古材を生かした「呼吸する家」が林野庁長官賞。欠点に見える木の癖にも理由がある #エキスパートトピ",
+    "url": "https://news.yahoo.co.jp/expert/articles/a34bfa706242ca3f92f9e0cef18625cbc89ee967",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-29 05:48",
+    "summary": "・欠点に見える癖も、育ってきた環境に適応した跡なのかもしれません。\n・古材と自然乾燥させた木を、職人が一本ずつ手で刻んで組み上げた福岡県筑後市の「呼吸する家」が、再築大賞で林野庁長官賞と特別賞を受賞しました。\n・一本だけで見ると欠点のように思える癖も、ほかの木との組み合わせや使う向きしだいで、互いの動きを抑え、建物を支える力の一部になっていきます。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-29",
@@ -698,9 +790,9 @@
     "summary": "・元林野庁の職員で「森林業漫画家」として活動する平田美紗子さん＝札幌市。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -1168,9 +1260,16 @@
     "summary": "・AMAホールディングスとVUILDが協業、島根県海士町で林業と建築をつなぐサプライチェーンの再構築へ",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "AMAホールディングスとVUILDが協業、島根県海士町で林業と建築をつなぐサプライチェーンの再構築へ",
+        "url": "https://prtimes.com/main/html/rd/p/000000059.000031751.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-25 12:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -2060,84 +2159,6 @@
     "summary": "・協同組合オホーツクウッドピア（北海道北見市）は、カラ松及びトド松の集成材とＣＬＴで環境製品宣言「SuMPO EPD」の認証を取得した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "初の皇居内カフェが話題の「大手休憩所」、日建設計による“CLTの森”を並ばずに楽しむ",
-    "url": "https://bunganet.tokyo/ootemon/",
-    "source": "BUNGA NET",
-    "published_at": "2026-12-24 05:00",
-    "summary": "・11月3日にオープンした“皇居内カフェ”を見てきた。\n・連日、行列ができることで話題の「猿⽥彦珈琲 皇居東御苑店」だが、カフェは施設全体の一部であって、主用途は無料で利用できる休憩施設だ。\n・大手門休憩所はオフィス街の大手町に近い大手門近くにある。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "北海道　十勝岳噴火の流木被害を防げ　美瑛川で全国初の連携対策　旭川開建と林野庁が計画共有",
-    "url": "https://www.hokkaido-np.co.jp/article/1432262/?ref=top",
-    "source": "北海道新聞",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・十勝岳の噴火に備えた流木対策工事が進む美瑛川流域=10月11日、本社ヘリから（打田達也撮影）。\n・【美瑛】旭川開発建設部は十勝岳の噴火に備え、美瑛川周辺で流木対策工事を進めている。\n・上流の治山を担う林野庁と流木量の数値を計画段階から共有するなど、全国初となる連携した火山流木対策を展開している。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "国内最大級 木造ビル公開 18階建て耐火性能高める技術",
-    "url": "https://news.yahoo.co.jp/articles/7f9c9edfc90928a1f8ec1930ed55e659dc29527b",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・来年1月に完成予定の国内最大となる木造の賃貸オフィスビルがメディア向けに公開されました。\n・公開されたのは、三井不動産などが開発を進めている高さおよそ84メートル、地上18階建ての木造ビルです。\n・木の周りに熱を吸収する層を設け、耐火性能を高める技術も導入されています。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "岩手　JR盛岡駅の柱に被災木を装飾　大船渡の大規模山林火災から災害の記憶を伝える",
-    "url": "https://news.yahoo.co.jp/articles/94f58c269bbf90112b41e06230c2196cabf32bf6",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・JR東日本は盛岡駅構内の柱に2025年2月、大船渡市で発生した大規模山林火災で被災した木を装飾しました。\n・災害の記憶を伝えるとともに森林資源の活用を進める取り組みです。",
-    "summary_type": "auto",
-    "category": "スマート林業・技術",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "栃木　那珂川町で竹林ライトアップ　伐採した竹を有効活用",
-    "url": "https://news.yahoo.co.jp/articles/0ca2231492b2a8ed3d09ada88b40defda4a04b5c",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・那珂川町では、町内の竹林資源を活用しようと１９日から竹林のライトアップが行われています。\n・このプロジェクトは那珂川町内の竹林や竹の資源を使って活性化を目指す「竹取倶楽部」が２０２６年、初めて開催しました。\n・地域おこし協力隊と竹取倶楽部が中心となった今回の取り組みは今後、那珂川町の目玉として育てていく考えです。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "埼玉　自分だけのククサを磨く体験＆窯焼きピザランチ（1月）",
-    "url": "https://iko-yo.net/events/622125",
-    "source": "iko-yo.net",
-    "published_at": "2026-12-24 00:30",
-    "summary": "・飯能産の木材を使用して北欧伝統の木製カップ「ククサ」を磨いて仕上げる体験と、窯焼きピザランチが楽しめる。\n・自分だけのククサを磨く体験＆窯焼きピザランチ（1月）は、子どもとお出かけできるファミリー向けイベント情報です。\n・いこーよは自分だけのククサを磨く体験＆窯焼きピザランチ（1月）の詳しい内容や会場、場所、スケジュール、周辺の天気予報など家族、親子で楽しめるイベント情報を探すのに便利です。",
-    "summary_type": "auto",
-    "category": "業界・一般",
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
