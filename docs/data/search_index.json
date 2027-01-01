@@ -1,5 +1,90 @@
 [
   {
+    "article_date": "2027-01-01",
+    "title": "山と歩む4世代家族 三戸の林業・田畑さん｜文化・歴史｜青森ニュース｜Web東奥",
+    "url": "https://www.toonippo.co.jp/articles/-/2435612",
+    "source": "東奥日報社",
+    "published_at": "2027-01-01 09:00",
+    "summary": "・花奈さん（左）は父博紀さん（左から2人目）を尊敬しており、林業を継ぐのを夢見る＝2026年12月31日、三戸町川守田。\n・12月31日夜、三戸町川守田川代地区。\n・町中心部から北東へ3キロ離れた山あいの地で、4世代9人が同居する田畑博紀さん（36）一家はにぎやかだった。",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [
+      {
+        "title": "山と歩む4世代家族 三戸の林業・田畑さん",
+        "url": "https://www.47news.jp/15458780.html",
+        "source": "47NEWS",
+        "published_at": "2027-01-01 09:00"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": true
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "吉野石膏　インド市場参入でＢＩＳ認証",
+    "url": "https://jfpj.jp/mokuzai_news/46037",
+    "source": "日刊木材新聞",
+    "published_at": "2027-01-01 06:00",
+    "summary": "・吉野石膏は、インドに製造拠点を構え、同国の石膏ボード市場に参入する考えを示した。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "巻頭時評　木を起点に未来開こう　実業の強み、新たな価値に",
+    "url": "https://jfpj.jp/mokuzai_news/46040",
+    "source": "日刊木材新聞",
+    "published_at": "2027-01-01 06:00",
+    "summary": "・巻頭時評　木を起点に未来開こう　実業の強み、新たな価値に",
+    "summary_type": "auto",
+    "category": "業界・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "木から生まれる先端素材「CNF」普及への壁…製紙会社が挑む森林資源の新たな価値創造",
+    "url": "https://biz-journal.jp/economy/post_397198.html",
+    "source": "biz-journal.jp",
+    "published_at": "2027-01-01 00:30",
+    "summary": "・製紙会社が主導する木材由来の先端素材セルロースナノファイバー（CNF）の普及課題と森林資源の展望を解説。\n・製紙会社が中心になって進めてきたこの分野の代表格が、セルロースナノファイバー（CNF）だ。\n・開発の中心に製紙会社がいるのには、わけがある。",
+    "summary_type": "auto",
+    "category": "流通・市場",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "〈奈良のさとやま移住〉馬を通して生計を立て、さとやまで暮らす #暮らしの選択肢",
+    "url": "https://news.yahoo.co.jp/articles/d3ce1c50da1a3960c1e3503042d0ce6447876b72",
+    "source": "Yahoo!ニュース",
+    "published_at": "2027-01-01 00:30",
+    "summary": "・理想と現実の狭間で見えてくる移住者たちの「暮らしの選択肢」の今を伝えます。\n・】■移住の原点は、2歳で出会った絵本近鉄大阪線・榛原駅から車で約20分。\n・秀華さん自身も、開業に先立つ1年前から奈良のさとやまへ完全移住。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "岡山　久米南の建築士・ 藤生さん、間伐材→味噌へら、小皿へ再生　「森の恵み　暮らしに」保全活動参画機に１点ずつ手作り",
+    "url": "https://www.sanyonews.jp/article/2028062?kw=2025",
+    "source": "sanyonews.jp",
+    "published_at": "2027-01-01 00:30",
+    "summary": "・味噌へらを製作する藤生さん。\n・岡山県久米南町下籾を拠点に活動する１級建築士の藤生孝実さん（５５）が、森林整備の際に出た間伐材や古民家で不要となった銘木を食器や生活雑貨に再生している。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
     "article_date": "2026-12-31",
     "title": "丸太１本の芸術 チェーンソーアート、龍神村",
     "url": "https://www.agara.co.jp/article/731529?rct=area_tanabe",
@@ -8,9 +93,9 @@
     "summary": "・丸太１本の芸術 チェーンソーアート、龍神村。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-31",
@@ -217,9 +302,9 @@
     "summary": "・２０２５年に開催された大阪・関西万博の「大屋根リング」は、世界最大の木造建築物として注目を集めた。\n・１６年に建築物の構造材として使える国の制度が整い、木造による中高層建築を可能にした。\n・中でも岡山県は採用実績が全国最多の１８８件という先進県。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -2068,98 +2153,6 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "清川村森林組合 間伐材でネームプレート220枚を寄贈〈厚木市・愛川町・清川村〉",
-    "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-869095?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
-    "source": "ｄメニューニュース",
-    "published_at": "2026-12-24 09:00",
-    "summary": "・プレートを渡す下嶋副組合長（右）と岩澤村長、川瀬久弥副村長。\n・<　清川村森林組合は12月21日、村の間伐材で作成したネームプレート220枚を清川村に寄贈した。\n・同組合によると、職員に身に着けてもらうことで、役場を訪れてプレートを目にした人に木の良さや村の豊かな森林に興味を持ってもらうとともに、木材の可能性をＰＲする目的もあるという。",
-    "summary_type": "auto",
-    "category": "森林管理・地域",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "清川村森林組合 間伐材でネームプレート220枚を寄贈",
-        "url": "https://www.townnews.co.jp/0404/2026/12/24/869095.html",
-        "source": "タウンニュース",
-        "published_at": "2026-12-24 00:00"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "１月21日に「令和８年度四国森林・林業研究発表会」を開催",
-    "url": "https://rinseinews.com/news/28760",
-    "source": "林政ニュース",
-    "published_at": "2026-12-24 09:00",
-    "summary": "・四国森林管理局は、来年（2027年）１月21日（木）午前９時10分から高知県高知市の同局２階大会議室で、「令和８年度四国森林・林業研究発表会」を開催する。\n・同局と高知大学、愛媛大学による一般発表に加えて、森林総合研究所四国支所と溝渕木材工業（株）が特別講演を行う。\n・四国森林管理局は、企画展「未来へつなぐ森林の力」の一環として、３月29日（日）午後２時から高知市のオーテピア高知図書館で「森の音楽会～ヤナセスギの響き～」を開催する。",
-    "summary_type": "auto",
-    "category": "スマート林業・技術",
-    "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "空間デザイン業界初！ 乃村工藝社グループが農林水産省と協定締結",
-    "url": "https://rinseinews.com/news/28788",
-    "source": "林政ニュース",
-    "published_at": "2026-12-24 09:00",
-    "summary": "・（株）乃村工藝社（東京都港区、奥本清孝社長）と関連企業２社は、農林水産省との間で都市（まち）の木造化推進法に基づく建築物木材利用促進協定を12月18日に締結した。\n・明治期の1892年に芝居の大道具業として創業した同社は、戦時下の1942年に日本軍事工藝（株）として法人化し、大東亜戦争博覧会の施工などで業容を広げ、終戦直後の1945年に商号を（株）乃村工藝社に改めた。\n・（トップ画像＝協定書を手にする奥本清孝・乃村工藝社社長（左から３人目）と保岡宏武・農林水産大臣政務官（右から２人目））。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 33,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "乃村工藝社グループ、農林水産省と「建築物木材利用促進協定」締結",
-        "url": "https://www.asahi.com/and/pressrelease/17156865",
-        "source": "朝日新聞",
-        "published_at": "2026-12-24 00:30"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "ウッドステーション　伏図解析ＡＩでCEDXMに対応",
-    "url": "https://jfpj.jp/mokuzai_news/45984",
-    "source": "日刊木材新聞",
-    "published_at": "2026-12-24 06:00",
-    "summary": "・ウッドステーション　伏図解析ＡＩでCEDXMに対応。",
-    "summary_type": "auto",
-    "category": "業界・一般",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "藤寿産業　ＨＴＣ工法を開発",
-    "url": "https://jfpj.jp/mokuzai_news/45985",
-    "source": "日刊木材新聞",
-    "published_at": "2026-12-24 06:00",
-    "summary": "・藤寿産業（福島県郡山市）は、ＧＩＲ接合に靭性型コネクターを組み合わせたラーメン工法「HTC（High Toughness Connector）工法」を開発した。",
-    "summary_type": "auto",
-    "category": "スマート林業・技術",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "ニホンフラッシュ  中国子会社の業務開始",
-    "url": "https://jfpj.jp/mokuzai_news/45986",
-    "source": "日刊木材新聞",
-    "published_at": "2026-12-24 06:00",
-    "summary": "・ニホンフラッシュ（徳島県小松島市）は18日、中国で設立していた子会社の日門（藩陽）商業管理（遼寧省藩陽市）の業務体制が整ったと発表した。",
-    "summary_type": "auto",
-    "category": "業界・一般",
-    "importance_score": 9,
     "is_featured": false,
     "related_articles": []
   }
