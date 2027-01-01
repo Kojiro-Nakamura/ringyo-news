@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2027-01-01",
+    "title": "大規模林野火災の復旧事業､期間延長視野に 大船渡､大槌の大規模林野火災で林野庁長官",
+    "url": "https://www.iwate-np.co.jp/article/2027/1/1/199866",
+    "source": "岩手日報",
+    "published_at": "2027-01-01 12:40",
+    "summary": "・大船渡市と大槌町で相次いだ大規模林野火災の森林災害復旧事業の期間延長について、林野庁の長崎屋圭太長官は岩手日報社の取材に、「当然視野に入っている」と述べた。\n・被害面積は平成以降最大と２番目と広大な上、人手も不足しており、地元は延長を強く求めている。\n・長崎屋長官は期間延長について「地元から強い要請があり、関係省庁と相談し復旧に支障がないよう協議していく。",
+    "summary_type": "auto",
+    "category": "林政・施策",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
     "title": "山と歩む4世代家族 三戸の林業・田畑さん｜文化・歴史｜青森ニュース｜Web東奥",
     "url": "https://www.toonippo.co.jp/articles/-/2435612",
     "source": "東奥日報社",
@@ -8,6 +21,8 @@
     "summary": "・花奈さん（左）は父博紀さん（左から2人目）を尊敬しており、林業を継ぐのを夢見る＝2026年12月31日、三戸町川守田。\n・12月31日夜、三戸町川守田川代地区。\n・町中心部から北東へ3キロ離れた山あいの地で、4世代9人が同居する田畑博紀さん（36）一家はにぎやかだった。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 21,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "山と歩む4世代家族 三戸の林業・田畑さん",
@@ -15,9 +30,7 @@
         "source": "47NEWS",
         "published_at": "2027-01-01 09:00"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -28,9 +41,9 @@
     "summary": "・吉野石膏は、インドに製造拠点を構え、同国の石膏ボード市場に参入する考えを示した。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -41,9 +54,9 @@
     "summary": "・巻頭時評　木を起点に未来開こう　実業の強み、新たな価値に",
     "summary_type": "auto",
     "category": "業界・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -54,9 +67,9 @@
     "summary": "・製紙会社が主導する木材由来の先端素材セルロースナノファイバー（CNF）の普及課題と森林資源の展望を解説。\n・製紙会社が中心になって進めてきたこの分野の代表格が、セルロースナノファイバー（CNF）だ。\n・開発の中心に製紙会社がいるのには、わけがある。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -67,9 +80,9 @@
     "summary": "・理想と現実の狭間で見えてくる移住者たちの「暮らしの選択肢」の今を伝えます。\n・】■移住の原点は、2歳で出会った絵本近鉄大阪線・榛原駅から車で約20分。\n・秀華さん自身も、開業に先立つ1年前から奈良のさとやまへ完全移住。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -80,9 +93,9 @@
     "summary": "・味噌へらを製作する藤生さん。\n・岡山県久米南町下籾を拠点に活動する１級建築士の藤生孝実さん（５５）が、森林整備の際に出た間伐材や古民家で不要となった銘木を食器や生活雑貨に再生している。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-31",
@@ -168,6 +181,26 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "住友林業(株)【1911】：株価・株式情報（夜間PTS含む）",
+    "url": "https://finance.yahoo.co.jp/quote/1911.T",
+    "source": "Yahoo!ファイナンス",
+    "published_at": "2026-12-30 17:00",
+    "summary": "・12/23〜12/30の株価は1,069.5円から1,077.5円へ小幅高。\n・住友林業(株)【1911】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。\n・Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [
+      {
+        "title": "住友林業(株)【1911】：掲示板",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/forum",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-30 17:00"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-30",
@@ -2129,31 +2162,5 @@
         "published_at": "2026-12-24 11:30"
       }
     ]
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "ニホンジカの広域個体数推定には局所密度情報が重要 —カメラトラップの密度モデルを統合個体群モデルに直接組み込む—",
-    "url": "https://www.ffpri.go.jp/press/2026/20261224/index.html",
-    "source": "森林総合研究所",
-    "published_at": "2026-12-24 10:00",
-    "summary": "・研究グループは、捕獲数や目撃記録、WiLCaMによる撮影頻度、糞塊数などを用いる統合個体群モデル（IPM）に、カメラトラップの動画から局所的な生息密度を推定するモデル（REST）を直接組み込みました。\n・今後は、調査する地域や年を広げて局所密度情報を蓄積し、どのような場所でどの程度調査すれば広域の個体数を安定して推定できるかを検証します。\n・RESTなどで得られる頑健な局所密度情報、捕獲記録、各種広域モニタリングを組み合わせることで、個体数の推移の把握や管理施策の効果の検討に役立つと期待されます。",
-    "summary_type": "auto",
-    "category": "林政・施策",
-    "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "三井不と竹中、国内最大・最高層の木造建築を公開",
-    "url": "https://www.kensetsunews.com/sokuho/1326042",
-    "source": "建設通信新聞Digital",
-    "published_at": "2026-12-24 09:36",
-    "summary": "・三井不と竹中、国内最大・最高層の木造建築を公開。",
-    "summary_type": "auto",
-    "category": "建築・木材利用",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
   }
 ]
