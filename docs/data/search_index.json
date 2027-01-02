@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2027-01-02",
+    "title": "木材産業は、副産物を輸出価値に変えることで、二桁成長に貢献している。",
+    "url": "https://www.vietnam.vn/ja/bien-phu-pham-thanh-gia-tri-xuat-khau-nganh-go-gop-suc-tang-truong-hai-con-so",
+    "source": "Vietnam.vn",
+    "published_at": "2027-01-02 16:42",
+    "summary": "・（NB&CL）木材産業は今後も輸出の「先鋒」として貢献していくと予想される。\n・木材加工・輸出業を営む企業として、木材産業が経済成長目標全体にどの程度貢献できるかをどのように評価していますか？\n・ベトナム木材・林産物協会の予測によると、2026年には同産業の輸出総額は185億米ドルに達し、前年比約7.6％増、約13億米ドル増となる見込みだ。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-02",
     "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】",
     "url": "https://tver.jp/episodes/ep74p116c1",
     "source": "TVer",
@@ -8,16 +21,22 @@
     "summary": "・人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 30,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】（2027年1月1日掲載）｜FBS NEWS NNN",
         "url": "https://news.ntv.co.jp/n/fbs/category/life/fs90e6baf0bd874bfa88a35b54d0e3b39e",
         "source": "日テレNEWS NNN",
         "published_at": "2027-01-02 07:05"
+      },
+      {
+        "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】（FBS福岡放送）",
+        "url": "https://news.yahoo.co.jp/articles/921e9a2e56ab620dc56ee5f873bec88a5c50ca40?page=2",
+        "source": "Yahoo!ニュース",
+        "published_at": "2027-01-02 07:05"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-02",
@@ -28,9 +47,9 @@
     "summary": "・花粉予想　春の飛散は｢少ない｣　神奈川県が雄花着花量調査を発表。\n・神奈川県自然環境保全センター（厚木市七沢）は昨年12月、今春の花粉飛散量を予測する県内スギ・ヒノキ雄花の着花量調査の結果を発表した。\n・スギ花粉は２月中旬から４月上旬、ヒノキ花粉は３月下旬から４月中旬にかけて飛散する見込み。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -41,9 +60,9 @@
     "summary": "・創業90年超の歴史があり山形県中山町を拠点に木製品加工を手掛ける「ウッド・マイスター」で工場長を務める。\n・10年たったら挑戦してみようと思って、技術を磨いていた」4年ほど前に会社の許可を得て、同県長井市で切り出したブナなど県産の木材にこだわったエレキギターの製作に着手した。\n・平成25年に「ウッド・マイスター」に入社し、令和2年から同社で工場長を務めている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -54,9 +73,9 @@
     "summary": "・県土の８割近くを森林が占める緑豊かな奈良県では、古くから独自の育林技術が受け継がれてきた。\n・一方で、林業の担い手は減少し、生活の中で木材に触れる機会は減っている。\n・昨年１１月中旬、奈良県宇陀市南部の森林では伐採作業が進められていた。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -67,9 +86,9 @@
     "summary": "・奈良県大和郡山市出身で、６月６日開催の「第７７回全国植樹祭」で大会ナビゲーターを務めるタレントの城島茂さん（５６）に、奈良の森林への思いを聞いた。\n・【写真】植樹祭の大会ナビゲーターに就任した城島さん。\n・県内林業を巡るデータは、およそ３０年前と比較すると森林面積、林業従事者、林業産出額といずれも減少が目立つが、県の人材育成などにより、２０２０～２４年度の新規就業者数は約３０人ずつとなっている。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -80,9 +99,9 @@
     "summary": "・「飛騨を木工の聖地とする」、という企業理念を掲げてはや５年、少しずつですが近づいているという手応えを感じています。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -93,9 +112,9 @@
     "summary": "・島根県海士町の第3セクターAMAホールディングスと建築系スタートアップのVUILDが、2027年1月より協業を開始する。\n・島の木材を建築に生かす仕組みを再構築し、木材の生産から設計・施工までを担う「つくる建築家」を育成する。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -106,9 +125,9 @@
     "summary": "・県土の８割近くを森林が占める緑豊かな奈良県では、古くから独自の育林技術が受け継がれてきた。\n・一方で、林業の担い手は減少し、生活の中で木材に触れる機会は減っている。\n・畑違いのツアーを始めたきっかけは、県外の建築資材商社に勤めていた森本さんの入社だった。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -119,9 +138,9 @@
     "summary": "・ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎／本社：岡山県岡山市）が運営する、CLTフランチャイズネットワーク本部『日本CLT技術研究所』の加盟企業である株式会社ヤマウラ（代表取締役社長：山浦正貴/本社：長野県駒ヶ根市）が現在、長野県駒ヶ根市にて建築中の自社社員寮において、2027年1月23日（土）に構造見学会を開催いたします。\n・〈（仮称）ヤマウラ南田寮 完成予想パース〉本建物は、日本CLT技術研究所のオリジナルCLTパネル工法である『LC-core構法』にて建築され、長野県初のLC-core構法（CLTパネル工法）として、林野庁補助事業「CLT建築実証事業」に採択されています。\n・完成後には見えなくなるCLTパネルの配置や、構造部材をつなぐ独自開発の高耐力接合金物を、仕上げ前の状態で間近にご覧いただけます。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -315,7 +334,7 @@
     "summary": "・12/23〜12/30の株価は1,069.5円から1,077.5円へ小幅高。\n・住友林業(株)【1911】の株価、チャート、最新の関連ニュース、掲示板、みんなの評価などをご覧いただけます。\n・Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 36,
+    "importance_score": 51,
     "is_featured": true,
     "related_articles": [
       {
@@ -327,6 +346,12 @@
       {
         "title": "住友林業(株)【1911】：株主優待",
         "url": "https://finance.yahoo.co.jp/quote/1911.T/incentive",
+        "source": "Yahoo!ファイナンス",
+        "published_at": "2026-12-30 17:00"
+      },
+      {
+        "title": "住友林業(株)【1911】：決算情報",
+        "url": "https://finance.yahoo.co.jp/quote/1911.T/financials",
         "source": "Yahoo!ファイナンス",
         "published_at": "2026-12-30 17:00"
       }
@@ -725,9 +750,16 @@
     "summary": "・「筋肉は分解」「脂肪は蓄積」“たった一晩の徹夜” で代謝が変化 健康的な食事でも糖尿病やメタボのリスク上昇【医師が警鐘】。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 18,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "【倒産】木造建築工事・プレハブ建築の事業者が自己破産申請へ...金利上昇による住宅需要の停滞 負債額は推定5億円【帝国データバンク】",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bGJUY3o0ZFd3LWpKWElldVVDTmI3blFfSFQtZkxCZzhiMmF2TzdoVmxCN3E4WDJrd3IzdDVxZ2p5aWpwTU44aHJmdm9EREYzUlhlYkZIZjIxWUk2a2FF?oc=5",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-12-28 21:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-28",
@@ -915,7 +947,7 @@
     "summary_type": "auto",
     "category": "建築・木材利用",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "27年国際園芸博、主要施設が姿現す テーマ館は国内最大級のCLT建築",
@@ -1279,13 +1311,19 @@
     "summary": "・奈良県は24、25日の2日間、東京都江東区の東京ビッグサイトで開催されている国産木材の展示商談会「WOODコレクション(モクコレ)2026プラス」(東京都など主催)にブースを出展。\n・県産木材の魅力発信や販路開拓支援を目的として県内から4事業者が共同出展し、県産木材を使った製品をPRした。\n・同展には44都道府県と約320の木材関係事業者が出展した。",
     "summary_type": "auto",
     "category": "業界・一般",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": true,
     "related_articles": [
       {
         "title": "奈良県産材の魅力PR 東京で国産材展示商談会「モクコレ」 県内4事業者が出展",
         "url": "https://www.47news.jp/15436782.html",
         "source": "47NEWS",
+        "published_at": "2026-12-26 06:00"
+      },
+      {
+        "title": "奈良県産材の魅力PR 東京で国産材展示商談会「モクコレ」 県内4事業者が出展",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jX2FPVFg2Tk5FYURpUXJXRTc0Wk4wLWxQZFB6NWk2ck9rSmc2UTU3VzhxRU1pSEVGQ0tQaE9pd1o3UUNhcW8wSXJNeDNnNEloM3lRMFI0ZnoweEhRZnNV?oc=5",
+        "source": "奈良新聞",
         "published_at": "2026-12-26 06:00"
       }
     ]
@@ -2095,19 +2133,6 @@
     "summary_type": "auto",
     "category": "スマート林業・技術",
     "importance_score": 12,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
-    "title": "林業就業者、長野で増加 県の移住支援策に効果",
-    "url": "https://www.nikkei.com/article/DGXZQOCC244OF0U6A221C2000000/",
-    "source": "日本経済新聞",
-    "published_at": "2026-12-24 20:00",
-    "summary": "・県は2023年度から、県内に転居し林業に就く人に移住支援金を出す「全国トップクラス」（担当者）のサポートを展開しており、効果が出ているとする。\n・県内の林業就業者数は、統計を取り始めた1992年度は3087人だったが、木材価格低迷などの影響で、2019年度に1446人まで減少。\n・一方で全国の林業就業者数は、国勢調査によると1990年の約10万8千人から20年は約6万1千人になるなど減少傾向だ。",
-    "summary_type": "auto",
-    "category": "流通・市場",
-    "importance_score": 6,
     "is_featured": false,
     "related_articles": []
   }

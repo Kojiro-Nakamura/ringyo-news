@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2027-01-02",
+    "title": "木材産業は、副産物を輸出価値に変えることで、二桁成長に貢献している。",
+    "url": "https://www.vietnam.vn/ja/bien-phu-pham-thanh-gia-tri-xuat-khau-nganh-go-gop-suc-tang-truong-hai-con-so",
+    "source": "Vietnam.vn",
+    "published_at": "2027-01-02 16:42",
+    "summary": "・（NB&CL）木材産業は今後も輸出の「先鋒」として貢献していくと予想される。\n・木材加工・輸出業を営む企業として、木材産業が経済成長目標全体にどの程度貢献できるかをどのように評価していますか？\n・ベトナム木材・林産物協会の予測によると、2026年には同産業の輸出総額は185億米ドルに達し、前年比約7.6％増、約13億米ドル増となる見込みだ。",
+    "summary_type": "auto",
+    "category": "建築・木材利用",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-02",
     "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】",
     "url": "https://tver.jp/episodes/ep74p116c1",
     "source": "TVer",
@@ -8,16 +21,22 @@
     "summary": "・人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】。",
     "summary_type": "auto",
     "category": "業界・一般",
+    "importance_score": 30,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】（2027年1月1日掲載）｜FBS NEWS NNN",
         "url": "https://news.ntv.co.jp/n/fbs/category/life/fs90e6baf0bd874bfa88a35b54d0e3b39e",
         "source": "日テレNEWS NNN",
         "published_at": "2027-01-02 07:05"
+      },
+      {
+        "title": "人を育て山を育む 「森の若返り」目指して 林業は今 特集【キャッチ】（FBS福岡放送）",
+        "url": "https://news.yahoo.co.jp/articles/921e9a2e56ab620dc56ee5f873bec88a5c50ca40?page=2",
+        "source": "Yahoo!ニュース",
+        "published_at": "2027-01-02 07:05"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-02",
@@ -28,9 +47,9 @@
     "summary": "・花粉予想　春の飛散は｢少ない｣　神奈川県が雄花着花量調査を発表。\n・神奈川県自然環境保全センター（厚木市七沢）は昨年12月、今春の花粉飛散量を予測する県内スギ・ヒノキ雄花の着花量調査の結果を発表した。\n・スギ花粉は２月中旬から４月上旬、ヒノキ花粉は３月下旬から４月中旬にかけて飛散する見込み。",
     "summary_type": "auto",
     "category": "森林管理・地域",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": true,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -41,9 +60,9 @@
     "summary": "・創業90年超の歴史があり山形県中山町を拠点に木製品加工を手掛ける「ウッド・マイスター」で工場長を務める。\n・10年たったら挑戦してみようと思って、技術を磨いていた」4年ほど前に会社の許可を得て、同県長井市で切り出したブナなど県産の木材にこだわったエレキギターの製作に着手した。\n・平成25年に「ウッド・マイスター」に入社し、令和2年から同社で工場長を務めている。",
     "summary_type": "auto",
     "category": "流通・市場",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -54,9 +73,9 @@
     "summary": "・県土の８割近くを森林が占める緑豊かな奈良県では、古くから独自の育林技術が受け継がれてきた。\n・一方で、林業の担い手は減少し、生活の中で木材に触れる機会は減っている。\n・昨年１１月中旬、奈良県宇陀市南部の森林では伐採作業が進められていた。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -67,9 +86,9 @@
     "summary": "・奈良県大和郡山市出身で、６月６日開催の「第７７回全国植樹祭」で大会ナビゲーターを務めるタレントの城島茂さん（５６）に、奈良の森林への思いを聞いた。\n・【写真】植樹祭の大会ナビゲーターに就任した城島さん。\n・県内林業を巡るデータは、およそ３０年前と比較すると森林面積、林業従事者、林業産出額といずれも減少が目立つが、県の人材育成などにより、２０２０～２４年度の新規就業者数は約３０人ずつとなっている。",
     "summary_type": "auto",
     "category": "スマート林業・技術",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-02",
@@ -80,8 +99,8 @@
     "summary": "・「飛騨を木工の聖地とする」、という企業理念を掲げてはや５年、少しずつですが近づいているという手応えを感じています。",
     "summary_type": "auto",
     "category": "林政・施策",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
