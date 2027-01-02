@@ -2,15 +2,19 @@
   {
     "article_date": "2026-12-23",
     "title": "【動画】国内最高層の木造ビル公開 地上１８階、国産材活用 三井不など",
-    "url": "https://www.nippon.com/ja/articles/-/59433",
-    "source": "Nippon.com",
-    "published_at": "2026-12-23 18:33",
-    "summary": "・公開日: 2026. 12. 23 18:33。\n・三井不動産と竹中工務店（大阪市）は２３日、東京・日本橋で建設を進めてきた国内最大・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング　＆ｆｏｒｅｓｔ」を報道陣に公開した。\n・構造材には１１００立方メートル超の国産木材を使い、このうち１割近くは三井不グループの保有林から調達した。",
+    "url": "https://sp.m.jiji.com/movie/show/14400",
+    "source": "時事通信ニュース",
+    "published_at": "2026-12-23 18:34",
+    "summary": "・三井不動産と竹中工務店（大阪市）は２３日、東京・日本橋で建設を進めてきた国内最大・最高層の木造賃貸オフィスビル「日本橋本町三井ビルディング　＆ｆｏｒｅｓｔ」を報道陣に公開した。",
     "summary_type": "auto",
     "category": "建築・木材利用",
-    "importance_score": 102,
-    "is_featured": true,
     "related_articles": [
+      {
+        "title": "【動画】国内最高層の木造ビル公開 地上１８階、国産材活用 三井不など",
+        "url": "https://www.nippon.com/ja/articles/-/59433",
+        "source": "Nippon.com",
+        "published_at": "2026-12-23 18:33"
+      },
       {
         "title": "国内最高層の木造ビル公開 地上１８階、国産材活用―三井不など",
         "url": "https://newspicks.com/news/18177816/?ref=market&tabKey=C%3A4",
@@ -47,7 +51,9 @@
         "source": "リスク対策.com",
         "published_at": "2026-12-23 08:28"
       }
-    ]
+    ],
+    "importance_score": 111,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-23",
